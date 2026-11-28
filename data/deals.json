@@ -2,7 +2,7 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-11-28 15:07:57 UTC",
+    "updated_at": "2026-11-28 23:24:38 UTC",
     "total_items": 31
   },
   "deals": [
@@ -63,8 +63,96 @@
       "date": "Nov 28, 2026"
     },
     {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a",
+      "url": "https://tinysfo.com/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 192 # Comments: 144",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 132 # Comments: 66",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Computer Disease (2020)",
+      "description": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 172 # Comments: 62",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 524 # Comments: 200",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Physics Breakthrough Simulator",
+      "description": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 144 # Comments: 56",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "description": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please t",
+      "url": "https://scriptor-pro.github.io/luciole-mono/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "description": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 241 # Comments: 75",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
       "title": "Audible removes download option for purchased audiobooks",
-      "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 160 # Comments: 63",
+      "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 958 # Comments: 392",
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -75,7 +163,7 @@
     },
     {
       "title": "Farewell",
-      "description": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 504 # Comments: 214",
+      "description": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 975 # Comments: 393",
       "url": "https://github.com/p-e-w/heretic/issues/601?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -85,8 +173,8 @@
       "is_featured": false
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "description": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 263 # Comments: 88",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "description": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 876 # Comments: 326",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -96,8 +184,19 @@
       "is_featured": false
     },
     {
-      "title": "Knuth: Moratorium on Error Reports",
-      "description": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 261 # Comments: 141",
+      "title": "Diablo II",
+      "description": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 231 # Comments: 90",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 28 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Moratorium",
+      "description": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 534 # Comments: 363",
       "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -108,7 +207,7 @@
     },
     {
       "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "description": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 459 # Comments: 119",
+      "description": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 566 # Comments: 155",
       "url": "https://unkernel.dev?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -119,7 +218,7 @@
     },
     {
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "description": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 497 # Comments: 174",
+      "description": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 587 # Comments: 201",
       "url": "https://research.google/blog/supercharging-transformer-residual-connections/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -129,108 +228,9 @@
       "is_featured": false
     },
     {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "description": "Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 177 # Comments: 61",
-      "url": "https://tabernet.es/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "description": "Article URL: https://neuralnetworksanddeeplearning.com/ Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 612 # Comments: 431",
-      "url": "https://neuralnetworksanddeeplearning.com/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "description": "Article URL: https://github.com/convex/convex-backend-skill/issues/64 Comments URL: https://news.ycombinator.com/item?id=50669765 Points: 341 # Comments: 115",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "description": "Article URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer Comments URL: https://news.ycombinator.com/item?id=50668145 Points: 566 # Comments: 310",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "description": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can",
-      "url": "https://bouncemarket.minhanhday.com/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "description": "Article URL: https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona Comments URL: https://news.ycombinator.com/item?id=50666724 Points: 121 # Comments: 36",
-      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Citroën Hydraulic System",
-      "description": "Article URL: https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html Comments URL: https://news.ycombinator.com/item?id=50662313 Points: 224 # Comments: 74",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 27 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "The Balatro Timeline",
-      "description": "Article URL: https://localthunk.com/blog/balatro-timeline-3aarh Comments URL: https://news.ycombinator.com/item?id=50657346 Points: 468 # Comments: 139",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 26 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "description": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50643158 Points: 483 # Comments: 307",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 25 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Someone did their own Internet Download Manager: Mister Download Manager, written in Rust",
-      "description": "Internet Download Manager has been the default answer to \"my downloads keep failing halfway\" on Windows for a long time. Someone decided to build their own version in Rust, and it is one of the fastest-growing projects on the site I run this week. What it is Mister Download Manag",
-      "url": "https://dev.to/ididmyown/someone-did-their-own-internet-download-manager-mister-download-manager-written-in-rust-3cdi?ref=devdeals",
+      "title": "The Speed of Wanting — Chapter Thirty: Paid in Breath, Paid in Time",
+      "description": "Chapter Thirty — Paid in Breath, Paid in Time Door One book — Chapter Thirty In the dark rivers of West and Central Africa lives a fish that refuses to be blind. The water it swims in is muddy, crowded with roots and rot, and at night there is almost nothing to see with eyes at a",
+      "url": "https://dev.to/merlindreams0/the-speed-of-wanting-chapter-thirty-paid-in-breath-paid-in-time-4l4h?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -239,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "I’m Learning Python by Building: 4 Small Projects in Python Arc",
-      "description": "I’m learning Python by building small projects and documenting what I practice along the way. I’ve collected my first four projects in Python Arc . They’re beginner-sized programs, but each gave me a different way to work with Python fundamentals: Employee Profile Formatter — I p",
-      "url": "https://dev.to/israqxaman/im-learning-python-by-building-4-small-projects-in-python-arc-4b29?ref=devdeals",
+      "title": "How to Build a Fire Alarm BOQ That Survives a Commercial Review",
+      "description": "Most fire alarm BOQs are built by hand: the device list retyped into a priced sheet, cable lengths guessed from the plan, and a grand total nobody can trace back to a cell. Then commercial review starts asking where the numbers come from. A BOQ that survives that review has a spe",
+      "url": "https://dev.to/firealarmcad/how-to-build-a-fire-alarm-boq-that-survives-a-commercial-review-17d7?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -250,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "Biweekly vs Semimonthly: 26 Paychecks vs 24, and Why the Numbers Differ",
-      "description": "When I built the paycheck calculator, the first question I had to answer was not about tax brackets or deductions. It was simpler than that: how often does this person get paid? Biweekly and semimonthly sound almost the same, and plenty of people use the two words as if they mean",
-      "url": "https://dev.to/mobeenahmedgondal/biweekly-vs-semimonthly-26-paychecks-vs-24-and-why-the-numbers-differ-4jpm?ref=devdeals",
+      "title": "I built an IDE that deletes your code (with Kiro, for Kiroween 2026)",
+      "description": "This post was written for the Kiroween 2026 hackathon. In Kiro, a spec is a pact. You write requirements, a design and a task list, and then you build against them. They stay put. Hooks help when you save, steering keeps the agent on your rules, and MCP gives it tools. For Kirowe",
+      "url": "https://dev.to/yezkarthi/i-built-an-ide-that-deletes-your-code-with-kiro-for-kiroween-2026-51pf?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -261,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "Why I separated URL extraction from file transfer in my download manager",
-      "description": "yt-dlp is excellent at answering one question: “What media URLs does this page expose?” It is not automatically the best component for a different question: “How should this exact file be transferred, resumed, and verified?” I learned that distinction while building GanKa Downloa",
-      "url": "https://dev.to/jameslol/why-i-separated-url-extraction-from-file-transfer-in-my-download-manager-1afn?ref=devdeals",
+      "title": "I built 6,646 icons that move with real spring physics — here's how",
+      "description": "So I spent the last few months building something I couldn't stop thinking about: icons that actually move. I got annoyed that every SVG icon I dropped into a project just sat there. Static. So I kept going until it turned into 6,646 of them, all animated with real spring physics",
+      "url": "https://dev.to/dev2027/i-built-6646-icons-that-move-with-real-spring-physics-heres-how-48hn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -272,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "Introducing TXP",
-      "description": "Building Independent Computing Technologies: Introducing The X Project Never Stop Coding. What does it take to build an independent operating system, programming language, and developer execution environment? That's the engineering direction behind The X Project (TXP). TXP is an ",
-      "url": "https://dev.to/georgian_guy_3c649a7bead9/introducing-txp-271i?ref=devdeals",
+      "title": "How I Run a Speech Model in the Browser",
+      "description": "Part 4 of Building All to Audiobook How do you run a speech model in a browser when the reader's computer might not have a usable GPU? In All to Audiobook, I try WebGPU first and keep a WebAssembly CPU path available. Building All to Audiobook I ran into these problems while buil",
+      "url": "https://dev.to/cleora/how-i-run-a-speech-model-in-the-browser-ald?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -283,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "Introducing Halcyon, a GPU-accelerated UI framework for Rust",
-      "description": "Hello everyone, I'd like to introduce Halcyon, an open-source UI framework for Rust . Halcyon is a cross-patform, retained-mode UI framework built on wgpu . It is designed bot both, regular desktop applications and applications requiring specialized rendering, like complex data v",
-      "url": "https://dev.to/agubarev/introducing-halcyon-a-gpu-accelerated-ui-framework-for-rust-1dgd?ref=devdeals",
+      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+      "description": "I'm Ahmed, an AI engineer in Egypt. I don't have clients and I'm not a company yet. Everything below is a personal project or a competition entry, and I'm listing it because \"AI engineer\" means very little without the work. SynapseMed: a Streamlit app that predicts likely conditi",
+      "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -294,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "Why I'm Building My Own AI Engineering Workspace with Rust, Tauri, and Vue",
-      "description": "I've been using multiple AI coding agents in my daily development workflow — Claude Code, Codex, and Antigravity. Eventually, I realized that my development environment was becoming increasingly fragmented. I was constantly switching between code editors, AI agents, terminals, Gi",
-      "url": "https://dev.to/rockyruther/why-im-building-my-own-ai-engineering-workspace-with-rust-tauri-and-vue-54d3?ref=devdeals",
+      "title": "He Unsubscribed Once. My Laravel App Kept Emailing Him Weekly",
+      "description": "I run Boat Build Log , a free site where amateur boat builders keep a log of their build. The site sends a few optional emails: a weekly digest of builds you follow, a community digest, and a short nudge when your own log has gone quiet for a couple of weeks. Every one of those h",
+      "url": "https://dev.to/canad1an/he-unsubscribed-once-my-laravel-app-kept-emailing-him-weekly-4fj2?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -305,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "Turning an HLS stream into an MP4 inside a Chrome extension (MV3 lessons learned)",
-      "description": "I recently shipped a Chrome extension that saves online course lessons as MP4 files. The video side turned out to be the hard part: the lessons are HLS streams, and Manifest V3 doesn't make big binary jobs easy. Here are the problems I hit and what worked, in case you're building",
-      "url": "https://dev.to/keepmycourse/turning-an-hls-stream-into-an-mp4-inside-a-chrome-extension-mv3-lessons-learned-fd0?ref=devdeals",
+      "title": "Orders that take time: voice range, runners and drums in a browser RTS",
+      "description": "In almost every strategy game I've played, a click is a command and the command is obeyed in the same frame. I wanted to find out what happens if you take that away. So I built Chief's Fire , a free strategy game that runs in the browser, around one rule: an order is not obeyed u",
+      "url": "https://dev.to/canad1an/orders-that-take-time-voice-range-runners-and-drums-in-a-browser-rts-11ca?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -316,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "From Dark to Blue-and-White: Rebuilding a Whole Site's Look in One Afternoon",
-      "description": "I launched my video downloader with a dark theme. It looked sharp on my own screen, and I liked it. Then I started testing it the way a real visitor would — on a phone, outside, in bright daylight — and the dark design fell apart. Text washed out, the download button blended into",
-      "url": "https://dev.to/mobeenahmedgondal/from-dark-to-blue-and-white-rebuilding-a-whole-sites-look-in-one-afternoon-1egd?ref=devdeals",
+      "title": "Building an Offline-First, Zero-Watermark Barcode & MRP Label Generator in the Browser",
+      "description": "Most online barcode generators are frustrating to use. If you run a small business or sell on marketplaces like Amazon, Flipkart, or Shopify, you've probably hit one of these walls: Ugly watermarks unless you pay a monthly subscription. Data privacy concerns — uploading your prop",
+      "url": "https://dev.to/ajay_sukhadeve_8cef324e7a/building-an-offline-first-zero-watermark-barcode-mrp-label-generator-in-the-browser-4b0k?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -327,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "The keyboard that vanished when the Flutter chat input expanded",
-      "description": "You tap the expand button in a chat composer. The input flashes, grows to a few lines, and then the keyboard disappears. The screen is now a large, mostly empty editor, and the thing you were typing with is gone. On top of that, opening the keyboard in the first place feels heavi",
-      "url": "https://dev.to/frankmilvus/the-keyboard-that-vanished-when-the-flutter-chat-input-expanded-35d5?ref=devdeals",
+      "title": "I built a calm, privacy-first game to learn Finnish (50 words, no cookies, no tracking)🇫🇮😁",
+      "description": "I built a calm, privacy-first game to learn Finnish (50 words, no cookies, no tracking) I'm learning Finnish,😁🇫🇮 and I kept running into the same problem: most language-learning sites are either heavy apps with accounts and subscriptions, or simple flashcards. I wanted something ",
+      "url": "https://dev.to/learn2027/i-built-a-calm-privacy-first-game-to-learn-finnish-50-words-no-cookies-no-tracking-l6b?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -338,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "How to Stop REA: Inside the Autonomous Reverse-Engineering Agents Cracking Python Apps in Minutes",
-      "description": "Human reverse engineers get tired staring at stripped assembly; autonomous Reverse-Engineering Agents (REA) do not. By wiring Ghidra, IDA, and radare2 into LLM tool loops via MCP, modern REAs decompile, rename variables, and reconstruct proprietary Python business logic in under ",
-      "url": "https://dev.to/pykevlar/how-to-stop-rea-inside-the-autonomous-reverse-engineering-agents-cracking-python-apps-in-minutes-38cf?ref=devdeals",
+      "title": "Jarvis-PowerShell is now Phetarc-Cobra",
+      "description": "Hi! I'm DreeMux. A while ago I wrote about, my learning project that started as a 68 KB single-file prototype. It has since grown into a modular program of about 11,000 lines, and it just got a new name: Phetarc-Cobra . Repo: https://github.com/DreeMux/Phetarc-Cobra What is it? A",
+      "url": "https://dev.to/dreemux/jarvis-powershell-is-now-phetarc-cobra-5159?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
@@ -349,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "Staging \"The Cabin That Shouldn't Be There\": Syncing 60fps Video Layers, Canvas HUD, and Narrative Silence Beats",
-      "description": "In our upcoming PC/Windows indie sci-fi action-RPG V.E.T.O.R — A Ruptura (~80% completed), we built a custom game engine that blends real-time interactive HTML5 Canvas logic over pre-rendered 60fps video layers. Today, we released our newest cinematic narrative trailer: \"A Cabana",
-      "url": "https://dev.to/jonie_rangel_051969a0f3fe/staging-the-cabin-that-shouldnt-be-there-syncing-60fps-video-layers-canvas-hud-and-narrative-3o4g?ref=devdeals",
+      "title": "HERA-PVE: A Free, Read-Only Audit for Your Proxmox Lab",
+      "description": "Most homelab problems don't announce themselves. A backup job stops covering the VM you added last month. The backup server ends up living on the same box it's meant to protect. A storage pool creeps toward full. Nothing is broken, so nothing complains, and you find out on the da",
+      "url": "https://dev.to/theeromi/hera-pve-a-free-read-only-audit-for-your-proxmox-lab-46mh?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 28 Nov 2026",
