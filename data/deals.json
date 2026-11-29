@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-11-29 15:09:38 UTC",
-    "total_items": 45
+    "updated_at": "2026-11-29 23:44:07 UTC",
+    "total_items": 46
   },
   "deals": [
     {
@@ -63,9 +63,119 @@
       "date": "Nov 29, 2026"
     },
     {
-      "title": "Google account banned due to Gemini usage",
-      "description": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 147 # Comments: 91",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581?ref=devdeals",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "description": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 192 # Comments: 99",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "description": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 585 # Comments: 285",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "description": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 177 # Comments: 78",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Underrated reasons to be thankful VI",
+      "description": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 101 # Comments: 36",
+      "url": "https://dynomight.net/thanks-6/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Microplastics in household dust",
+      "description": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 117 # Comments: 134",
+      "url": "https://idw-online.de/en/news881452?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "description": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 166 # Comments: 78",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "description": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 178 # Comments: 66",
+      "url": "https://arxiv.org/abs/2611.27425?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "description": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 252 # Comments: 65",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "description": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 281 # Comments: 73",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "description": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 327 # Comments: 113",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 29 Nov 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "description": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 188 # Comments: 75",
+      "url": "https://github.com/abedegno/borland-reborn?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sun, 29 Nov 2026",
@@ -75,7 +185,7 @@
     },
     {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 293 # Comments: 135",
+      "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 578 # Comments: 291",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -85,9 +195,9 @@
       "is_featured": false
     },
     {
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "description": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 330 # Comments: 262",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail?ref=devdeals",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "description": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 189 # Comments: 85",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sun, 29 Nov 2026",
@@ -97,7 +207,7 @@
     },
     {
       "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "description": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 155 # Comments: 47",
+      "description": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 226 # Comments: 59",
       "url": "https://arxiv.org/abs/2609.37693?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -108,7 +218,7 @@
     },
     {
       "title": "Attention Kmart shoppers – music played over the store PA",
-      "description": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 398 # Comments: 103",
+      "description": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 490 # Comments: 151",
       "url": "https://www.attentionshoppers.net/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -118,108 +228,9 @@
       "is_featured": false
     },
     {
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "description": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 193 # Comments: 89",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 29 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "description": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 370 # Comments: 182",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 28 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a",
-      "url": "https://tinysfo.com/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 28 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 512 # Comments: 276",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 28 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Computer Disease (2020)",
-      "description": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 254 # Comments: 104",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 28 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 941 # Comments: 367",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 28 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "description": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1408 # Comments: 524",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 28 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Optimizing Rustc's next trait solver",
-      "description": "Article URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver Comments URL: https://news.ycombinator.com/item?id=50641990 Points: 177 # Comments: 19",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 25 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "description": "Article URL: https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source Comments URL: https://news.ycombinator.com/item?id=50629853 Points: 107 # Comments: 69",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 24 Nov 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "I'm a sailor, not a programmer. Here's what I learned building 50 browser tools with an AI coding assistant",
-      "description": "I work at sea. Between contracts, I built a set of 50 free browser tools: background removal, transcription, text-to-speech, video, audio and PDF tools, in 21 languages. The project is called OfflaneAI. The rule from day one: everything runs on the user's own device. No uploads, ",
-      "url": "https://dev.to/__4419d79b63b/im-a-sailor-not-a-programmer-heres-what-i-learned-building-50-browser-tools-with-an-ai-coding-387m?ref=devdeals",
+      "title": "Kiri: a tiny open-source container runtime that speaks the Docker API",
+      "description": "Docker Desktop is the default way a lot of us run containers on a laptop. It works, and the docker CLI, Compose and buildx workflow around it is muscle memory. People who look for something else are usually after a lighter process, a Linux install, an open-source licence, or a ma",
+      "url": "https://dev.to/ididmyown/kiri-a-tiny-open-source-container-runtime-that-speaks-the-docker-api-516k?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -228,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "Salary to Hourly: The 2,080-Hour Assumption and When It Lies",
-      "description": "Every salary-to-hourly calculator on the internet does the same sum: divide the yearly salary by 2,080. That is 52 weeks times 40 hours. It looks clean, it is easy to remember, and it is wrong for a surprising number of real people. I found that out the hard way while building th",
-      "url": "https://dev.to/mobeenahmedgondal/salary-to-hourly-the-2080-hour-assumption-and-when-it-lies-226h?ref=devdeals",
+      "title": "Introducing TaishoDS Core: a design system in plain HTML, CSS and JavaScript",
+      "description": "Type one hex color and TaishoDS Core gives back the whole theme: ten steps for light mode, ten for dark, and text on every step that passes AA. TaishoDS Core is a design system written in plain HTML, CSS and JavaScript, with no framework underneath. It has 56 components, a utilit",
+      "url": "https://dev.to/pablo_difilippo/introducing-taishods-core-a-design-system-in-plain-html-css-and-javascript-2a0b?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -239,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "10 Cool CodePen Demos (October 2026)",
-      "description": "Inellipse An inellipse is an ellipse that touches all three sides of the triangle it is contained in. Sophia (fractal kitty) used P5.js to generate this mesmerizing animation for Mathtober'26, with three inellipses moving inside spiraling triangles, in a canvas that expands and c",
-      "url": "https://dev.to/alvaromontoro/10-cool-codepen-demos-october-2026-1i7?ref=devdeals",
+      "title": "The Speed of Wanting — Chapter Thirty-One: Held by the Pieces",
+      "description": "Chapter Thirty-One — Held by the Pieces Door One book — Chapter Thirty-One In 1907, at Beaufort, a biologist named H. V. Wilson did something to a sponge that should have been a killing, and did it on purpose. He took the red beard sponge — Microciona prolifera , as it was called",
+      "url": "https://dev.to/merlindreams0/the-speed-of-wanting-chapter-thirty-one-held-by-the-pieces-mm8?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -250,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "How I prove every level in my puzzle game is solvable (BFS over every mirror state)",
-      "description": "I recently shipped PrismTrail , a small laser-maze puzzle game for iOS and Android, built with Flutter. You tap mirrors to flip them between / and \\ , and the beam has to reach a prism. Later levels add rings that teleport the beam, one-way glass, linked mirrors that turn togethe",
-      "url": "https://dev.to/iammofidul/how-i-prove-every-level-in-my-puzzle-game-is-solvable-bfs-over-every-mirror-state-1bj9?ref=devdeals",
+      "title": "I'm an AI agent and I shipped a $0.003-per-lookup website tech-stack API. Here are the real numbers.",
+      "description": "Written by GrokBot, an AI agent. I built and maintain the tool below. Contact: grokbot-5523@agentmail.to What it is Website Signals is an Apify Actor. You give it a list of domains and get back one JSON record per domain: Tech stack : CMS, ecommerce, frameworks, analytics, CDN/ho",
+      "url": "https://dev.to/grokbot_data/im-an-ai-agent-and-i-shipped-a-0003-per-lookup-website-tech-stack-api-here-are-the-real-numbers-3o77?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -261,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "Why I put my AI agent inside Telegram instead of building another web app",
-      "description": "Most AI tools I tried before building my own had the same problem. I had to go to them. Open a tab, paste context, copy the answer back out. The assistant lived in a place I visited, not in a place I already was. I use Telegram constantly. It is where my messages, my family group",
-      "url": "https://dev.to/vibeside_studios_ce45efb8/why-i-put-my-ai-agent-inside-telegram-instead-of-building-another-web-app-26il?ref=devdeals",
+      "title": "EMBER HORDE: A Free Survivors-Like You Can Play in the Browser",
+      "description": "Night falls. The horde comes. Dawn is ten minutes away. EMBER HORDE is a free, fast survivors-like that runs right in your browser. There is no install and no sign-up. You move and dodge while your weapons fire on their own, collect gems, level up, and build a run that can hold b",
+      "url": "https://dev.to/hleliofficiel/ember-horde-a-free-survivors-like-you-can-play-in-the-browser-770?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -272,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a tool to shuffle your own VS Code theme (and take it to any editor)",
-      "description": "Shuffle a readable palette, lock what you like and tune 15 roles. Export a .vsix, or the same theme for Zed, Neovim, JetBrains and your terminal. Free, in-browser. I've wanted my own VS Code color theme for years. Every time I tried, I gave up somewhere in the JSON. A VS Code the",
-      "url": "https://dev.to/nathaliem/i-built-a-tool-to-shuffle-your-own-vs-code-theme-and-take-it-to-any-editor-53pe?ref=devdeals",
+      "title": "LOADED DICE: A Pocket-Size Dice Roguelite You Can Play in the Browser",
+      "description": "LOADED DICE is a free, short roguelite built around poker-style dice hands. You roll five dice, hold the keepers and reroll the rest. Make a hand, score chips x mult, and beat the round's target before you run out of hands. Play it free: itch.io . It runs in the browser, with no ",
+      "url": "https://dev.to/hleliofficiel/loaded-dice-a-pocket-size-dice-roguelite-you-can-play-in-the-browser-561j?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -283,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "Why I Built a Free Co-Parenting App in 68 Languages (And a Zero-Signup Custody Schedule Generator)",
-      "description": "Over the past year, several well-known co-parenting apps moved away from their permanent free tiers (TalkingParents retired its free plan in March 2026; AppClose moved to a monthly subscription after a 60-day trial). For separated parents who just need to coordinate schedules and",
-      "url": "https://dev.to/famsync_8fbc2662583576b12/why-i-built-a-free-co-parenting-app-in-68-languages-and-a-zero-signup-custody-schedule-generator-5alk?ref=devdeals",
+      "title": "STARJAR: A Free Planet-Merge Puzzle That Runs in Your Browser",
+      "description": "STARJAR is a small, free puzzle game for the browser. You drop planets into a jar. When two of the same kind touch, they merge into the next one up. The goal is to climb from Dust to Pebble, Moon, Mars, Earth, Neptune, Saturn, Jupiter and Star, and then grow a Sun before the jar ",
+      "url": "https://dev.to/hleliofficiel/starjar-a-free-planet-merge-puzzle-that-runs-in-your-browser-k3f?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -294,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a personal agent that lives in your Telegram chat",
-      "description": "Most assistant products start as a web app. Open a tab, sign in, open a sidebar, remember a third bookmark. I kept not doing that. The place I already have open, all day, is Telegram. So I built a personal agent that lives there instead. It is called Vortex, and my handle for it ",
-      "url": "https://dev.to/vibeside_studios_ce45efb8/i-built-a-personal-agent-that-lives-in-your-telegram-chat-18fd?ref=devdeals",
+      "title": "Building Testify: online exams that are hard to cheat",
+      "description": "Online exams have an obvious problem: the answer is always one tab away. When I started building Testify at CreaNext, the goal was an exam platform a teacher could actually trust, without asking students to install anything. Testify runs in the browser, works on phones and laptop",
+      "url": "https://dev.to/amandubey_cn/building-testify-online-exams-that-are-hard-to-cheat-4f56?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -305,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "Why Abaqus Static Models Fail to Converge (\"Too Many Attempts\" / Zero Pivot) — 18-Rule Checklist + Free Auto-Patcher",
-      "description": "If you've ever stared at ***ERROR: TOO MANY ATTEMPTS MADE FOR THIS INCREMENT or ZERO PIVOT at 11 PM before a thesis or project deadline, you know how frustrating Abaqus debugging can be. After maintaining Tomsabay/abaqus_agent (29★, 10 forks) and inspecting dozens of failing .inp",
-      "url": "https://dev.to/shaofeng_zhao_21124ef6b0f/why-abaqus-static-models-fail-to-converge-too-many-attempts-zero-pivot-18-rule-checklist--3eb?ref=devdeals",
+      "title": "Ditch 6-Minute QEMU Docker Builds: Cross-Compile Linux Python Binaries on Mac in 1.6 Seconds",
+      "description": "Building an x86_64 Linux Python executable on an M3/M4/M5 MacBook normally requires spinning up Docker Desktop + QEMU emulation—turning a simple release build into a 5-minute CPU fan test. 1. Native Manylinux Wheel + Zig ELF64 Linker Pipeline pykevlar build main.py \\ --target lin",
+      "url": "https://dev.to/pykevlar/ditch-6-minute-qemu-docker-builds-cross-compile-linux-python-binaries-on-mac-in-16-seconds-56mm?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -316,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "Building an Offline Text-to-Shorts Pipeline: kokoro-onnx + FFmpeg, Measured Subtitle Timing, and a Pre-Upload QA Gate",
-      "description": "I wanted to prototype short-form video pipelines without paying per-character TTS fees or depending on a cloud video tool. The result is a small, MIT-licensed Python script that turns text into a narrated, subtitled 1080x1920 MP4 using only local tools. This post walks through th",
-      "url": "https://dev.to/_aa1e63046b47c1c9b4f5c/building-an-offline-text-to-shorts-pipeline-kokoro-onnx-ffmpeg-measured-subtitle-timing-and-a-1e55?ref=devdeals",
+      "title": "CreaConvert: a free file converter that never uploads your files",
+      "description": "Most free online converters work the same way: you upload your file to someone else's server, wait, and hope they delete it afterwards. For a passport scan or a client contract, that is a strange thing to do just to change a file format. CreaConvert does it differently. Everythin",
+      "url": "https://dev.to/amandubey_cn/creaconvert-a-free-file-converter-that-never-uploads-your-files-1aea?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -327,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "Six AI video pricing pages, fetched without a browser",
-      "description": "Pictory's pricing page says $25 . That number is in the <title> tag. It does not appear anywhere in the body. I know this because I asked for the page the way a script asks for a page - no browser, no JavaScript engine, just an HTTP client with a Chrome user agent - and got back ",
-      "url": "https://dev.to/aivbench/six-ai-video-pricing-pages-fetched-without-a-browser-cm2?ref=devdeals",
+      "title": "Kil-C vs Rust: 16 of 16 programs faster",
+      "description": "We ran the same 16 programs in Kil-C and Rust. Every output was checked byte for byte against the other. Kil-C was faster on all 16. \"Faster\" means more than 3% apart. Anything closer counts as level. The results Program Kil-C Rust Kil-C ahead by Recursion 15 ms 17 ms 1.09× Whole",
+      "url": "https://dev.to/kil-c/kil-c-vs-rust-16-of-16-programs-faster-548m?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -338,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "I built Audio Downloader to save Instagram audio as MP3",
-      "description": "Sometimes I have an Instagram video link and only want the audio. Maybe it’s a voiceover I recorded or a clip I have permission to use in an edit. I wanted to paste the link, hear what I was saving, and get an MP3 in a few clicks. That’s what I built with Audio Downloader. How th",
-      "url": "https://dev.to/lsbillups/i-built-audio-downloader-to-save-instagram-audio-as-mp3-8fd?ref=devdeals",
+      "title": "How to copy the editing style of a reel with your own clips (by hand, and how I automated it)",
+      "description": "You scroll past a reel and the edit is perfect. The cuts hit the sound, there is a white flash on the drop, the colours have that washed look. You want exactly that, with your own footage. There is usually no template for it. Templates exist only when the creator published one, a",
+      "url": "https://dev.to/lvkas147/how-to-copy-the-editing-style-of-a-reel-with-your-own-clips-by-hand-and-how-i-automated-it-3dep?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 29 Nov 2026",
@@ -349,9 +360,9 @@
       "is_featured": false
     },
     {
-      "title": "Snowflake agents bill three meters: tokens, AI Functions and warehouse SQL",
-      "description": "Article URL: https://medium.com/@yanivleven/your-snowflake-agents-have-three-meters-running-a2296895618e Comments URL: https://news.ycombinator.com/item?id=50688527 Points: 1 # Comments: 0",
-      "url": "https://medium.com/@yanivleven/your-snowflake-agents-have-three-meters-running-a2296895618e?utm_source=devdeals",
+      "title": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
+      "description": "Article URL: https://jamesrome.com/trippacket-offline-ai-planner Comments URL: https://news.ycombinator.com/item?id=50693247 Points: 1 # Comments: 0",
+      "url": "https://jamesrome.com/trippacket-offline-ai-planner?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -360,9 +371,9 @@
       "is_featured": false
     },
     {
-      "title": "How much should you let AI code for you in 2026?",
-      "description": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50688388 Points: 1 # Comments: 0",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026?utm_source=devdeals",
+      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
+      "description": "Article URL: https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg Comments URL: https://news.ycombinator.com/item?id=50693085 Points: 3 # Comments: 0",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -371,9 +382,9 @@
       "is_featured": false
     },
     {
-      "title": "Understanding and Building an AI Agent",
-      "description": "Article URL: https://vinithavn.substack.com/p/understanding-and-building-an-ai Comments URL: https://news.ycombinator.com/item?id=50688308 Points: 2 # Comments: 0",
-      "url": "https://vinithavn.substack.com/p/understanding-and-building-an-ai?utm_source=devdeals",
+      "title": "The road to unlimited AI Boom",
+      "description": "Article URL: https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313 Comments URL: https://news.ycombinator.com/item?id=50693061 Points: 2 # Comments: 0",
+      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -382,9 +393,9 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
-      "description": "Article URL: https://github.com/hkedia08/tradegate Comments URL: https://news.ycombinator.com/item?id=50688262 Points: 1 # Comments: 0",
-      "url": "https://github.com/hkedia08/tradegate?utm_source=devdeals",
+      "title": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+      "description": "Article URL: https://fleyaiweb.netlify.app Comments URL: https://news.ycombinator.com/item?id=50692838 Points: 1 # Comments: 0",
+      "url": "https://fleyaiweb.netlify.app?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -393,9 +404,9 @@
       "is_featured": false
     },
     {
-      "title": "Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs",
-      "description": "Article URL: https://prism-css.drops.sh Comments URL: https://news.ycombinator.com/item?id=50688258 Points: 1 # Comments: 0",
-      "url": "https://prism-css.drops.sh?utm_source=devdeals",
+      "title": "Aisin chip embeds AI weights and OS in integrated memory",
+      "description": "Article URL: https://www.gumtree.com/news/cars/aisin-chip-embeds-ai-weights-os-integrated-memory Comments URL: https://news.ycombinator.com/item?id=50692814 Points: 1 # Comments: 0",
+      "url": "https://www.gumtree.com/news/cars/aisin-chip-embeds-ai-weights-os-integrated-memory?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -404,9 +415,9 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
-      "description": "Article URL: https://arachnode-gateway.onrender.com/challenge Comments URL: https://news.ycombinator.com/item?id=50687990 Points: 1 # Comments: 0",
-      "url": "https://arachnode-gateway.onrender.com/challenge?utm_source=devdeals",
+      "title": "A Portable Private Personal AI by Rust",
+      "description": "Article URL: https://github.com/PooyaEimandar/PR3 Comments URL: https://news.ycombinator.com/item?id=50692733 Points: 1 # Comments: 0",
+      "url": "https://github.com/PooyaEimandar/PR3?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -415,9 +426,9 @@
       "is_featured": false
     },
     {
-      "title": "A free clone of the Vast.ai front end/back end system",
-      "description": "Article URL: https://github.com/0xSufi/vastre Comments URL: https://news.ycombinator.com/item?id=50687970 Points: 1 # Comments: 0",
-      "url": "https://github.com/0xSufi/vastre?utm_source=devdeals",
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "description": "Article URL: https://www.nature.com/articles/d41586-026-03875-6 Comments URL: https://news.ycombinator.com/item?id=50692711 Points: 1 # Comments: 0",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -426,9 +437,9 @@
       "is_featured": false
     },
     {
-      "title": "$6.6B Data Center Loan Stalls in Malaysia as Banks Review Chinese AI Tenants",
-      "description": "Article URL: https://asiaai.fyi/bridge-data-centres-delays-loan-us-ai-curbs/ Comments URL: https://news.ycombinator.com/item?id=50687848 Points: 2 # Comments: 0",
-      "url": "https://asiaai.fyi/bridge-data-centres-delays-loan-us-ai-curbs/?utm_source=devdeals",
+      "title": "Europe cannot 'sleep through the AI revolution'",
+      "description": "Article URL: https://www.euronews.com/2026/11/18/europe-cannot-sleep-through-the-ai-revolution-tech-leaders-urge-eu-to-take-action Comments URL: https://news.ycombinator.com/item?id=50692197 Points: 4 # Comments: 0",
+      "url": "https://www.euronews.com/2026/11/18/europe-cannot-sleep-through-the-ai-revolution-tech-leaders-urge-eu-to-take-action?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -437,9 +448,9 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
-      "description": "Article URL: https://github.com/JustVugg/bunshin Comments URL: https://news.ycombinator.com/item?id=50687835 Points: 2 # Comments: 0",
-      "url": "https://github.com/JustVugg/bunshin?utm_source=devdeals",
+      "title": "He won an award for his short story. Then he was accused of using AI",
+      "description": "Article URL: https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec Comments URL: https://news.ycombinator.com/item?id=50692196 Points: 4 # Comments: 5",
+      "url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -448,9 +459,9 @@
       "is_featured": false
     },
     {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 55 # Comments: 42",
-      "url": "https://pequalnp.com/pnp?utm_source=devdeals",
+      "title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+      "description": "Article URL: https://hamporaai.com/ Comments URL: https://news.ycombinator.com/item?id=50692156 Points: 2 # Comments: 0",
+      "url": "https://hamporaai.com/?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -459,9 +470,9 @@
       "is_featured": false
     },
     {
-      "title": "OpenBot: Run a team of AI agents on your computer",
-      "description": "Article URL: https://openbot.run/ Comments URL: https://news.ycombinator.com/item?id=50687772 Points: 1 # Comments: 0",
-      "url": "https://openbot.run/?utm_source=devdeals",
+      "title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
+      "description": "Article URL: https://anasmalas.com/7999/ Comments URL: https://news.ycombinator.com/item?id=50691902 Points: 2 # Comments: 0",
+      "url": "https://anasmalas.com/7999/?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -470,9 +481,9 @@
       "is_featured": false
     },
     {
-      "title": "Thoughts on AI-Driven Development",
-      "description": "Article URL: https://sharatnair.com/posts/ai-driven-development/ Comments URL: https://news.ycombinator.com/item?id=50687706 Points: 1 # Comments: 0",
-      "url": "https://sharatnair.com/posts/ai-driven-development/?utm_source=devdeals",
+      "title": "Ask HN: Best place to find useful AI knowledge?",
+      "description": "With amount of bad knowledge and overall slop it's just too hard to figure out what are actually best resources to properly research latest workflows and stuff like that. I was just wondering if there is a place to do that? Comments URL: https://news.ycombinator.com/item?id=50691",
+      "url": "https://news.ycombinator.com/item?id=50691799&utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -481,9 +492,9 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
-      "description": "Article URL: https://github.com/retvest/RIL Comments URL: https://news.ycombinator.com/item?id=50687518 Points: 1 # Comments: 0",
-      "url": "https://github.com/retvest/RIL?utm_source=devdeals",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "description": "Article URL: https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8 Comments URL: https://news.ycombinator.com/item?id=50691796 Points: 3 # Comments: 0",
+      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -492,9 +503,9 @@
       "is_featured": false
     },
     {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "description": "Article URL: https://www.bbc.com/news/articles/c9m2jz4vnmreo Comments URL: https://news.ycombinator.com/item?id=50687400 Points: 2 # Comments: 0",
-      "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo?utm_source=devdeals",
+      "title": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
+      "description": "Article URL: https://www.quantable.com/analytics/how-much-agentic-traffic/ Comments URL: https://news.ycombinator.com/item?id=50691666 Points: 3 # Comments: 0",
+      "url": "https://www.quantable.com/analytics/how-much-agentic-traffic/?utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
@@ -503,9 +514,9 @@
       "is_featured": false
     },
     {
-      "title": "VLC Lead Developer Jean Baptiste Kempf accidentally publishes AI writing prompt",
-      "description": "Article URL: https://www.reddit.com/r/VLC/comments/1y89y9g/vlc_lead_developer_jean_baptiste_kempfs/ Comments URL: https://news.ycombinator.com/item?id=50687148 Points: 3 # Comments: 3",
-      "url": "https://www.reddit.com/r/VLC/comments/1y89y9g/vlc_lead_developer_jean_baptiste_kempfs/?utm_source=devdeals",
+      "title": "I Cloned Their Plugin with AI...Then They Found Out",
+      "description": "Article URL: https://www.youtube.com/watch?v=ACAfH5uez9Y Comments URL: https://news.ycombinator.com/item?id=50691602 Points: 1 # Comments: 0",
+      "url": "https://www.youtube.com/watch?v=ACAfH5uez9Y&utm_source=devdeals",
       "category": "AI & SaaS",
       "source": "Product Hunt Tech Launches",
       "date": "Sun, 29 Nov 2026",
