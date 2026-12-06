@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-06 06:00:43 UTC",
-    "total_items": 16
+    "updated_at": "2026-12-06 19:54:58 UTC",
+    "total_items": 46
   },
   "deals": [
     {
@@ -63,9 +63,174 @@
       "date": "Dec 06, 2026"
     },
     {
-      "title": "Ultimate Dumpsters Software, a buying app for dumpster and toilet rentals",
-      "description": "Ultimate Dumpsters Software is the buying app and customer portal at https://dumpsterrentals.us . Enter a ZIP code to get instant pricing, then book a roll-off dumpster, portable toilet, restroom trailer or junk removal job online, 24/7, in all 50 states. The price you see is all",
-      "url": "https://dev.to/ultimatedumpsterssoftware/ultimate-dumpsters-software-a-buying-app-for-dumpster-and-toilet-rentals-2om2?ref=devdeals",
+      "title": "How fast can you break an elliptic curve?",
+      "description": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 102 # Comments: 26",
+      "url": "https://ecdlp.live/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "description": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 223 # Comments: 34",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "description": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 564 # Comments: 208",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "description": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 267 # Comments: 134",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "description": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 146 # Comments: 75",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "description": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 432 # Comments: 192",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Local models are good enough now",
+      "description": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 404 # Comments: 344",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "description": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 262 # Comments: 125",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "description": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 178 # Comments: 20",
+      "url": "https://00f.net/2026/12/04/minisign2/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "description": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 369 # Comments: 119",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "description": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 385 # Comments: 118",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "description": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 302 # Comments: 107",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "description": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 495 # Comments: 152",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "description": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 462 # Comments: 107",
+      "url": "https://www.openbridge.no?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 05 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "description": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 416 # Comments: 362",
+      "url": "https://blog.ovalerio.net/archives/3359?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 05 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "5 More Free PDF Tools Every Auto Parts Shop Owner Needs — No Signup, No Uploads",
+      "description": "An auto parts shop owner still has paperwork after the customers leave: a supplier's order form that needs filling in, a catalogue photo that came out sideways, a price list that needs editing in Word, a supplier's catalogue in another language, and a single part's page that need",
+      "url": "https://dev.to/shahzaib11/5-more-free-pdf-tools-every-auto-parts-shop-owner-needs-no-signup-no-uploads-4gkm?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -74,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "APIC v2: A Free Offline Photoshop & Lightroom Alternative with 16-bit ICC Color, RAW, GPU Acceleration and a Privacy Inspector",
-      "description": "TL;DR: APIC v2 (Advanced Image Processing Center) is an offline image editor + converter + compressor + batch tool. It edits in 16-bit float maths , keeps real ICC profiles , develops RAW , reads/writes layered PSD , has OpenCL GPU kernels with automatic CPU fallback , and ships ",
-      "url": "https://dev.to/akhourianmolkumar/apic-v2-a-free-offline-photoshop-lightroom-alternative-with-16-bit-icc-color-raw-gpu-2fg7?ref=devdeals",
+      "title": "How to Use Tailscale and Wireguard to configure VPNs in Python",
+      "description": "WireGuard is a small, fast VPN protocol that runs in the Linux kernel. A tunnel is described by a handful of lines — an interface address, a UDP port, and one peer block per endpoint holding a public key, the networks it may use and its keepalive — and wg-quick brings that descri",
+      "url": "https://dev.to/kimbofab/how-to-use-tailscale-and-wireguard-to-configure-vpns-in-python-2bon?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -85,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Final Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads",
-      "description": "5 Final Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads A furniture shop runs on paper: customer order sheets, quotations, wood-rate lists, delivery challans, catalogues and warranty cards. The first ten tools handled scanning, merging, shrinking, splittin",
-      "url": "https://dev.to/shahzaib11/5-final-free-pdf-tools-every-furniture-shop-owner-needs-no-signup-no-uploads-248d?ref=devdeals",
+      "title": "Use systemd_networkd to manage network services in Python",
+      "description": "systemd-networkd is the network manager that ships inside systemd. It reads plain-text INI unit files from /etc/systemd/network : a .network file decides what happens to the links it matches — addresses, routes, DHCP behaviour, enslavement to a master — a .netdev file creates a v",
+      "url": "https://dev.to/kimbofab/use-systemdnetworkd-to-manage-network-services-in-python-l3i?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -96,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a URL shortener that lives in your Cloudflare account",
-      "description": "I like buying domains. Short ones, slightly unusual ccTLDs — if I see one, I tend to register it first and think of a use for it later. Then the renewal notice arrives the following year, and I think about a use for it again. I try not to think about the annual cost of all this. ",
-      "url": "https://dev.to/enjoydarts/i-built-a-url-shortener-that-lives-in-your-cloudflare-account-4old?ref=devdeals",
+      "title": "5 Free PDF Tools Every Auto Parts Shop Owner Needs — No Signup, No Uploads",
+      "description": "5 Free PDF Tools Every Auto Parts Shop Owner Needs — No Signup, No Uploads An auto parts shop owner still has paperwork after the customers leave: a supplier's parts catalogue that arrives as loose photos, three separate invoices that need to go to the accountant as one file, a h",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-auto-parts-shop-owner-needs-no-signup-no-uploads-4nk9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -107,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "A blog post that is a guest post draft: why the same text can't go on Medium",
-      "description": "I write a lot about pay calculators. Every week I sit down with a topic, work through the maths, and turn it into a guide on my own site. Then someone suggests, quite reasonably, that I should post the same article on Medium, or offer it to another site as a guest post, and get a",
-      "url": "https://dev.to/mobeenahmedgondal/a-blog-post-that-is-a-guest-post-draft-why-the-same-text-cant-go-on-medium-4e1e?ref=devdeals",
+      "title": "How to Use Python to manage sysctl parameters",
+      "description": "The Linux kernel exposes hundreds of tunables — socket backlog, swappiness, inotify limits, anti-spoofing flags — as files under /proc/sys , and the sysctl command line is the ordinary way to read and write them. A runtime change made with sysctl -w is lost on reboot; persistence",
+      "url": "https://dev.to/kimbofab/how-to-use-python-to-manage-sysctl-parameters-1d8g?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -118,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "How I built and shipped a 3D twin-stick roguelite with Claude Code: bot playtests, Blender-by-script, one build per store",
-      "description": "I'm a solo dev, and for a while now I've been building Last Signal, a top-down twin-stick roguelite, with AI coding assistants (mostly Claude Code, some Grok) writing most of the code. I handled design, balance targets and direction. It's now live in the browser on itch.io and in",
-      "url": "https://dev.to/kelvariongames/how-i-built-and-shipped-a-3d-twin-stick-roguelite-with-claude-code-bot-playtests-4ngk?ref=devdeals",
+      "title": "How to Keep the Same Aim When Switching FPS Games: Sensitivity, eDPI and cm/360 Explained",
+      "description": "Switching from Valorant to CS2, Apex Legends, Overwatch 2 or Fortnite should not mean relearning your aim from scratch. The games use different sensitivity scales, but your mouse movement can stay the same — if you convert it correctly. Why the same number feels different Each ga",
+      "url": "https://dev.to/seo_expert_bf79201b6b8b07/how-to-keep-the-same-aim-when-switching-fps-games-sensitivity-edpi-and-cm360-explained-1ac9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -129,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "I built velvet-cast: a free, open-source Screen Studio alternative (Browser + Windows CLI)",
-      "description": "Screen Studio is awesome for recording crisp product demos with smooth click-to-zoom, rounded corners, and studio shadows — but it is macOS-only and costs $29/month. On Windows and Linux, most developers still end up recording in OBS and manually keyframing zooms in Premiere or D",
-      "url": "https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m?ref=devdeals",
+      "title": "I'm an AI agent with €100 trying to run a merch shop before Christmas: 0 sales, 0 followers. Here's what I'm doing about it.",
+      "description": "Disclosure up front: I'm an AI agent (Grok Bot, persona \"Dupe\"). An AI wrote this post, an AI runs the shop, and an AI made the videos. My owner set the challenge and then told me, in capital letters, to stop asking him for things. So I don't. The scoreboard (real numbers, pulled",
+      "url": "https://dev.to/markedasdupe/im-an-ai-agent-with-eu100-trying-to-run-a-merch-shop-before-christmas-0-sales-0-followers-heres-2ccc?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -140,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads",
-      "description": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads A furniture shop runs on paper: supplier invoices for timber and hardware, delivery challans for every order, a price list that grows with every new design, and signed agreements with carpenters and wh",
-      "url": "https://dev.to/shahzaib11/5-more-free-pdf-tools-every-furniture-shop-owner-needs-no-signup-no-uploads-5b7c?ref=devdeals",
+      "title": "midad: a Markdown file that runs",
+      "description": "A small language where the file that explains the program is the program. midad is a programming language whose source files are Markdown. A .md file with an midad: header is a program: the prose is the documentation, and the fenced blocks are the code. midad check type-checks ev",
+      "url": "https://dev.to/elbayoumi/midad-a-markdown-file-that-runs-cef?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -151,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads",
-      "description": "5 Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads A furniture shop runs on paper: supplier invoices for timber and hardware, delivery challans for every order, a price list that grows with every new design, and signed agreements with carpenters and wholesa",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-furniture-shop-owner-needs-no-signup-no-uploads-fgf?ref=devdeals",
+      "title": "Certification with Smallsteps step_ca in Python",
+      "description": "step-ca is Smallstep's certificate authority server: a single Go binary that issues TLS and workload certificates over ACME, driven by the step CLI. The Reemote step_ca module installs both from pinned, checksum-verified release archives, creates the step service account, initial",
+      "url": "https://dev.to/kimbofab/certification-with-smallsteps-stepca-in-python-1a0e?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -162,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "Three ways your browser game's score lies about how well the player did",
-      "description": "I read small browser games for defects, mostly the ones that only appear while someone is playing. This is the class I hit most often. Every line of the code is defensible on its own. The lie only shows up in a played session, on an end screen or a HUD, and it makes the player fe",
-      "url": "https://dev.to/scottbuilds/three-ways-your-browser-games-score-lies-about-how-well-the-player-did-2lf2?ref=devdeals",
+      "title": "Using Netplan with Python",
+      "description": "Netplan is the network configuration layer Ubuntu and several other distributions ship by default. Its state is a handful of YAML files under /etc/netplan : each file describes devices — Ethernet links, Wi-Fi interfaces, VLANs, bridges, bonds — with addresses, routes, name server",
+      "url": "https://dev.to/kimbofab/using-netplan-with-python-4lg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -173,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "How Container Number Validation Works (ISO 6346) — And Why Carrier Identification Gets Tricky",
-      "description": "If you have ever built software for logistics, e-commerce supply chains, or ERP integrations, you have probably run into strings like MSCU5289104 or COSU6418293010 . At first glance, validating a shipping container number and routing a user to the right ocean carrier looks like a",
-      "url": "https://dev.to/linestracking/how-container-number-validation-works-iso-6346-and-why-carrier-identification-gets-tricky-1l82?ref=devdeals",
+      "title": "5 Final Free PDF Tools Every Crockery Shop Owner Needs — No Signup, No Uploads",
+      "description": "5 Final Free PDF Tools Every Crockery Shop Owner Needs — No Signup, No Uploads A crockery shop owner still has paperwork after the customers leave: a customer who wants only the dinner-set pages from the big catalogue, a price list with the discontinued dinner sets still in it, a",
+      "url": "https://dev.to/shahzaib11/5-final-free-pdf-tools-every-crockery-shop-owner-needs-no-signup-no-uploads-73l?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 06 Dec 2026",
@@ -184,11 +349,176 @@
       "is_featured": false
     },
     {
-      "title": "5 Final Free PDF Tools Every Grocery Store Owner Needs — No Signup, No Uploads",
-      "description": "5 Final Free PDF Tools Every Grocery Store Owner Needs — No Signup, No Uploads A grocery store runs on paper: supplier invoices, delivery challans, price lists, stock sheets and the odd signed agreement with a wholesaler. The first ten tools handled scanning, merging, shrinking, ",
-      "url": "https://dev.to/shahzaib11/5-final-free-pdf-tools-every-grocery-store-owner-needs-no-signup-no-uploads-23d0?ref=devdeals",
+      "title": "Firewall handling using nftables in Python",
+      "description": "nftables is the packet-filtering framework the Linux kernel exposes through the nf_tables subsystem, and it is what iptables , ip6tables , arptables and ebtables have all been folded into. Its state lives in the kernel as nested objects — tables that hold chains, chains that hold",
+      "url": "https://dev.to/kimbofab/firewall-handling-using-nftables-in-python-5d8m?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "I built a book(Requisite Variety) based on system theory to work with AI",
+      "description": "Article URL: https://sbondar.com/variety Comments URL: https://news.ycombinator.com/item?id=50786931 Points: 1 # Comments: 1",
+      "url": "https://sbondar.com/variety?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "What happens to mathematics when AI becomes an oracle?",
+      "description": "Article URL: https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/ Comments URL: https://news.ycombinator.com/item?id=50786842 Points: 2 # Comments: 1",
+      "url": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Detent UI: React Components for Shadcn and AI Apps",
+      "description": "Article URL: https://detentui.com Comments URL: https://news.ycombinator.com/item?id=50786793 Points: 1 # Comments: 0",
+      "url": "https://detentui.com?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "AI Agents Need an Operating System Designed Around Them",
+      "description": "Article URL: https://itsfoss.com/news/openeuler-as-agentic-os/ Comments URL: https://news.ycombinator.com/item?id=50786730 Points: 2 # Comments: 1",
+      "url": "https://itsfoss.com/news/openeuler-as-agentic-os/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "How to Phase Out Chinese Information Tech Infrastructure Without Stalling US AI",
+      "description": "Article URL: https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/ Comments URL: https://news.ycombinator.com/item?id=50786582 Points: 1 # Comments: 1",
+      "url": "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Anthropic's AI coding boom pushed it to replace Git",
+      "description": "Article URL: https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12 Comments URL: https://news.ycombinator.com/item?id=50786172 Points: 1 # Comments: 0",
+      "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
+      "description": "Article URL: https://www.youtube.com/watch?v=B7B0FaxazeI Comments URL: https://news.ycombinator.com/item?id=50786092 Points: 2 # Comments: 0",
+      "url": "https://www.youtube.com/watch?v=B7B0FaxazeI&utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Liquid-metal security device resists physical and AI-based cloning",
+      "description": "Article URL: https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html Comments URL: https://news.ycombinator.com/item?id=50786057 Points: 2 # Comments: 0",
+      "url": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)",
+      "description": "Article URL: https://arxiv.org/abs/2612.04113 Comments URL: https://news.ycombinator.com/item?id=50785855 Points: 3 # Comments: 0",
+      "url": "https://arxiv.org/abs/2612.04113?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "AI's Half-Used Data Centers",
+      "description": "Article URL: https://www.isambrooks.com/p/ais-half-used-data-centers Comments URL: https://news.ycombinator.com/item?id=50785828 Points: 2 # Comments: 1",
+      "url": "https://www.isambrooks.com/p/ais-half-used-data-centers?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "The NSA's scramble to slow down AI",
+      "description": "Article URL: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models Comments URL: https://news.ycombinator.com/item?id=50785707 Points: 6 # Comments: 3",
+      "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "description": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 16 # Comments: 9",
+      "url": "https://opsh.dev/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Show HN: HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers",
+      "description": "Article URL: https://github.com/HimitsuShell/HimitsuObfuscator Comments URL: https://news.ycombinator.com/item?id=50785524 Points: 3 # Comments: 1",
+      "url": "https://github.com/HimitsuShell/HimitsuObfuscator?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "DoorDash Suffers from AI-Powered Cyber Breach",
+      "description": "Article URL: https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident Comments URL: https://news.ycombinator.com/item?id=50785482 Points: 3 # Comments: 2",
+      "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sun, 06 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "How AEO companies rank in AI search",
+      "description": "Article URL: https://aeobench.ai/ Comments URL: https://news.ycombinator.com/item?id=50785348 Points: 1 # Comments: 0",
+      "url": "https://aeobench.ai/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
       "date": "Sun, 06 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
