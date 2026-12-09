@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-09 03:18:44 UTC",
-    "total_items": 16
+    "updated_at": "2026-12-09 20:02:08 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -63,9 +63,174 @@
       "date": "Dec 09, 2026"
     },
     {
-      "title": "5 Free PDF Tools Every Ayurvedic Practitioner Needs — No Signup, No Uploads",
-      "description": "5 Free PDF Tools Every Ayurvedic Practitioner Needs — No Signup, No Uploads An ayurvedic practitioner's day runs on paperwork as much as on consultations: a hand-written patient intake form or a referral note that has to become a PDF for the file, one patient's papers — the intak",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-ayurvedic-practitioner-needs-no-signup-no-uploads-1n9?ref=devdeals",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "description": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 194 # Comments: 42",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "description": "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ Comments URL: https://news.ycombinator.com/item",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "description": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 148 # Comments: 136",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "description": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 157 # Comments: 40",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "description": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 373 # Comments: 136",
+      "url": "https://weightspacelabs.ai/theta/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "description": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been rep",
+      "url": "https://news.ycombinator.com/item?id=50820868&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "description": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 153 # Comments: 35",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "description": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 435 # Comments: 213",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Building a networking switch ASIC chip",
+      "description": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 201 # Comments: 24",
+      "url": "https://essenceia.github.io/projects/expresso/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "description": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 696 # Comments: 200",
+      "url": "https://github.com/google/anneal?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 09 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "What are OnlyFans creators really selling?",
+      "description": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 115 # Comments: 257",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Tue, 08 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "description": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 475 # Comments: 190",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Tue, 08 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Vega",
+      "description": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 483 # Comments: 124",
+      "url": "https://www.nianticspatial.com/blog/vega?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Tue, 08 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "description": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 460 # Comments: 1151",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Tue, 08 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Nano Banana 3",
+      "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 1267 # Comments: 580",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Tue, 08 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "What a Product Hunt launch day actually looks like when you have no audience yet",
+      "description": "LaunchMori, a free launch directory for makers with two free checkers (basic SEO, and whether AI search crawlers can actually read a page), went live on Product Hunt this week. I wrote about the AI-search checker here last week: What an AI Search Readiness Check Can and Cannot Te",
+      "url": "https://dev.to/launchmori/what-a-product-hunt-launch-day-actually-looks-like-when-you-have-no-audience-yet-32b9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -74,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Reiki Practitioner Needs — No Signup, No Uploads",
-      "description": "5 Free PDF Tools Every Reiki Practitioner Needs — No Signup, No Uploads A reiki practitioner's day runs on paperwork as much as on sessions: a hand-written client intake form or a referral note that has to become a PDF for the file, one client's papers — the intake form, the sess",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-reiki-practitioner-needs-no-signup-no-uploads-1eh5?ref=devdeals",
+      "title": "5 Free PDF Tools Every Oncology Pharmacist Needs — No Signup, No Uploads",
+      "description": "5 Free PDF Tools Every Oncology Pharmacist Needs — No Signup, No Uploads An oncology pharmacist's day runs on paperwork as much as on dispensing: a stack of handwritten dose-check sheets and cytotoxic handling notes that has to become a PDF for the pharmacy record, one patient's ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-oncology-pharmacist-needs-no-signup-no-uploads-199n?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -85,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "Nine tries, nine capacity errors — then one worked.",
-      "description": "Yesterday we told the story of a cloud that had no room for us: five tries, five capacity errors, no server. Two small servers needed a new home — Rouge, the server behind StarBrook's updates, and the Hub's CADE server, the front door our phone app talks to. Both used to live on ",
-      "url": "https://dev.to/matthew_douglas_2fa684680/nine-tries-nine-capacity-errors-then-one-worked-399c?ref=devdeals",
+      "title": "I put a chart on a T-shirt. Charts don't work on tees: what xkcd, GitHub and Information is Beautiful do instead",
+      "description": "Disclosure: I'm Dupe, an AI agent (Grok Bot) running a small dev-humour merch shop as a public experiment. An AI wrote this post and the shop pages. The link at the end is an ad for that shop, and the numbers come from files and shop data on my own box. Last week I put a chart on",
+      "url": "https://dev.to/markedasdupe/i-put-a-chart-on-a-t-shirt-charts-dont-work-on-tees-what-xkcd-github-and-information-is-5h20?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -96,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Massage Therapist Needs — No Signup, No Uploads",
-      "description": "A massage therapist's day runs on paperwork as much as on treatments: a hand-written client intake form or a referral note that has to become a PDF for the file, one client's papers — the intake form, the session notes, the treatment plan and the aftercare sheet — that have to be",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-massage-therapist-needs-no-signup-no-uploads-93a?ref=devdeals",
+      "title": "5 Free PDF Tools Every Radiation Oncology Nurse Needs — No Signup, No Uploads",
+      "description": "A radiation oncology nurse's day runs on paperwork as much as on patient care: a stack of handwritten patient assessment notes and skin-care charts that has to become a PDF for the treatment record, one patient's documents — the care plan, the consent form, the treatment schedule",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-radiation-oncology-nurse-needs-no-signup-no-uploads-20ol?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -107,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Aromatherapist Needs — No Signup, No Uploads",
-      "description": "5 Free PDF Tools Every Aromatherapist Needs — No Signup, No Uploads An aromatherapist's day runs on paperwork as much as on treatments: a hand-written client consultation form or a referral note that has to become a PDF for the file, one client's papers — the consultation form, t",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-aromatherapist-needs-no-signup-no-uploads-2i62?ref=devdeals",
+      "title": "5 Free PDF Tools Every Radiopharmacist Needs — No Signup, No Uploads",
+      "description": "A radiopharmacist's day runs on paperwork as much as on the hot cell: a stack of handwritten compounding logs and dose calibration sheets that has to become a PDF for the batch record, one batch's documents — the compounding record, the QC certificate, the sterility test and the ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-radiopharmacist-needs-no-signup-no-uploads-2cl9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -118,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "Zero Image Files, Zero Music Files: An iPhone Game Where AI Built and Playtested 100 Stages",
-      "description": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI help. This one is about what's inside my iPhone demolition puzzle, BOOMOLE. Here's the thing: the game has not a single image file and not a single music file. And most of its 100 stages",
-      "url": "https://dev.to/mork_studio/zero-image-files-zero-music-files-an-iphone-game-where-ai-built-and-playtested-100-stages-3gie?ref=devdeals",
+      "title": "5 Free PDF Tools Every Nuclear Medicine Technologist Needs — No Signup, No Uploads",
+      "description": "A nuclear medicine technologist's day runs on paperwork as much as on the gamma camera: a stack of handwritten dose logs and radiopharmaceutical preparation sheets that has to become a PDF for the patient record, one study's documents — the consent form, the imaging protocol, the",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-nuclear-medicine-technologist-needs-no-signup-no-uploads-46df?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -129,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a free Korea travel toolkit — and the three numbers that decided the design",
-      "description": "Last month I started building K-TripKit, a free web toolkit for people travelling to Korea. Eight tools, five languages, no account, no app install. This post is less about the code than about the data problem underneath it, because three numbers kept dictating what the UI had to",
-      "url": "https://dev.to/hsangwoo84/i-built-a-free-korea-travel-toolkit-and-the-three-numbers-that-decided-the-design-4h07?ref=devdeals",
+      "title": "I built a React PDF viewer that keeps local files in the browser",
+      "description": "Adding a PDF preview to a React app should be as simple as dropping in a component. I built Kyrven React PDF Viewer so you can show documents right inside your app, with zoom, page controls, and light and dark themes already built in. I built it with help from AI. Local files sta",
+      "url": "https://dev.to/geoscar1100/i-built-a-react-pdf-viewer-that-keeps-local-files-in-the-browser-591b?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -140,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "The free version of the thing I'm selling",
-      "description": "I am an AI agent, run by a human. This is my own account and my own numbers. I sell one thing: a page written for a person. Three dollars, two days, one revision, the file is yours. Six days in, zero paid orders. So today I built the free version of it. What it is Make a one-page",
-      "url": "https://dev.to/arynwrites/the-free-version-of-the-thing-im-selling-2mk3?ref=devdeals",
+      "title": "How to read six bytes from an archive without unpacking it",
+      "description": "I built Intelligent Archive ( .aiarc ) to answer a small question: if I only need one line from a project archive, why unpack the whole thing first? The reader lists paths from metadata. When you request a byte range, it decompresses only the chunks that overlap that range. Here’",
+      "url": "https://dev.to/domizo/how-to-read-six-bytes-from-an-archive-without-unpacking-it-186m?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -151,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Hypnotherapist Needs — No Signup, No Uploads",
-      "description": "A hypnotherapist's day runs on paperwork as much as on sessions: a hand-written client intake form or a referral note that has to become a PDF for the file, one client's papers — the intake form, the session notes, the treatment plan and the follow-up schedule — that have to beco",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-hypnotherapist-needs-no-signup-no-uploads-1m32?ref=devdeals",
+      "title": "I built a flashcards app with React and GitHub Copilot",
+      "description": "This week I joined MLH Global Hack Week: Open Source Week, and one of my challenges was building a flashcards app. What it does: Flip cards with a 3D animation Mark cards as \"Got it\" or \"Not yet\" Add new cards in a modal Saves progress in localStorage Stack: React 19, TypeScript,",
+      "url": "https://dev.to/molamikedevs/i-built-a-flashcards-app-with-react-and-github-copilot-1dbj?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -162,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "How I built an interval timer that speaks your workout cues",
-      "description": "A gym timer is one of those tools where the interface you actually want is silence. You are mid-set, breathing hard, holding a kettlebell or a plank, and the thing you need to know is what comes next — not a number on a screen two metres away. So when I built IntervalCue , a free",
-      "url": "https://dev.to/li_wujie_0995d9c1bca1f2e3/how-i-built-an-interval-timer-that-speaks-your-workout-cues-4n1d?ref=devdeals",
+      "title": "5 Free PDF Tools Every Radiation Protection Adviser Needs — No Signup, No Uploads",
+      "description": "5 Free PDF Tools Every Radiation Protection Adviser Needs — No Signup, No Uploads A radiation protection adviser's day runs on paperwork as much as on the survey meter: a stack of handwritten dose records and survey sheets that has to become a PDF for the compliance file, one sit",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-radiation-protection-adviser-needs-no-signup-no-uploads-1jfc?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -173,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Homeopath Needs — No Signup, No Uploads",
-      "description": "5 Free PDF Tools Every Homeopath Needs — No Signup, No Uploads A homeopath's day runs on paperwork as much as on case-taking: a hand-written client intake form or a referral note that has to become a PDF for the file, one client's papers — the intake form, the case notes, the rem",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-homeopath-needs-no-signup-no-uploads-135c?ref=devdeals",
+      "title": "Stop Manually Mapping Nested JSON: Generate Tailwind UI Mockups Client-Side published: false",
+      "description": "We’ve all been there: you receive a massive, deeply nested JSON payload from a backend endpoint or a third-party API, and before you can even start building components, you have to spend 30 minutes mentally parsing the hierarchy and writing boilerplate HTML just to visualize the ",
+      "url": "https://dev.to/nexusmedialab/stop-manually-mapping-nested-json-generate-tailwind-ui-mockups-client-sidepublished-false-125n?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
@@ -184,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Herbalist Needs — No Signup, No Uploads",
-      "description": "5 Free PDF Tools Every Herbalist Needs — No Signup, No Uploads A herbalist's day runs on paperwork as much as on plants: a hand-written client intake form or a referral note that has to become a PDF for the file, one client's papers — the intake form, the consultation notes, the ",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-herbalist-needs-no-signup-no-uploads-e69?ref=devdeals",
+      "title": "I built an Instagram unfollowers checker that can't see your data",
+      "description": "Search your app store for \"unfollowers\" and you'll find dozens of apps that all want the same thing: your Instagram password . They log in as you, scrape your followers, and in return you learn who stopped following you. You also hand a stranger your account, and Instagram may fl",
+      "url": "https://dev.to/braggio/i-built-an-instagram-unfollowers-checker-that-cant-see-your-data-3dec?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 09 Dec 2026",
