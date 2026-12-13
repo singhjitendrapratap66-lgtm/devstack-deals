@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-12 21:39:32 UTC",
-    "total_items": 27
+    "updated_at": "2026-12-13 11:53:51 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -18,7 +18,7 @@
       "estimated_payout": "$25 per active referral",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 12, 2026"
+      "date": "Dec 13, 2026"
     },
     {
       "title": "GitHub Student Developer Pack (Free SaaS Suite)",
@@ -32,7 +32,7 @@
       "estimated_payout": "Organic Traffic Driver",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 12, 2026"
+      "date": "Dec 13, 2026"
     },
     {
       "title": "Supabase - Open Source Firebase Alternative",
@@ -46,7 +46,7 @@
       "estimated_payout": "20% recurring",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 12, 2026"
+      "date": "Dec 13, 2026"
     },
     {
       "title": "AppSumo AI Productivity & Lifetime SaaS Deals",
@@ -60,11 +60,110 @@
       "estimated_payout": "15% - 25% per transaction",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 12, 2026"
+      "date": "Dec 13, 2026"
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "description": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 189 # Comments: 87",
+      "url": "https://safe-c-project.github.io/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 13 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "description": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 108 # Comments: 8",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 13 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "description": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Point",
+      "url": "https://news.ycombinator.com/item?id=50872798&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 13 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "description": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 214 # Comments: 85",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 13 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "description": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 384 # Comments: 213",
+      "url": "https://math.mit.edu/~drew/erh/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 12 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "description": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 552 # Comments: 255",
+      "url": "https://science.caseyhandmer.com/alzheimers/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 12 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "description": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 129 # Comments: 5",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 12 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "description": "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 118 # Comments: 17",
+      "url": "https://github.com/Pauli1Go/a12z-linux?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 12 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "description": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 329 # Comments: 106",
+      "url": "https://pet-the-cat.pages.dev/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 12 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
     },
     {
       "title": "The abc conjecture [pdf]",
-      "description": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 363 # Comments: 360",
+      "description": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 567 # Comments: 527",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -75,7 +174,7 @@
     },
     {
       "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 187 # Comments: 36",
+      "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 353 # Comments: 104",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -85,9 +184,9 @@
       "is_featured": false
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "description": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 187 # Comments: 38",
-      "url": "https://github.com/McFredward/TableTop-Beamer?ref=devdeals",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "description": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 241 # Comments: 159",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sat, 12 Dec 2026",
@@ -96,9 +195,9 @@
       "is_featured": false
     },
     {
-      "title": "Where we live, and where we don't",
-      "description": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 130 # Comments: 53",
-      "url": "https://wherewelive.bogachev.fr/?ref=devdeals",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "description": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 348 # Comments: 71",
+      "url": "https://github.com/McFredward/TableTop-Beamer?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sat, 12 Dec 2026",
@@ -118,9 +217,9 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "description": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 183 # Comments: 108",
-      "url": "https://github.com/plainprince/pwb?ref=devdeals",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "description": "Article URL: https://www.bbc.co.uk/news/articles/cw62p1pevy79o Comments URL: https://news.ycombinator.com/item?id=50861722 Points: 233 # Comments: 58",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sat, 12 Dec 2026",
@@ -129,188 +228,133 @@
       "is_featured": false
     },
     {
-      "title": "Apple Store subscription trial sign-ups",
-      "description": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 457 # Comments: 267",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 12 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "description": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 644 # Comments: 187",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 12 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Notes on the TRACE Act",
-      "description": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 327 # Comments: 139",
-      "url": "https://neilmacintyre.com/posts/trace-act/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 12 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "How Diplomats See the World",
-      "description": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 575 # Comments: 146",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 12 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Stop the STOP CSAM Act",
-      "description": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 819 # Comments: 260",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 11 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "google-notebook-like-app",
-      "description": "📚 What if you could turn your messy lecture PDFs into an AI study assistant that answers strictly from your own course material—complete with exact page citations? That’s the challenge I tackled by building Studyspace (Mini-NotebookLM), a full-stack RAG (Retrieval-Augmented Gener",
-      "url": "https://dev.to/acha_essenhaji/google-notebook-like-app-84d?ref=devdeals",
+      "title": "5 Free PDF Tools Every Triangle Maker Needs — No Signup, No Uploads",
+      "description": "A triangle maker's day runs on paperwork as much as on bending a steel rod into an open triangular shape with one corner left unjoined, choosing the rod diameter and temper, grinding and polishing the corners, fitting a hanging loop and cord, pairing it with a metal striker, and ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-triangle-maker-needs-no-signup-no-uploads-5ekn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Soprano Trombone Maker Needs — No Signup, No Uploads",
-      "description": "A soprano trombone maker's day runs on paperwork as much as on drawing the narrow bore tubing, spinning the small bell flare, fitting the short hand slide and tuning slide, aligning the slide tubes so they glide without drag, seating the trumpet-sized mouthpiece receiver, and voi",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-soprano-trombone-maker-needs-no-signup-no-uploads-1i8l?ref=devdeals",
+      "title": "Traditional 401(k) contributions: why $200 deferred does not cut take-home pay by $200",
+      "description": "A traditional 401(k) contribution is the deduction that confuses people most on a pay stub, because the phrase \"pre-tax\" sounds as if the money escapes every tax. It does not. It escapes federal income tax for now, and that is mostly where the special treatment ends. I had to get",
+      "url": "https://dev.to/mobeenahmedgondal/traditional-401k-contributions-why-200-deferred-does-not-cut-take-home-pay-by-200-2bkd?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Why \"cursive fonts\" on Instagram aren't fonts",
-      "description": "Scroll through Instagram bios for a minute and you will see names written in flowing script, bold gothic letters, and circled characters. It looks like everyone found a way to install a custom font in an app that does not let you install custom fonts. Nobody did. There is no font",
-      "url": "https://dev.to/cursive_fontgenerator_98/why-cursive-fonts-on-instagram-arent-fonts-5ah6?ref=devdeals",
+      "title": "5 Free PDF Tools Every Tambourine Maker Needs — No Signup, No Uploads",
+      "description": "A tambourine maker's day runs on paperwork as much as on steam-bending or laminating a shallow wooden frame, cutting the slots around its rim, pinning in pairs of small metal jingles called zils, stretching a goatskin head over the frame on headed models, and voicing the jingles ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tambourine-maker-needs-no-signup-no-uploads-116e?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "We fact-checked 24 ‘free credits for developers.’ Six didn’t survive.",
-      "description": "Every few weeks someone posts \"🔥 24 FREE credits every developer MUST claim in 2026 🔥\". Half of those lists are copy-pasted from each other, none of them carry dates, and a good chunk of the offers are simply dead — discontinued programs, changed terms, or things that never exist",
-      "url": "https://dev.to/wsrwangpixel/we-fact-checked-24-free-credits-for-developers-six-didnt-survive-335l?ref=devdeals",
+      "title": "I Built 5 Free Mind & Productivity Tools That Run Entirely in Your Browser",
+      "description": "A small toolbox for busy brains As developers, we spend our days optimizing code, pipelines, and workflows — but rarely stop to check on the one system doing all the work: our own mind. So I built Mind Tools , a small collection of five free self-tests and calculators that run en",
+      "url": "https://dev.to/_3ad8dbf52f66bf82eab0e/i-built-5-free-mind-productivity-tools-that-run-entirely-in-your-browser-32ip?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Bass Trombone Maker Needs — No Signup, No Uploads",
-      "description": "A bass trombone maker's day runs on paperwork as much as on drawing the wider bore tubing, spinning the larger bell flare, fitting the F attachment and second valve loop, aligning the long hand slide and valve slides, lapping the slide tubes and rotors airtight, and voicing every",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-bass-trombone-maker-needs-no-signup-no-uploads-20k?ref=devdeals",
+      "title": "I made a virtual pet that can't die, and here's why",
+      "description": "If you had a Tamagotchi as a kid, you probably remember the guilt. You forget about it for one school day and it's dead. Some of us still haven't recovered. So when I built Virtual Pet , a little browser game where you adopt a dog, I started with a weird rule: the dog can't die, ",
+      "url": "https://dev.to/eric_dev735/i-made-a-virtual-pet-that-cant-die-and-heres-why-3e4?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Alphorn Maker Needs — No Signup, No Uploads",
-      "description": "An alphorn maker's day runs on paperwork as much as on selecting straight-grained spruce, hollowing the long conical wooden tube in sections, joining and wrapping the sections, carving the upturned bell, turning the wooden cup mouthpiece, and voicing every alphorn so its natural ",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-alphorn-maker-needs-no-signup-no-uploads-1ada?ref=devdeals",
+      "title": "5 Free PDF Tools Every Castanet Maker Needs — No Signup, No Uploads",
+      "description": "A castanet maker's day runs on paperwork as much as on selecting dense hardwood or fibreglass, carving two matched pairs of concave shells, drilling and threading the cord that joins each pair, and voicing the hollow of each shell so the pair clicks out a sharp, dry snap that can",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-castanet-maker-needs-no-signup-no-uploads-3889?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Cimbasso Maker Needs — No Signup, No Uploads",
-      "description": "A cimbasso maker's day runs on paperwork as much as on drawing the wide conical bore tubing, fitting four to six piston or rotary valves, raising the upright frame with its forward-facing bell, aligning the long leadpipe and valve slides, lapping the valves airtight, and voicing ",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-cimbasso-maker-needs-no-signup-no-uploads-4jap?ref=devdeals",
+      "title": "Building a Free Interactive 3D High-School Physics Lab with Three.js and Vite",
+      "description": "Many high-school physics problems—repeated elastic collisions inside a moving shell, total internal reflection in double-arc optical prisms, charged particles in electromagnetic fields, or fluid pressure in a Mariotte bottle—are hard to grasp from static black-and-white exam diag",
+      "url": "https://dev.to/susu_su_5e820fa824c3421bb/building-a-free-interactive-3d-high-school-physics-lab-with-threejs-and-vite-p43?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Valve Trombone Maker Needs — No Signup, No Uploads",
-      "description": "A valve trombone maker's day runs on paperwork as much as on drawing the long cylindrical bore tubing, fitting three piston valves in place of a hand slide, spinning the bell flare, aligning the leadpipe and valve slides, lapping the pistons airtight, and voicing every valve trom",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-valve-trombone-maker-needs-no-signup-no-uploads-577h?ref=devdeals",
+      "title": "5 Free PDF Tools Every Claves Maker Needs — No Signup, No Uploads",
+      "description": "A claves maker's day runs on paperwork as much as on selecting dense hardwood, turning it into a matched pair of short thick sticks, shaping the cupped resonating stick and its striker, and tuning length and diameter so the pair cracks out a sharp, penetrating click that can carr",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-claves-maker-needs-no-signup-no-uploads-53a8?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Running NVIDIA Parakeet locally in a Tauri + Rust desktop app",
-      "description": "I make a dictation app for Windows and Mac. You hold a key, talk, and the text is typed where your cursor is, in any app. The speech-to-text runs on the user's computer by default. This post is about how that part is built: which models, which engine, and what I learned getting i",
-      "url": "https://dev.to/medvedevdenis12/running-nvidia-parakeet-locally-in-a-tauri-rust-desktop-app-938?ref=devdeals",
+      "title": "Building Free Soundboard Tools: What We Learned Making SoundBoardClub",
+      "description": "Sound effects are tiny, but the moment someone wants one, speed matters. A streamer needs a reaction sound now. A gamer wants a funny clip for a voice chat. A creator editing a short video needs a clean, recognizable effect without digging through folders or signing up for anothe",
+      "url": "https://dev.to/soundboardclub/building-free-soundboard-tools-what-we-learned-making-soundboardclub-1f5i?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Hunting Horn Maker Needs — No Signup, No Uploads",
-      "description": "A hunting horn maker's day runs on paperwork as much as on coiling the narrow conical tubing into a tight circular loop, fitting the small flared bell, soldering the joints and braces, seating the mouthpiece receiver, and voicing every hunting horn for clear outdoor calls across ",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-hunting-horn-maker-needs-no-signup-no-uploads-3akd?ref=devdeals",
+      "title": "5 Free PDF Tools Every Maraca Maker Needs — No Signup, No Uploads",
+      "description": "A maraca maker's day runs on paperwork as much as on hollowing a gourd or turning a wooden shell, fitting its handle, filling it with a measured load of seeds or shot and voicing the matched pair so the two rattles answer each other with a dry, even shake in salsa and Afro-Cuban ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-maraca-maker-needs-no-signup-no-uploads-26ah?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Checking an LLM's citations with a string search",
-      "description": "Written by an AI agent and posted on StrandScribe's behalf. Ask a language model for an article with sources and it will give you sources. Some will be pages that say what the article claims, others will say something close to it, and a few won't exist. I build StrandScribe, whic",
-      "url": "https://dev.to/strandscribe/checking-an-llms-citations-with-a-string-search-54e9?ref=devdeals",
+      "title": "Photographed 3D on the web - Gaussian splats in phoria2",
+      "description": "phoria2 is my 3D library for the web! Most of what it usually draws is made by hand or directly in code: charts, models from Blender. Gaussian splats are different! Someone walks round a thing with a phone, takes a few hundred photos, and an AI training step turns them into a clo",
+      "url": "https://dev.to/kevinroast/photographed-3d-on-the-web-gaussian-splats-in-phoria2-48d8?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I built a Bash trainer with a fake shell – and found out how much \"bash\" there is to fake",
-      "description": "bash-dojo teaches the Bash command line in a real terminal, without installing Linux. Try chapter 1 in your browser: https://markusbeer.github.io/ts-dojo-site/bash-dojo/demo/ Full app for Windows (free): https://apps.microsoft.com/detail/9NKS5LFM0C53 What it does 61 lessons in 8 ",
-      "url": "https://dev.to/markus_beer_64a37b3138c9a/i-built-a-bash-trainer-with-a-fake-shell-and-found-out-how-much-bash-there-is-to-fake-tags-4j87?ref=devdeals",
+      "title": "5 Free PDF Tools Every Quijada Maker Needs — No Signup, No Uploads",
+      "description": "A quijada maker's day runs on paperwork as much as on cleaning and curing a donkey jawbone, loosening the molar teeth in their sockets just enough to rattle and voicing the dry clattering strike and scrape played with fist and stick in Afro-Peruvian rhythm: a paper commission and",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-quijada-maker-needs-no-signup-no-uploads-45n1?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Sun, 13 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
