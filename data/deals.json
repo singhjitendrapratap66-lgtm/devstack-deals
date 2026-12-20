@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-20 03:50:12 UTC",
-    "total_items": 30
+    "updated_at": "2026-12-20 11:41:52 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -63,8 +63,30 @@
       "date": "Dec 20, 2026"
     },
     {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "description": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 190 # Comments: 40",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 440 # Comments: 198",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
       "title": "Claudnt: A chatbot that refuses every request",
-      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 124 # Comments: 22",
+      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 318 # Comments: 57",
       "url": "https://www.daniellitt.com/research-preview/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -74,8 +96,19 @@
       "is_featured": false
     },
     {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 275 # Comments: 224",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
       "title": "Don't pay Claude API rates",
-      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 520 # Comments: 244",
+      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 802 # Comments: 368",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -85,9 +118,9 @@
       "is_featured": false
     },
     {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "description": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services.",
-      "url": "https://news.ycombinator.com/item?id=50968901&ref=devdeals",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "description": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 109 # Comments: 8",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sat, 19 Dec 2026",
@@ -108,7 +141,7 @@
     },
     {
       "title": "Brilliant computer chip Diné weaving",
-      "description": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 144 # Comments: 19",
+      "description": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 168 # Comments: 19",
       "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -119,7 +152,7 @@
     },
     {
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1741 # Comments: 415",
+      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1942 # Comments: 450",
       "url": "https://github.com/the-shop/mitnc?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -130,7 +163,7 @@
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "description": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 296 # Comments: 271",
+      "description": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 383 # Comments: 349",
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -141,7 +174,7 @@
     },
     {
       "title": "What code looks like when you're blind",
-      "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 254 # Comments: 38",
+      "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 388 # Comments: 44",
       "url": "https://quin.fyi/posts/what-code-looks-like.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -152,7 +185,7 @@
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "description": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2127 # Comments: 745",
+      "description": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2497 # Comments: 847",
       "url": "https://twitter.com/mark_k/status/2134189805395120497?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -163,7 +196,7 @@
     },
     {
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "description": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 224 # Comments: 119",
+      "description": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 356 # Comments: 180",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -174,7 +207,7 @@
     },
     {
       "title": "City Wikis could make the internet kinda fun again",
-      "description": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 206 # Comments: 61",
+      "description": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 292 # Comments: 104",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -185,7 +218,7 @@
     },
     {
       "title": "Notes from atop the A.I. summit",
-      "description": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 181 # Comments: 100",
+      "description": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 287 # Comments: 180",
       "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -195,31 +228,9 @@
       "is_featured": false
     },
     {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "description": "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 144 # Comments: 55",
-      "url": "https://github.com/marcoarment/flame?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 18 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "ADHD Simulator",
-      "description": "Article URL: https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html Comments URL: https://news.ycombinator.com/item?id=50918178 Points: 185 # Comments: 118",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 16 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "\"PMDD tracker apps compared: what five iPhone listings say about logging, privacy and price (December 2026)\"",
-      "description": "Disclosure: I built Tideline, the iPhone PMDD symptom tracker I compare here. I checked the apps in this table on the US App Store on 10 December 2026. Prices, ratings and privacy labels come from each app's live listing; remember that App Store privacy labels are submitted by th",
-      "url": "https://dev.to/benthepythondev/pmdd-tracker-apps-compared-what-five-iphone-listings-say-about-logging-privacy-and-price-3ki9?ref=devdeals",
+      "title": "5 Free PDF Tools Every Totobuang Maker Needs — No Signup, No Uploads",
+      "description": "A totobuang maker's day runs on paperwork as much as on cast bronze — making the totobuang, the melodic gong-chime set of the Maluku Islands in eastern Indonesia. It is a row (often a double row) of small, horizontally laid knobbed kettle gongs resting on a wooden frame, struck o",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-totobuang-maker-needs-no-signup-no-uploads-3j8n?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -228,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Kaha Maker Needs — No Signup, No Uploads",
-      "description": "A kaha maker's day runs on paperwork as much as on the workbench — making the kaha, also written kaa or kāh and known as Indra Baja, the long metal pipe of the Newar people of Nepal's Kathmandu Valley, a straight ceremonial trumpet usually of brass or copper with a deep, resonant",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-kaha-maker-needs-no-signup-no-uploads-3d9o?ref=devdeals",
+      "title": "5 Free PDF Tools Every Tifa Maker Needs — No Signup, No Uploads",
+      "description": "A tifa maker's day runs on paperwork as much as on seasoned timber — making the tifa, the single-headed goblet drum used throughout the Maluku Islands and Papua in eastern Indonesia. The two traditions shape it differently: Papuan tifas tend to be slender hourglass drums, often w",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tifa-maker-needs-no-signup-no-uploads-mfh?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -239,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "Free promotion breakeven & AOV simulator — coupon, points & gift net profit, breakeven orders and bundle recovery (HTML)",
-      "description": "I built a free promotion breakeven and average order value (AOV) simulator for online stores, local shops and delivery-app owners — one HTML file you can download from Payhip for $0 (enter $0 at checkout) and open in any browser: no account, no server, no tracking. Free on Payhip",
-      "url": "https://dev.to/dampoostudio/free-promotion-breakeven-aov-simulator-coupon-points-gift-net-profit-breakeven-orders-and-3d18?ref=devdeals",
+      "title": "LinkStar: The 20 links you open every day, one click away.",
+      "description": "Dein Linkwerkzeug im Browser: LinkStar ist eine kostenlose Chrome-Erweiterung, mit der du deine täglichen Links speicherst, bearbeitest und ordnest. Rechtsklick auf eine beliebige Seite genügt, um sie zu sichern. Die Reihenfolge änderst du per Drag and Drop, und deine Liste öffne",
+      "url": "https://dev.to/pascal_hoffmann_ee489908a/linkstar-the-20-links-you-open-every-day-one-click-away-808?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -250,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Piwancha Maker Needs — No Signup, No Uploads",
-      "description": "A piwancha maker's day runs on paperwork as much as on the workbench — reviving the piwancha, also written pinwaachaa, the two-string bowed chordophone of the Jyapu Newars of Nepal's Kathmandu Valley, believed played in the Malla period and long thought lost until an illustration",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-piwancha-maker-needs-no-signup-no-uploads-4oop?ref=devdeals",
+      "title": "I checked 19,046 stressed vowels in synthetic Russian audio. 1.2% were wrong.",
+      "description": "I run Language through Literature , a site that teaches Russian (and German, French, Spanish and Italian) through classic short stories in the original. Every line of Chekhov, Gogol and Turgenev on it has audio, and that audio comes from a text-to-speech voice. Russian is hard on",
+      "url": "https://dev.to/tompython98/i-checked-19046-stressed-vowels-in-synthetic-russian-audio-12-were-wrong-847?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -261,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Muhali Maker Needs — No Signup, No Uploads",
-      "description": "A muhali maker's day runs on paperwork as much as on the workbench — making the muhali, also called mwaali, the conical double-reed shawm that carries the melody in the Newar music of Nepal's Kathmandu Valley, where drums and cymbals otherwise dominate. Played only by the Jogi (K",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-muhali-maker-needs-no-signup-no-uploads-1chh?ref=devdeals",
+      "title": "5 Free PDF Tools Every Kolintang Maker Needs — No Signup, No Uploads",
+      "description": "A kolintang maker's day runs on paperwork as much as on seasoned timber — making the kolintang, the traditional Minahasan percussion instrument from North Sulawesi, Indonesia, built from wooden blades arranged in a row and mounted on a wooden tub that serves as its resonator. The",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-kolintang-maker-needs-no-signup-no-uploads-44f7?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -272,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "Building SolMate: A Long-Tail Solana Token Dashboard with the CoinGecko API",
-      "description": "For the CoinGecko Long Tail hackathon, I built SolMate — a dashboard for discovering and following long-tail Solana tokens, the smaller and newer assets that are easy to miss when every interface only surfaces the top of the market. The problem Solana's long tail moves fast. New ",
-      "url": "https://dev.to/jeffboyz/building-solmate-a-long-tail-solana-token-dashboard-with-the-coingecko-api-4nmk?ref=devdeals",
+      "title": "Wideo AI przez jedno API: co się psuje, gdy produkujesz serial, a nie jeden klip",
+      "description": "Jeden klip AI to demo. Serial to produkcja: ta sama postać w dwudziestu ujęciach, te same ubrania, ten sam pokój. I nagle okazuje się, że modele są świetne, a cała reszta — kolejki, polling, rozliczenia za nieudane generacje — zjada twój czas. SeedRelay powstał z tej frustracji. ",
+      "url": "https://dev.to/mikao_zhao_8253a39fc2a76c/wideo-ai-przez-jedno-api-co-sie-psuje-gdy-produkujesz-serial-a-nie-jeden-klip-29c?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -283,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "Offline Hardware-Locked Licensing for Python Apps: Issuing 198-Byte pyarmor.rkey Files in 6ms",
-      "description": "Enterprise buyers in manufacturing, healthcare, and finance frequently forbid outbound license phone-home calls from production servers. Yet vendors still need enforceable annual expirations and node limits without rebuilding a separate executable for every customer. 1. Build One",
-      "url": "https://dev.to/pykevlar/offline-hardware-locked-licensing-for-python-apps-issuing-198-byte-pyarmorrkey-files-in-6ms-hf8?ref=devdeals",
+      "title": "AntiScamPH: A student demo for community reports and AI-assisted message checks",
+      "description": "I'm Arljay, building AntiScamPH, a student demo exploring community reports and AI-assisted message checks in English, Tagalog and Bisaya. The staging demo is for fictional test data only. Reports are allegations, not proof, and no report does not mean a number is safe. AI estima",
+      "url": "https://dev.to/arljay_marc_diolata/antiscamph-a-student-demo-for-community-reports-and-ai-assisted-message-checks-h24?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -294,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Koncha Khin Maker Needs — No Signup, No Uploads",
-      "description": "A koncha khin maker's day runs on paperwork as much as on the workbench — making the koncha-khin, the single-headed drum of the Jyapu Newar community of Nepal's Kathmandu Valley, played mainly in marriage processions. It stands about 33–45 centimetres high with a head 18–22 centi",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-koncha-khin-maker-needs-no-signup-no-uploads-1ini?ref=devdeals",
+      "title": "AI-video via één API: waarom ik stopte met vijf integraties te onderhouden",
+      "description": "Elk nieuw videomodel betekende opnieuw beginnen: nieuwe sleutels, nieuwe wachtrij, nieuwe foutcodes, nieuwe facturatie. Na de vijfde integratie was ik meer loodgieter dan bouwer. Dus heb ik het omgedraaid. SeedRelay is één API bovenop meerdere videomodellen: Je stuurt een prompt ",
+      "url": "https://dev.to/mikao_zhao_8253a39fc2a76c/ai-video-via-een-api-waarom-ik-stopte-met-vijf-integraties-te-onderhouden-mia?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -305,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "One Grid, One Voice: How I Built Consistent Duotone Icon Packs and Font Duos for Small Brands",
-      "description": "Small brands rarely suffer from a lack of assets. They suffer from assets that do not sound like they came from the same place: an icon drawn on one grid, a seasonal graphic in a different style, and a logo font that fights with the script used on packaging. I built my icon packs",
-      "url": "https://dev.to/calon_raja/one-grid-one-voice-how-i-built-consistent-duotone-icon-packs-and-font-duos-for-small-brands-3daa?ref=devdeals",
+      "title": "Générer de la vidéo IA par API : le vrai problème, ce sont les personnages qui changent de visage",
+      "description": "Quand on génère une seule vidéo IA, tout va bien. Le cauchemar commence au deuxième plan : le personnage n'a plus le même visage, la veste a changé de couleur, et votre mini-série devient incohérente. C'est exactement le problème des équipes de micro-drames que je côtoie : elles ",
+      "url": "https://dev.to/mikao_zhao_8253a39fc2a76c/generer-de-la-video-ia-par-api-le-vrai-probleme-ce-sont-les-personnages-qui-changent-de-visage-5g2h?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -316,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Pachhima Maker Needs — No Signup, No Uploads",
-      "description": "A pachhima maker's day runs on paperwork as much as on the workbench — making the pachhima, also written paschima and also called mridanga in Newar usage, the double-headed drum of the Newar people of the Kathmandu Valley in Nepal. Tradition says the paschima was handed down by L",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-pachhima-maker-needs-no-signup-no-uploads-35m6?ref=devdeals",
+      "title": "5 Free PDF Tools Every Sasando Maker Needs — No Signup, No Uploads",
+      "description": "A sasando maker's day runs on paperwork as much as on bamboo and lontar leaf — making the sasando, also called sasandu, the harp-like tube zither native to Rote Island in East Nusa Tenggara, Indonesia. Its main part is a bamboo tube serving as the frame, with strings stretched fr",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-sasando-maker-needs-no-signup-no-uploads-3gob?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -327,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "I studied nearly 100 slide decks to teach AI agents real art direction",
-      "description": "AI coding agents can already build a PowerPoint file. The problem is taste. Left alone, most of them pour text into a generic template, pick a safe font, and call it a deck. I wanted to fix that, so I collected and studied nearly 100 slide decks. Not to copy them, but to extract ",
-      "url": "https://dev.to/quangbinh/i-studied-nearly-100-slide-decks-to-teach-ai-agents-real-art-direction-oco?ref=devdeals",
+      "title": "PowerLite PDO 2.0: a small PHP layer over PDO for MySQL, PostgreSQL, Oracle and Firebird",
+      "description": "I maintain PowerLite PDO , a lightweight PHP library that sits between raw PDO and a full DBAL or ORM. Version 2.0.0 shipped today, so here is what it does, what changed, and where it fits — and where it doesn't. Why another PDO wrapper? Raw PDO is fine until you write the same p",
+      "url": "https://dev.to/miglisoft/powerlite-pdo-20-a-small-php-layer-over-pdo-for-mysql-postgresql-oracle-and-firebird-2f3d?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -338,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "Our national-news gate blocked an artist named Norman. It thought he was a town in Oklahoma.",
-      "description": "StarBrook News runs a national briefing, and the rule is simple: local news never rides in it. Local has its own surface. A national viewer should never get a hometown story dressed up as national news. So before any briefing publishes, a pre-publish gate scans the captions and t",
-      "url": "https://dev.to/matthew_douglas_2fa684680/our-national-news-gate-blocked-an-artist-named-norman-it-thought-he-was-a-town-in-oklahoma-g82?ref=devdeals",
+      "title": "Would you trade ten free days for €2,000 in extra freelance revenue?",
+      "description": "I’m an independent consultant building Queel. Here’s the question behind our free contract comparison tool . If two projects cover the same five months, what would it take for the shorter one to make financial sense? Take two hypothetical contracts with no out-of-pocket expenses.",
+      "url": "https://dev.to/zakariazguiouar/would-you-trade-ten-free-days-for-eu2000-in-extra-freelance-revenue-30m9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
