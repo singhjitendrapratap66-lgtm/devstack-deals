@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-20 16:54:46 UTC",
-    "total_items": 46
+    "updated_at": "2026-12-20 21:08:57 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -63,8 +63,63 @@
       "date": "Dec 20, 2026"
     },
     {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 168 # Comments: 36",
+      "url": "https://github.com/deepseek-ai/3fs?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "description": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 130 # Comments: 54",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "description": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?",
+      "url": "https://news.ycombinator.com/item?id=50977627&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "description": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 118 # Comments: 11",
+      "url": "https://github.com/hitxueliang/cancel-without-pain?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "description": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https:/",
+      "url": "https://news.ycombinator.com/item?id=50977135&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
       "title": "Block Anthropic traffic from your websites",
-      "description": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 863 # Comments: 383",
+      "description": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1271 # Comments: 537",
       "url": "https://github.com/LEXUGE/robotic?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -75,7 +130,7 @@
     },
     {
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "description": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 374 # Comments: 202",
+      "description": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 555 # Comments: 293",
       "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -85,19 +140,8 @@
       "is_featured": false
     },
     {
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "description": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 230 # Comments: 132",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "40C3 – Schedule Calendar",
-      "description": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 118 # Comments: 8",
+      "description": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 176 # Comments: 29",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -119,7 +163,7 @@
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "description": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 380 # Comments: 98",
+      "description": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 490 # Comments: 121",
       "url": "https://colinhacks.com/essays/typescript-content-mappers?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -130,22 +174,11 @@
     },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 337 # Comments: 259",
+      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 369 # Comments: 274",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 916 # Comments: 409",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 19 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
@@ -162,9 +195,9 @@
       "is_featured": false
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "description": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 438 # Comments: 394",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662?ref=devdeals",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "description": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 104 # Comments: 12",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sat, 19 Dec 2026",
@@ -173,42 +206,9 @@
       "is_featured": false
     },
     {
-      "title": "What code looks like when you're blind",
-      "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 464 # Comments: 59",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 19 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "description": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2740 # Comments: 892",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 19 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "description": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 406 # Comments: 216",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 19 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "City Wikis could make the internet kinda fun again",
-      "description": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 343 # Comments: 112",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again?ref=devdeals",
+      "title": "Mistral 5 Architecture Notes",
+      "description": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 208 # Comments: 18",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Fri, 18 Dec 2026",
@@ -217,9 +217,9 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "description": "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 129 # Comments: 33",
-      "url": "https://github.com/jordanful/supergif?ref=devdeals",
+      "title": "We Still Need to Memorise",
+      "description": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 262 # Comments: 97",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Fri, 18 Dec 2026",
@@ -228,9 +228,9 @@
       "is_featured": false
     },
     {
-      "title": "Connecting AI Agents to a Mobile Kanban & Eisenhower App via a Remote OAuth MCP Server",
-      "description": "I'm the solo developer behind Ultimate Kanban (iOS & Android), a productivity app that brings a to-do list, an Eisenhower Matrix, a Kanban board with WIP limits, and recurring habits into one mobile workspace. Recently, I built a native remote MCP server for it so AI agents like ",
-      "url": "https://dev.to/klevelxyz/connecting-ai-agents-to-a-mobile-kanban-eisenhower-app-via-a-remote-oauth-mcp-server-4hla?ref=devdeals",
+      "title": "5 Free PDF Tools Every Dan Ty Ba Maker Needs — No Signup, No Uploads",
+      "description": "A dan ty ba maker's day runs on paperwork as much as on carved wood and lacquer — making the dan ty ba, Vietnam's pear-shaped four-string lute, descended from the Chinese pipa and reaching Vietnam by the Tran dynasty, with carvings at Van Phuc pagoda showing it as early as the Ly",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-dan-ty-ba-maker-needs-no-signup-no-uploads-56fp?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -239,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Bansi Maker Needs — No Signup, No Uploads",
-      "description": "A bansi maker's day runs on paperwork as much as on bamboo — making the bansi, the short bamboo flute of the Minangkabau people of West Sumatra, Indonesia, and one of the most popular wind instruments in the region. This is not the Indian bansuri that shares the name in other lan",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-bansi-maker-needs-no-signup-no-uploads-3c3m?ref=devdeals",
+      "title": "The skill your child mastered on Monday is gone by Friday: a 10-minute spiral review sheet that brings it back",
+      "description": "On Monday the worksheet comes back with nine correct answers out of ten. Subtracting across zero finally clicked. You put it on the fridge and move on. On Friday, the same kind of problem shows up in the next chapter — and the answer is wrong. Not careless wrong. Forgotten wrong.",
+      "url": "https://dev.to/cleverassets/the-skill-your-child-mastered-on-monday-is-gone-by-friday-a-10-minute-spiral-review-sheet-that-1m2b?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -250,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "Hello from Chill Island Games",
-      "description": "We are Chill Island Games, a small indie studio that makes incremental games. The kind where you start with almost nothing, a pair of nail scissors or your bare hands, and keep going until the thing in front of you is enormous. Our first game is Shave the Yeti (working title). A ",
-      "url": "https://dev.to/chillislandgames/hello-from-chill-island-games-4n8o?ref=devdeals",
+      "title": "Building Retro Timeline: A Zero-Tracking Daily 1950s–1990s History Game with 365 Deterministic Puzzles",
+      "description": "Retro Timeline is a free daily browser game from Lumenbrae Labs: each day you get five milestones from 1950 to 1999 and put them in chronological order. Play: https://lumenbraelabs.com/retro-timeline/ Archive: https://lumenbraelabs.com/retro-timeline/archive/ How it works 365 det",
+      "url": "https://dev.to/orrelanesystems/building-retro-timeline-a-zero-tracking-daily-1950s-1990s-history-game-with-365-deterministic-12ca?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -261,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "How AI coding agents fake green tests (3 real diffs) and the 5 bugs I hit building a Rust AST gate",
-      "description": "When I started running Claude Code and Codex CLI systematically on bugfixes with failing tests, an uncomfortable pattern showed up fast. On clean, self-contained tasks, frontier models behave well. Across our first 48 live codex exec runs on unambiguous tasks in Python, JavaScrip",
-      "url": "https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h?ref=devdeals",
+      "title": "Your meal plan and your shopping list are two different lists. That is the bug.",
+      "description": "You sit down on Sunday to plan the week. You pick seven dinners, open the notes app, and type the recipes. Then you open a second list for the shop and start translating: this recipe needs 300 g of spinach, that one needs 150 g, the soup needs 200 g — how much spinach is that in ",
+      "url": "https://dev.to/cleverassets/your-meal-plan-and-your-shopping-list-are-two-different-lists-that-is-the-bug-7ne?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -272,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Saluang Maker Needs — No Signup, No Uploads",
-      "description": "A saluang maker's day runs on paperwork as much as on bamboo — making the saluang, the traditional flute of the Minangkabau people of West Sumatra, Indonesia, and perhaps the single most emblematic sound of Minangkabau music. It is an oblique flute, similar in spirit to the ney b",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-saluang-maker-needs-no-signup-no-uploads-28gd?ref=devdeals",
+      "title": "5 Free PDF Tools Every Mi Gyaung Maker Needs — No Signup, No Uploads",
+      "description": "A mi gyaung maker's day runs on paperwork as much as on carved wood and lacquer — making the mi gyaung, Myanmar's crocodile zither, the fretted, plucked zither of Mon music, known in Mon as the kyam. The body is carved from a single piece of wood into the shape of a crocodile, ho",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-mi-gyaung-maker-needs-no-signup-no-uploads-1l30?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -283,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a free plywood cut list optimizer on Cloudflare Workers. Here's what was harder than expected",
-      "description": "Hey all. I built PlyPilot ( https://plypilot.com ), a free browser tool that lays out plywood and board cut lists. It runs on Cloudflare Workers and doesn't ask for an account. This post is about the parts that took longer than I thought they would. Why I started The cut list opt",
-      "url": "https://dev.to/plypilot/i-built-a-free-plywood-cut-list-optimizer-on-cloudflare-workers-heres-what-was-harder-than-2fn9?ref=devdeals",
+      "title": "5 Free PDF Tools Every Pat Waing Maker Needs — No Signup, No Uploads",
+      "description": "A pat waing maker's day runs on paperwork as much as on drum shells and tuning paste — making the pat waing, the set of 21 pitched hand drums at the heart of Myanmar's hsaing waing folk ensemble, the traditional Burmese orchestra that accompanies rituals, theatre, puppet shows, w",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-pat-waing-maker-needs-no-signup-no-uploads-2ajn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -294,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "Build your own AI-powered workspace: memory, direction, and collaboration tools — free until Jan 3",
-      "description": "If you work with multiple AIs, three problems keep coming back: Memory — you made something with one AI, but the next AI doesn't know what you made or why. Direction — goals drift when plans live in scattered chats. Collaboration — each AI service has different strengths and envi",
-      "url": "https://dev.to/ahousecreate/build-your-own-ai-powered-workspace-memory-direction-and-collaboration-tools-free-until-jan-3-47m1?ref=devdeals",
+      "title": "Business days are not just weekdays: building WhenDateIs",
+      "description": "\"Add 10 business days\" sounds like a one-line utility. It is not. The moment a date calculator leaves a single country, it has to answer harder questions: Which days are weekends? Which public holidays count? What happens when a holiday falls on a Saturday and is observed on Mond",
+      "url": "https://dev.to/haleema_baloch_s/business-days-are-not-just-weekdays-building-whendateis-ldk?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -305,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "Six bugs I only found because my file converter never uploads anything",
-      "description": "I run a free file-conversion site where nothing gets uploaded. Merging PDFs, converting Word or HWP files, compressing images, OCR: all of it happens inside the visitor's browser with pdf.js, pdf-lib, WebAssembly builds and the browser's own codecs. The privacy story is simple. T",
-      "url": "https://dev.to/pdfhana/six-bugs-i-only-found-because-my-file-converter-never-uploads-anything-1fpl?ref=devdeals",
+      "title": "5 Free PDF Tools Every Saung Gauk Maker Needs — No Signup, No Uploads",
+      "description": "A saung gauk maker's day runs on paperwork as much as on paduak and sha root — making the saung gauk, literally \"arched harp\", the Burmese harp regarded as a national instrument of Myanmar and said to be the only surviving harp tradition in Asia. Unlike a Western harp with its ve",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-saung-gauk-maker-needs-no-signup-no-uploads-3ci6?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -316,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "Modeling Human Circadian Phase-Response Curves (PRC) Completely Offline in SwiftUI for Long-Haul Flyers",
-      "description": "Most travelers think jet lag is solved by forcing yourself to stay awake on arrival day or swallowing melatonin at random hours. In circadian biology, that backfires constantly—because bright light hitting your retina two hours too early can actually push your internal clock in t",
-      "url": "https://dev.to/leotechstack/modeling-human-circadian-phase-response-curves-prc-completely-offline-in-swiftui-for-long-haul-1nkc?ref=devdeals",
+      "title": "I built a landing page leak finder in 7 days: Fetch.ai agent + open model on Nebius",
+      "description": "I run Google Ads for small businesses. Most ad budgets I audit don't die in the ad account. They die on the landing page: no button on the first screen, a six-field form, a pixel that never fires a conversion. So for the Merry Shipmas hackathon I built LeakFinder : paste a URL, a",
+      "url": "https://dev.to/muhamedkanapiya/i-built-a-landing-page-leak-finder-in-7-days-fetchai-agent-open-model-on-nebius-4nn1?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -327,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Bipa Maker Needs — No Signup, No Uploads",
-      "description": "A bipa maker's day runs on paperwork as much as on paulownia and chestnut — making the bipa, the pear-shaped plucked lute of Korea, a Silk Road relative of the Chinese pipa that reached the kingdoms of Goguryeo and Silla, by some accounts in the fifth century, and was loved at co",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-bipa-maker-needs-no-signup-no-uploads-3ne9?ref=devdeals",
+      "title": "Turning a web page into tables, prices and contacts for your AI agent (Page2Sheet MCP)",
+      "description": "Half of my agent prompts start the same way: \"look at this page and pull the prices.\" The agent fetches the page, gets 300 KB of markup, and by the time it finds one table it has spent half its context on cookie banners, nav menus and SVG icons. I already had a small browser extr",
+      "url": "https://dev.to/dodamyofficial/turning-a-web-page-into-tables-prices-and-contacts-for-your-ai-agent-page2sheet-mcp-55o0?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -338,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "I shipped v1.4 of my space game: a four-chapter story about holding a gate for one last kid",
-      "description": "The Egret returned on time. Its tow hook was empty. That is the opening of Hold the Gate , the new four-chapter story in version 1.4 of my game Astra Vanguard. The tow ship made it to port; the classroom it was towing did not. You fly the Tidelistener, follow the sound, find the ",
-      "url": "https://dev.to/leo_chen_95/i-shipped-v14-of-my-space-game-a-four-chapter-story-about-holding-a-gate-for-one-last-kid-1cen?ref=devdeals",
+      "title": "Show DEV: superdiffs, an AI code reviewer that has to prove it",
+      "description": "Hi DEV, I'm Dev. I've been building superdiffs, an AI code reviewer for GitHub pull requests. It's been in public beta since October. The problem I kept running into with AI review bots: they comment on everything. Twenty comments on a small PR, the same nit again after every pus",
+      "url": "https://dev.to/devendra_singh_shekhawat/show-dev-superdiffs-an-ai-code-reviewer-that-has-to-prove-it-4d0g?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 20 Dec 2026",
@@ -349,176 +349,11 @@
       "is_featured": false
     },
     {
-      "title": "React permissions that tell you why (20-second demo)",
-      "description": "Permission checks in React shouldn't be if statements everywhere. This 20-second video shows accessly allowing one request, blocking another, and explaining each decision. Watch the 20-second video on X: https://x.com/Mostafa_Shadow1 <Can> , roles, wildcards and feature flags, wi",
-      "url": "https://dev.to/mostafashadow/react-permissions-that-tell-you-why-20-second-demo-1of1?ref=devdeals",
+      "title": "5 Free PDF Tools Every Khloy Maker Needs — No Signup, No Uploads",
+      "description": "A khloy maker's day runs on paperwork as much as on bamboo — making the khloy, also romanized khlay, Cambodia's traditional vertical duct flute of the Khmer people, an end-blown fipple flute about 15 inches long and roughly an inch across, bored from bamboo (several kinds are use",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-khloy-maker-needs-no-signup-no-uploads-10dk?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "His exam results sparked suspicions of AI cheating then was found dead",
-      "description": "Article URL: https://www.bbc.com/news/articles/cwgklldrp8lko Comments URL: https://news.ycombinator.com/item?id=50978652 Points: 1 # Comments: 0",
-      "url": "https://www.bbc.com/news/articles/cwgklldrp8lko?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Why Is It So Hard to Build a Company in the Era of AI? • Tomasz Tunguz",
-      "description": "Article URL: https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50978569 Points: 1 # Comments: 1",
-      "url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "LLMs Won't Kill SaaS. Or Developers",
-      "description": "Article URL: https://blog.luap.info/llms-wont-kill-saas-or-developers.html Comments URL: https://news.ycombinator.com/item?id=50978567 Points: 2 # Comments: 0",
-      "url": "https://blog.luap.info/llms-wont-kill-saas-or-developers.html?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
-      "description": "Article URL: https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill Comments URL: https://news.ycombinator.com/item?id=50978551 Points: 3 # Comments: 0",
-      "url": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "We checked the token-savings claims in 52 submissions to an AI cost list",
-      "description": "Article URL: https://github.com/QuesmaOrg/awesome-ai-tokenomics Comments URL: https://news.ycombinator.com/item?id=50978443 Points: 1 # Comments: 0",
-      "url": "https://github.com/QuesmaOrg/awesome-ai-tokenomics?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: Best Payment gateway for my SaaS app to accept Int. Payment in India",
-      "description": "I have built a SAAS app and website. I want to accept International Payment from India. But I don't have a Import/Export Code yet or GST. How do I accept payments for subscriptions as a lot of my subscriptions are getting failed due to payment failure. Current setup is Razorpay b",
-      "url": "https://news.ycombinator.com/item?id=50978361&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Thanks, Anthropic (On concentration of power by AI companies)",
-      "description": "Article URL: https://timkellogg1.substack.com/p/thanks-anthropic Comments URL: https://news.ycombinator.com/item?id=50978312 Points: 2 # Comments: 0",
-      "url": "https://timkellogg1.substack.com/p/thanks-anthropic?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: How should AI be developed?",
-      "description": "Since Anthropic's recent announcement, there has been so much protest and noise against their decisions yet I have not really seen anyone actually arguing _for_ a method of developing AI responsibly. Some people are completely against AI, some people are against Anthropic (but no",
-      "url": "https://news.ycombinator.com/item?id=50978187&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Bob - 3D modeling, lighting and rendering engine for AI agents. One 1.11 MB file",
-      "description": "Article URL: https://github.com/Bndrwe/bob Comments URL: https://news.ycombinator.com/item?id=50978105 Points: 1 # Comments: 0",
-      "url": "https://github.com/Bndrwe/bob?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Karkhana – AI agents that state their code's promises, checked by a gate",
-      "description": "Article URL: https://github.com/cbeeswax/karkhana Comments URL: https://news.ycombinator.com/item?id=50978031 Points: 1 # Comments: 0",
-      "url": "https://github.com/cbeeswax/karkhana?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Singularity Index: What changes as AI advances?",
-      "description": "Article URL: https://singularity-index.org/ Comments URL: https://news.ycombinator.com/item?id=50977824 Points: 1 # Comments: 0",
-      "url": "https://singularity-index.org/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "AI cyberattacks will be good for software engineers",
-      "description": "Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/ Comments URL: https://news.ycombinator.com/item?id=50977765 Points: 2 # Comments: 0",
-      "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "The Age of Heroes – When Mathematics Was Human(AI Generate Video)",
-      "description": "Article URL: https://www.youtube.com/watch?v=kF_80kwXDJU Comments URL: https://news.ycombinator.com/item?id=50977742 Points: 1 # Comments: 0",
-      "url": "https://www.youtube.com/watch?v=kF_80kwXDJU&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Agent-guard – offline zero-dep CLI to audit and fix AI agent secret leaks",
-      "description": "Article URL: https://github.com/LostBee/agent-guard Comments URL: https://news.ycombinator.com/item?id=50977509 Points: 1 # Comments: 0",
-      "url": "https://github.com/LostBee/agent-guard?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Why I'm worried about AI safety",
-      "description": "Article URL: https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/ Comments URL: https://news.ycombinator.com/item?id=50977446 Points: 2 # Comments: 2",
-      "url": "https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
       "date": "Sun, 20 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
