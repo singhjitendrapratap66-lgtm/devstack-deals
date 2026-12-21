@@ -2,7 +2,7 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-20 21:08:57 UTC",
+    "updated_at": "2026-12-21 04:12:26 UTC",
     "total_items": 31
   },
   "deals": [
@@ -18,7 +18,7 @@
       "estimated_payout": "$25 per active referral",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 20, 2026"
+      "date": "Dec 21, 2026"
     },
     {
       "title": "GitHub Student Developer Pack (Free SaaS Suite)",
@@ -32,7 +32,7 @@
       "estimated_payout": "Organic Traffic Driver",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 20, 2026"
+      "date": "Dec 21, 2026"
     },
     {
       "title": "Supabase - Open Source Firebase Alternative",
@@ -46,7 +46,7 @@
       "estimated_payout": "20% recurring",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 20, 2026"
+      "date": "Dec 21, 2026"
     },
     {
       "title": "AppSumo AI Productivity & Lifetime SaaS Deals",
@@ -60,11 +60,77 @@
       "estimated_payout": "15% - 25% per transaction",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 20, 2026"
+      "date": "Dec 21, 2026"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "description": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 184 # Comments: 38",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Mon, 21 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "description": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 271 # Comments: 146",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Mon, 21 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "description": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 272 # Comments: 79",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Mon, 21 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "description": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 540 # Comments: 267",
+      "url": "https://verne.sh/goodbye-anthropic/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "description": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 149 # Comments: 84",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 559 # Comments: 170",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
     },
     {
       "title": "3FS: High Performance Distributed Filesystem",
-      "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 168 # Comments: 36",
+      "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 271 # Comments: 56",
       "url": "https://github.com/deepseek-ai/3fs?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -74,9 +140,20 @@
       "is_featured": false
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "description": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 130 # Comments: 54",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html?ref=devdeals",
+      "title": "A 17 year old macOS bug",
+      "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 174 # Comments: 19",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 20 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "description": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 124 # Comments: 19",
+      "url": "https://luxir.org/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Sun, 20 Dec 2026",
@@ -96,30 +173,8 @@
       "is_featured": false
     },
     {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "description": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 118 # Comments: 11",
-      "url": "https://github.com/hitxueliang/cancel-without-pain?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "description": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https:/",
-      "url": "https://news.ycombinator.com/item?id=50977135&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "Block Anthropic traffic from your websites",
-      "description": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1271 # Comments: 537",
+      "description": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1448 # Comments: 611",
       "url": "https://github.com/LEXUGE/robotic?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -129,19 +184,8 @@
       "is_featured": false
     },
     {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "description": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 555 # Comments: 293",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "40C3 – Schedule Calendar",
-      "description": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 176 # Comments: 29",
+      "description": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 232 # Comments: 43",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -162,52 +206,8 @@
       "is_featured": false
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "description": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 490 # Comments: 121",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 369 # Comments: 274",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "description": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Scienc",
-      "url": "https://news.ycombinator.com/item?id=50968353&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 19 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "description": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 104 # Comments: 12",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 19 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "Mistral 5 Architecture Notes",
-      "description": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 208 # Comments: 18",
+      "description": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 381 # Comments: 49",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -218,7 +218,7 @@
     },
     {
       "title": "We Still Need to Memorise",
-      "description": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 262 # Comments: 97",
+      "description": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 316 # Comments: 117",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -228,133 +228,133 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Dan Ty Ba Maker Needs — No Signup, No Uploads",
-      "description": "A dan ty ba maker's day runs on paperwork as much as on carved wood and lacquer — making the dan ty ba, Vietnam's pear-shaped four-string lute, descended from the Chinese pipa and reaching Vietnam by the Tran dynasty, with carvings at Van Phuc pagoda showing it as early as the Ly",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-dan-ty-ba-maker-needs-no-signup-no-uploads-56fp?ref=devdeals",
+      "title": "Paint Isn't One Number: Why Walls, Ceilings, and Primer Need Separate Lines",
+      "description": "Disclosure: this post was drafted with AI assistance, then checked against the live calculator it describes before publishing. Ask a paint calculator \"how much paint do I need?\" and the tempting answer is one number: area divided by coverage. That number is almost never what you ",
+      "url": "https://dev.to/muhammadawais/paint-isnt-one-number-why-walls-ceilings-and-primer-need-separate-lines-32ke?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "The skill your child mastered on Monday is gone by Friday: a 10-minute spiral review sheet that brings it back",
-      "description": "On Monday the worksheet comes back with nine correct answers out of ten. Subtracting across zero finally clicked. You put it on the fridge and move on. On Friday, the same kind of problem shows up in the next chapter — and the answer is wrong. Not careless wrong. Forgotten wrong.",
-      "url": "https://dev.to/cleverassets/the-skill-your-child-mastered-on-monday-is-gone-by-friday-a-10-minute-spiral-review-sheet-that-1m2b?ref=devdeals",
+      "title": "I built two free tools: CleanSave for saving social videos and BeatFlow AI for turning one line into a song",
+      "description": "Hi DEV, I'm Sagheer Ahmed, an indie founder building simple free tools for creators. CleanSave CleanSave is a free online video downloader for public TikTok, Facebook and Instagram videos. Paste a public link, choose the available quality, and save in HD without installing softwa",
+      "url": "https://dev.to/al_hayat/i-built-two-free-tools-cleansave-for-saving-social-videos-and-beatflow-ai-for-turning-one-line-1ih9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Building Retro Timeline: A Zero-Tracking Daily 1950s–1990s History Game with 365 Deterministic Puzzles",
-      "description": "Retro Timeline is a free daily browser game from Lumenbrae Labs: each day you get five milestones from 1950 to 1999 and put them in chronological order. Play: https://lumenbraelabs.com/retro-timeline/ Archive: https://lumenbraelabs.com/retro-timeline/archive/ How it works 365 det",
-      "url": "https://dev.to/orrelanesystems/building-retro-timeline-a-zero-tracking-daily-1950s-1990s-history-game-with-365-deterministic-12ca?ref=devdeals",
+      "title": "Show DEV: I built a local dock to save, search and export chats across ChatGPT, Gemini, Claude and Grok",
+      "description": "I use ChatGPT, Gemini, Claude and Grok side by side. After a few months my best conversations were scattered across four separate sidebars. Looking for \"that prompt I wrote in Gemini in June\" meant opening four apps and scrolling. So I built AI Folder Dock — a small Manifest V3 C",
+      "url": "https://dev.to/dockcraft/show-dev-i-built-a-local-dock-to-save-search-and-export-chats-across-chatgpt-gemini-claude-and-1e8l?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Your meal plan and your shopping list are two different lists. That is the bug.",
-      "description": "You sit down on Sunday to plan the week. You pick seven dinners, open the notes app, and type the recipes. Then you open a second list for the shop and start translating: this recipe needs 300 g of spinach, that one needs 150 g, the soup needs 200 g — how much spinach is that in ",
-      "url": "https://dev.to/cleverassets/your-meal-plan-and-your-shopping-list-are-two-different-lists-that-is-the-bug-7ne?ref=devdeals",
+      "title": "5 Free PDF Tools Every Ogung Maker Needs — No Signup, No Uploads",
+      "description": "An ogung maker's day runs on paperwork as much as on cast bronze — making the ogung, the set of suspended bossed gongs of the Toba Batak people of North Sumatra, around Lake Toba, that mark and divide the rhythmic cycles of the gondang sabangunan ensemble. A full set is four gong",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-ogung-maker-needs-no-signup-no-uploads-h0i?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Mi Gyaung Maker Needs — No Signup, No Uploads",
-      "description": "A mi gyaung maker's day runs on paperwork as much as on carved wood and lacquer — making the mi gyaung, Myanmar's crocodile zither, the fretted, plucked zither of Mon music, known in Mon as the kyam. The body is carved from a single piece of wood into the shape of a crocodile, ho",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-mi-gyaung-maker-needs-no-signup-no-uploads-1l30?ref=devdeals",
+      "title": "Building a Naver AI-slop-aware blog draft helper for Korean tax, labor, and small-business owners (MVP)",
+      "description": "In December 2026, Korean press reported that Naver applied an \"AI slop\" low-quality filter across Blog, Cafe, and integrated search. The point wasn't \"never use AI\" — it was that posts with first-hand experience, real numbers, and directly-taken photos survive. I'm building BlogP",
+      "url": "https://dev.to/blogpilot_kr/building-a-naver-ai-slop-aware-blog-draft-helper-for-korean-tax-labor-and-small-business-owners-3fa9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Pat Waing Maker Needs — No Signup, No Uploads",
-      "description": "A pat waing maker's day runs on paperwork as much as on drum shells and tuning paste — making the pat waing, the set of 21 pitched hand drums at the heart of Myanmar's hsaing waing folk ensemble, the traditional Burmese orchestra that accompanies rituals, theatre, puppet shows, w",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-pat-waing-maker-needs-no-signup-no-uploads-2ajn?ref=devdeals",
+      "title": "5 Free PDF Tools Every Hasapi Maker Needs — No Signup, No Uploads",
+      "description": "A hasapi maker's day runs on paperwork as much as on seasoned hardwood — making the hasapi, the two-stringed fretless boat-shaped lute of the Toba Batak people of North Sumatra, around Lake Toba, and the stringed heart of the intimate gondang hasapi ensemble. The maker carves the",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-hasapi-maker-needs-no-signup-no-uploads-2l7j?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Business days are not just weekdays: building WhenDateIs",
-      "description": "\"Add 10 business days\" sounds like a one-line utility. It is not. The moment a date calculator leaves a single country, it has to answer harder questions: Which days are weekends? Which public holidays count? What happens when a holiday falls on a Saturday and is observed on Mond",
-      "url": "https://dev.to/haleema_baloch_s/business-days-are-not-just-weekdays-building-whendateis-ldk?ref=devdeals",
+      "title": "How I Built a 3D Christmas Card That Lives Entirely Inside the URL # Fragment (No Database)",
+      "description": "I built a small iOS app ( DuoToy ) with miniature tactile toys — a waffle maker, a music box, a ring box, and a 3D pop-up Christmas card. Then reality hit: nobody wants to download an app just to receive a holiday card. So before Christmas, I ported the experience to the browser ",
+      "url": "https://dev.to/go2fun/how-i-built-a-3d-christmas-card-that-lives-entirely-inside-the-url-fragment-no-database-50o3?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Saung Gauk Maker Needs — No Signup, No Uploads",
-      "description": "A saung gauk maker's day runs on paperwork as much as on paduak and sha root — making the saung gauk, literally \"arched harp\", the Burmese harp regarded as a national instrument of Myanmar and said to be the only surviving harp tradition in Asia. Unlike a Western harp with its ve",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-saung-gauk-maker-needs-no-signup-no-uploads-3ci6?ref=devdeals",
+      "title": "I added a free no-key llms.txt validate API so CI can fail on a broken draft",
+      "description": "An llms.txt file is easy to write once and easy to break later. Someone edits the draft, drops the # title or the > summary, mangles a Markdown link, or ships a section with no links at all — and nothing in the pipeline notices, because a plain text file never fails a build on it",
+      "url": "https://dev.to/waveletbobo/i-added-a-free-no-key-llmstxt-validate-api-so-ci-can-fail-on-a-broken-draft-3icc?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I built a landing page leak finder in 7 days: Fetch.ai agent + open model on Nebius",
-      "description": "I run Google Ads for small businesses. Most ad budgets I audit don't die in the ad account. They die on the landing page: no button on the first screen, a six-field form, a pixel that never fires a conversion. So for the Merry Shipmas hackathon I built LeakFinder : paste a URL, a",
-      "url": "https://dev.to/muhamedkanapiya/i-built-a-landing-page-leak-finder-in-7-days-fetchai-agent-open-model-on-nebius-4nn1?ref=devdeals",
+      "title": "5 Free PDF Tools Every Garantung Maker Needs — No Signup, No Uploads",
+      "description": "A garantung maker's day runs on paperwork as much as on seasoned wood — making the garantung (pronounced garattung), the wooden xylophone of the Toba Batak people of North Sumatra, the struck-bar voice of the intimate gondang hasapi ensemble. The maker cuts and tunes the wilahan,",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-garantung-maker-needs-no-signup-no-uploads-2gld?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Turning a web page into tables, prices and contacts for your AI agent (Page2Sheet MCP)",
-      "description": "Half of my agent prompts start the same way: \"look at this page and pull the prices.\" The agent fetches the page, gets 300 KB of markup, and by the time it finds one table it has spent half its context on cookie banners, nav menus and SVG icons. I already had a small browser extr",
-      "url": "https://dev.to/dodamyofficial/turning-a-web-page-into-tables-prices-and-contacts-for-your-ai-agent-page2sheet-mcp-55o0?ref=devdeals",
+      "title": "I built 3 free browser tools to check a thumbnail, a hook, and an AI prompt before posting",
+      "description": "Most creator advice says \"make a better thumbnail and a stronger hook\" — but checking that usually means guessing, or paying for a tool. So I built three small tools that run entirely in the browser. No sign-up, no upload to a server, no watermark: 1. Thumbnail Preview & CTR Chec",
+      "url": "https://dev.to/amsameerhussain/i-built-3-free-browser-tools-to-check-a-thumbnail-a-hook-and-an-ai-prompt-before-posting-mol?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Show DEV: superdiffs, an AI code reviewer that has to prove it",
-      "description": "Hi DEV, I'm Dev. I've been building superdiffs, an AI code reviewer for GitHub pull requests. It's been in public beta since October. The problem I kept running into with AI review bots: they comment on everything. Twenty comments on a small PR, the same nit again after every pus",
-      "url": "https://dev.to/devendra_singh_shekhawat/show-dev-superdiffs-an-ai-code-reviewer-that-has-to-prove-it-4d0g?ref=devdeals",
+      "title": "CORE STICK WARS Ep.1 \"The First C\": centralized army vs decentralized warriors",
+      "description": "I just published episode 1 of a new short series, CORE STICK WARS, on X. Episode 1, \"The First C\", sets up the conflict: a centralized cyber army against decentralized warriors. A red surveillance light sweeps the city, a black legion advances, and from the rubble a small green \"",
+      "url": "https://dev.to/majimilk/core-stick-wars-ep1-the-first-c-centralized-army-vs-decentralized-warriors-45lg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Khloy Maker Needs — No Signup, No Uploads",
-      "description": "A khloy maker's day runs on paperwork as much as on bamboo — making the khloy, also romanized khlay, Cambodia's traditional vertical duct flute of the Khmer people, an end-blown fipple flute about 15 inches long and roughly an inch across, bored from bamboo (several kinds are use",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-khloy-maker-needs-no-signup-no-uploads-10dk?ref=devdeals",
+      "title": "5 Free PDF Tools Every Sarune Maker Needs — No Signup, No Uploads",
+      "description": "A sarune maker's day runs on paperwork as much as on wood and buffalo horn — making the sarune bolon, the piercing double-reed oboe of the Toba Batak people of North Sumatra, the melodic voice that carries above the drums and gongs of the gondang sabangunan ceremonial ensemble. T",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-sarune-maker-needs-no-signup-no-uploads-1i98?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
