@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-21 14:23:16 UTC",
-    "total_items": 46
+    "updated_at": "2026-12-22 00:06:05 UTC",
+    "total_items": 29
   },
   "deals": [
     {
@@ -18,7 +18,7 @@
       "estimated_payout": "$25 per active referral",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 21, 2026"
+      "date": "Dec 22, 2026"
     },
     {
       "title": "GitHub Student Developer Pack (Free SaaS Suite)",
@@ -32,7 +32,7 @@
       "estimated_payout": "Organic Traffic Driver",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 21, 2026"
+      "date": "Dec 22, 2026"
     },
     {
       "title": "Supabase - Open Source Firebase Alternative",
@@ -46,7 +46,7 @@
       "estimated_payout": "20% recurring",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 21, 2026"
+      "date": "Dec 22, 2026"
     },
     {
       "title": "AppSumo AI Productivity & Lifetime SaaS Deals",
@@ -60,12 +60,12 @@
       "estimated_payout": "15% - 25% per transaction",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 21, 2026"
+      "date": "Dec 22, 2026"
     },
     {
-      "title": "Meta Spies on Muse Conversations",
-      "description": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 118 # Comments: 48",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html?ref=devdeals",
+      "title": "Starship Flight 16",
+      "description": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 190 # Comments: 73",
+      "url": "https://www.spacex.com/launches/starship-flight-16?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -74,9 +74,9 @@
       "is_featured": false
     },
     {
-      "title": "Working on Servo and improving the web platform for everyone",
-      "description": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 231 # Comments: 71",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/?ref=devdeals",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "description": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 163 # Comments: 79",
+      "url": "https://www.cgd.pt/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -85,9 +85,9 @@
       "is_featured": false
     },
     {
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "description": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 716 # Comments: 297",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739?ref=devdeals",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "description": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 465 # Comments: 119",
+      "url": "https://www.jonat.li/writing/share-your-traces?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -96,9 +96,9 @@
       "is_featured": false
     },
     {
-      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-      "description": "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 110 # Comments: 47",
-      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU&ref=devdeals",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "description": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 285 # Comments: 36",
+      "url": "https://commontraces.org/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -107,9 +107,9 @@
       "is_featured": false
     },
     {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "description": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 140 # Comments: 111",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661?ref=devdeals",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "description": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 880 # Comments: 1033",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -118,9 +118,9 @@
       "is_featured": false
     },
     {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "description": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 142 # Comments: 28",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/?ref=devdeals",
+      "title": "Google Antigravity on Android and iOS",
+      "description": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 331 # Comments: 117",
+      "url": "https://antigravity.google/blog/antigravity-mobile/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -129,9 +129,9 @@
       "is_featured": false
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "description": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 248 # Comments: 102",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens?ref=devdeals",
+      "title": "Pi Roam",
+      "description": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 642 # Comments: 190",
+      "url": "https://pi.dev/roam?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Mon, 21 Dec 2026",
@@ -140,97 +140,97 @@
       "is_featured": false
     },
     {
-      "title": "Goodbye, Anthropic",
-      "description": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1583 # Comments: 800",
-      "url": "https://verne.sh/goodbye-anthropic/?ref=devdeals",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "description": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 259 # Comments: 84",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "description": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 449 # Comments: 463",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/?ref=devdeals",
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "description": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 206 # Comments: 130",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "description": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 147 # Comments: 7",
-      "url": "https://arxiv.org/abs/2611.34923?ref=devdeals",
+      "title": "Darktable 5.8",
+      "description": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 257 # Comments: 63",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 818 # Comments: 220",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles?ref=devdeals",
+      "title": "OpenAI Voyager",
+      "description": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 508 # Comments: 377",
+      "url": "https://openai.com/index/voyager/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "A 17 year old macOS bug",
-      "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 238 # Comments: 29",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug?ref=devdeals",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "description": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 318 # Comments: 148",
+      "url": "https://openai.com/index/gpt-ada-physics/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "description": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?",
-      "url": "https://news.ycombinator.com/item?id=50977627&ref=devdeals",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "description": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 310 # Comments: 118",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Formal Methods Theater",
-      "description": "Article URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater/ Comments URL: https://news.ycombinator.com/item?id=50952351 Points: 234 # Comments: 85",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 18 Dec 2026",
+      "title": "5 Free PDF Tools Every Tošelė Maker Needs — No Signup, No Uploads",
+      "description": "A tošelė maker's day runs on paperwork as much as on birchbark — building the tošelė, Lithuania's birch-bark reed, one of the three traditional Lithuanian reed instruments alongside the ubikas and the birbynė. The tošelė is a disk with a rounded end, made of thin birchbark. One e",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tosele-maker-needs-no-signup-no-uploads-5dbh?ref=devdeals",
+      "category": "Developer Tools",
+      "source": "Dev.to Discounts & Tools",
+      "date": "Tue, 22 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Mistral 5 Architecture Notes",
-      "description": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 543 # Comments: 56",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 18 Dec 2026",
+      "title": "An Emergency Fund of $4,500 Is 1.4 Months. Here's the 9-Sheet Math That Gets It to 6 Months",
+      "description": "Year-end bonuses land in December, and the first thing most of us do is look at the balance. The number worth checking first is not the balance — it is how many months that balance covers. A sample household with a $5,000 monthly income, $3,230 in monthly essentials and $4,500 in",
+      "url": "https://dev.to/pixelnotestudio/an-emergency-fund-of-4500-is-14-months-heres-the-9-sheet-math-that-gets-it-to-6-months-1lb0?ref=devdeals",
+      "category": "Developer Tools",
+      "source": "Dev.to Discounts & Tools",
+      "date": "Tue, 22 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Piva Maker Needs — No Signup, No Uploads",
-      "description": "A piva maker's day runs on paperwork as much as on boxwood and goat leather — building the piva, the bagpipe of the northern Italian Apennines, heard in the valleys of Emilia-Romagna around Parma and Piacenza and across the old four-province country where Piacenza, Genoa, Alessan",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-piva-maker-needs-no-signup-no-uploads-45c3?ref=devdeals",
+      "title": "I repurpose 3 short videos across 5 platforms a day to grow a tiny SaaS — here's what broke",
+      "description": "Disclosure up front: I built FeelingsIQ, a mood tracker built around a 10-second check-in — name the feeling, optionally share it with a small Circle of friends or your therapist, done. It costs $1.99/month, deliberately. This post isn't really about the product, though. It's abo",
+      "url": "https://dev.to/feelingsiq/i-repurpose-3-short-videos-across-5-platforms-a-day-to-grow-a-tiny-saas-heres-what-broke-4o2d?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -239,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "Free freelancer capacity & utilization simulator — billable hours, effective hourly rate and overbooking in one HTML file (KO/EN)",
-      "description": "I built a free capacity and utilization simulator for freelancers, solo agencies and developers — one HTML file you can download from Payhip for $0 (enter $0 at checkout) and open in any browser: no account, no server, no tracking. Free on Payhip: https://payhip.com/b/QSC5g The s",
-      "url": "https://dev.to/dampoostudio/free-freelancer-capacity-utilization-simulator-billable-hours-effective-hourly-rate-and-293j?ref=devdeals",
+      "title": "5 Free PDF Tools Every Rinkinė Maker Needs — No Signup, No Uploads",
+      "description": "A rinkinė maker's day runs on paperwork as much as on timber and iron — building the rinkinė, also called rinkinis, Lithuania's herding signal staff and shaken idiophone. There are two forms: the forked rinkinė, a 90-150 cm forked staff with several or a dozen stove rings strung ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-rinkine-maker-needs-no-signup-no-uploads-4njg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -250,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "1099-K vs 1099-NEC for 2026 and 2027: the exact thresholds, the tax math as code, and a free embeddable calculator",
-      "description": "I build a small shop of free browser tools for freelancers and solo founders, and this week I shipped a 1099-K / 1099-NEC checker plus a 2026/2027 estimated tax calculator. No account, no API key, no cookies — the math runs in the reader's browser. This post is the reference I wi",
-      "url": "https://dev.to/workkitstudio/1099-k-vs-1099-nec-for-2026-and-2027-the-exact-thresholds-the-tax-math-as-code-and-a-free-256n?ref=devdeals",
+      "title": "5 Free PDF Tools Every Dzindzinis Maker Needs — No Signup, No Uploads",
+      "description": "A dzindzinis maker's day runs on paperwork as much as on timber and string — building the dzindzinis, Lithuania's bowed monochord, a simple homemade one-string instrument from a folk tradition broader than the fiddle alone. The construction could hardly be plainer: a wooden board",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-dzindzinis-maker-needs-no-signup-no-uploads-2ka2?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -261,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "Zeronom Logistic — Game Tycoon Gudang Gratis yang Bisa Dimainkan di Browser",
-      "description": "Halo semuanya! 👋 Zeronom Logistic adalah game manajemen logistik dan pergudangan free-to-play yang bisa langsung dimainkan di browser PC maupun ponsel, tanpa perlu instal. Bangun kerajaan gudangmu: atur truk, optimalkan rute pengiriman, rekrut sopir, dan kembangkan bisnis logisti",
-      "url": "https://dev.to/sunarto_dmi/zeronom-logistic-game-tycoon-gudang-gratis-yang-bisa-dimainkan-di-browser-31hi?ref=devdeals",
+      "title": "Meeting Minutes Are Not the Product: Drafting the Next-Meeting Proposal from the Recording",
+      "description": "Most \"AI meeting minutes\" tools stop at the transcript. You get a summary of what was said and, if you are lucky, a list of action items. But the harder problem is the meeting you have not had yet — the deferred item that comes back, the option that someone needs a cost compariso",
+      "url": "https://dev.to/ideainnov/meeting-minutes-are-not-the-product-drafting-the-next-meeting-proposal-from-the-recording-5cni?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -272,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "I Rebuilt Wealtii, a Digital Asset Index Fund Platform, in 2 Weeks and Ran $500 Through It Live",
-      "description": "The new Wealtii is live. In the last two weeks I shipped 129 updates to Wealtii , my digital asset index fund platform . Every page was redesigned, the fund list grew from 3 to 13, and there is now a page where anyone can try the entire product with $5. To prove the release works",
-      "url": "https://dev.to/zayd_ahmed/i-rebuilt-wealtii-a-digital-asset-index-fund-platform-in-2-weeks-and-ran-500-through-it-live-14in?ref=devdeals",
+      "title": "I added 3 new presentation themes to my free AI slide maker (and fixed a weird Mermaid & PowerPoint bug along the way)",
+      "description": "Introducing Obsidian Orbit, Meridian Data, and Solar Pulse on Student Suite — free editable .pptx slides with zero watermarks, no signup required, and real charts/layouts. tags: webdev, react, typescript, ai I'm a BCA student building Student Suite (pptmaker.co.in) — a free web a",
+      "url": "https://dev.to/chandrakant_kelgire_79721/i-added-3-new-presentation-themes-to-my-free-ai-slide-maker-and-fixed-a-weird-mermaid-powerpoint-98h?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -283,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Gaita Galega Maker Needs — No Signup, No Uploads",
-      "description": "A gaita galega maker's day runs on paperwork as much as on boxwood and goat hide — building the Galician gaita, the traditional bagpipe of Galicia and northern Portugal and one of the great identity symbols of Galician culture. The player blows through the soprete, a blowpipe fit",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-gaita-galega-maker-needs-no-signup-no-uploads-13pk?ref=devdeals",
+      "title": "5 Free PDF Tools Every Barskutis Maker Needs — No Signup, No Uploads",
+      "description": "A barskutis maker's day runs on paperwork as much as on clay and wicker — building the barskutis, the shaken rattle of Lithuania, classed among the country's self-sounding tools, rattles and wooden signal instruments. It is a shaken idiophone and a toy at once: a hollow body of b",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-barskutis-maker-needs-no-signup-no-uploads-60d?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -294,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "We built a Dynamic Island for Windows screenshots. Should ASNIPP become our open source app series?",
-      "description": "You press Win+Shift+S . A grey rectangle appears. You drag. You paste into a chat. Then you do it again, because you needed an arrow on it. Then again, because there was a password in the corner. Three apps, one tiny screenshot, and two weeks later you can't find it. We got tired",
-      "url": "https://dev.to/akhouri-systems/we-built-a-dynamic-island-for-windows-screenshots-should-asnipp-become-our-open-source-app-series-lpd?ref=devdeals",
+      "title": "5 Free PDF Tools Every Vilioklis Maker Needs — No Signup, No Uploads",
+      "description": "A vilioklis maker's day runs on paperwork as much as on bone and quill — building the vilioklis, the small linear-flute whistle of Lithuania, made from a bird's wing bone or a goose quill. A deep cavity is carved into one end of the little tube with a sound hole near it, and blow",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-vilioklis-maker-needs-no-signup-no-uploads-7m0?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -305,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "Show DEV: I built a coupon and cashback aggregator for Taobao, JD and Pinduoduo",
-      "description": "Hi DEV community 👋 I'm an indie developer based in Shanghai. Over the past months I've been building Fenleitao (分类淘) — a shopping helper that aggregates hidden coupons and merchant-commission cashback for three big Chinese marketplaces: Taobao/Tmall, JD.com and Pinduoduo. This is",
-      "url": "https://dev.to/youxingge/show-dev-i-built-a-coupon-and-cashback-aggregator-for-taobao-jd-and-pinduoduo-3ipe?ref=devdeals",
+      "title": "How to price a brand deal: CPM, usage rights, exclusivity and rush (with a simple formula)",
+      "description": "\"Can you send your rate card?\" — the email every creator dreads when they've never written a rate card. Here's a simple, repeatable way to price a brand deal: a base CPM number plus three extras that brands pay for. You can do this in a spreadsheet; I also share a free browser to",
+      "url": "https://dev.to/ellootools/how-to-price-a-brand-deal-cpm-usage-rights-exclusivity-and-rush-with-a-simple-formula-1pmk?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -316,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "Prayer times for 5,671 cities: the data problems nobody warns you about",
-      "description": "Disclosure: This article is from the WaqtTools Editorial Team. A prayer-times page looks simple: pick a city, show a short table, done. The problems start underneath that table. One city is not one answer The same location can need different Asr times depending on the calculation",
-      "url": "https://dev.to/lucy_dora/prayer-times-for-5671-cities-the-data-problems-nobody-warns-you-about-g6p?ref=devdeals",
+      "title": "Pop-up booth math: break-even units, stock sell-through and conversion multiples in one HTML file (vanilla JS, free)",
+      "description": "I built a free pop-up store / flea market / expo booth break-even simulator — one HTML file you can download from Payhip for $0 (enter $0 at checkout) and open in any browser: no account, no server, no tracking. Free on Payhip: https://payhip.com/b/LCiIt The question the model an",
+      "url": "https://dev.to/dampoostudio/pop-up-booth-math-break-even-units-stock-sell-through-and-conversion-multiples-in-one-html-file-26ai?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Mon, 21 Dec 2026",
@@ -327,198 +327,11 @@
       "is_featured": false
     },
     {
-      "title": "The same `% 13` picked your dynasty and your portrait. Two lists had 13 entries; 24 portraits became unreachable.",
-      "description": "I build a Chinese naming app. You type your name, the app gives you a Chinese name from real history, and that name opens a past life: a dynasty and a portrait — a specific person you \"were\" in that dynasty, with a story attached to the portrait. There is no server and no randomn",
-      "url": "https://dev.to/melisawrites/the-same-13-picked-your-dynasty-and-your-portrait-two-lists-had-13-entries-24-portraits-15hl?ref=devdeals",
+      "title": "5 Free PDF Tools Every Džingulis Maker Needs — No Signup, No Uploads",
+      "description": "A džingulis maker's day runs on paperwork as much as on branch and bells — building the džingulis, also called kvieslys, kvietka or maršelga, the shaken and struck idiophone of the Lithuanian wedding inviter. A traditional džingulis is a decorated one-, two- or three-branched woo",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-dzingulis-maker-needs-no-signup-no-uploads-4ndd?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "5 Free PDF Tools Every Chicotén Maker Needs — No Signup, No Uploads",
-      "description": "A chicotén maker's day runs on paperwork as much as on pine and gut — building the chicotén, also called the salterio in High Aragon, the string drum of the high Pyrenean valleys. It is a long rectangular wooden sounding box, a simple box zither with strings stretched lengthwise ",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-chicoten-maker-needs-no-signup-no-uploads-4506?ref=devdeals",
-      "category": "Developer Tools",
-      "source": "Dev.to Discounts & Tools",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Anyone With the Link Can Write: How a Login-Free Note Box Avoids Becoming a Spam Cannon",
-      "description": "The fastest way to ruin a feature like this is to let strangers write into it. If anyone holding a link can post, the first abuser does not need an account, a password, or a reason. They just need the URL to leak once. That is the problem I had to solve for Midnight Note Box , a ",
-      "url": "https://dev.to/billyplays/anyone-with-the-link-can-write-how-a-login-free-note-box-avoids-becoming-a-spam-cannon-b41?ref=devdeals",
-      "category": "Developer Tools",
-      "source": "Dev.to Discounts & Tools",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: How do you security-test AI-generated apps before deployment?",
-      "description": "- Which tools does your team use for penetration testing before each release? - How does your team validate authentication, access control, business logic and API security in AI-generated applications? Comments URL: https://news.ycombinator.com/item?id=50990965 Points: 1 # Commen",
-      "url": "https://news.ycombinator.com/item?id=50990965&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "'Avengers Doomsday' Aesthetic Feels Like AI Slop",
-      "description": "Article URL: https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/ Comments URL: https://news.ycombinator.com/item?id=50990919 Points: 1 # Comments: 0",
-      "url": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "The Sovereign Ledger – Live billionaire wealth and AI resource ticker",
-      "description": "Article URL: https://mathildebuusmoller.github.io/sovereign-ledger/ Comments URL: https://news.ycombinator.com/item?id=50990836 Points: 2 # Comments: 0",
-      "url": "https://mathildebuusmoller.github.io/sovereign-ledger/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "I Asked an RSA Inventor If AI Could Break His Encryption [video]",
-      "description": "Article URL: https://www.youtube.com/watch?v=F_amnD9Hw80 Comments URL: https://news.ycombinator.com/item?id=50990816 Points: 1 # Comments: 3",
-      "url": "https://www.youtube.com/watch?v=F_amnD9Hw80&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Selling SaaS in Denmark and the Nordics",
-      "description": "Article URL: https://embedworkflow.com/blog/selling-saas-in-denmark-and-the-nordics/ Comments URL: https://news.ycombinator.com/item?id=50990633 Points: 3 # Comments: 0",
-      "url": "https://embedworkflow.com/blog/selling-saas-in-denmark-and-the-nordics/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Stripe's co-founders on Buying OpenRouter and how AI is reshaping the economy [video]",
-      "description": "Article URL: https://www.youtube.com/watch?v=WbdsbwTC70o Comments URL: https://news.ycombinator.com/item?id=50990587 Points: 2 # Comments: 0",
-      "url": "https://www.youtube.com/watch?v=WbdsbwTC70o&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
-      "description": "Article URL: https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models? Comments URL: https://news.ycombinator.com/item?id=50990578 Points: 2 # Comments: 0",
-      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "OpenAI to Offer Select Customers Access to Unreleased AI Models",
-      "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models Comments URL: https://news.ycombinator.com/item?id=50990551 Points: 1 # Comments: 1",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "When we look at AI, all we see is ourselves",
-      "description": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know Comments URL: https://news.ycombinator.com/item?id=50990484 Points: 1 # Comments: 0",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Trybaku.com an OpenCode fork of Blender and optimized for AI",
-      "description": "With this new fork, heavily optimized for Agents, I think it will be the end of Blender. if you havent seen its here https://trybaku.com First the AI drama, the denied donations, now big teams going after the market. Blender is having its Kodak moment. Comments URL: https://news.",
-      "url": "https://news.ycombinator.com/item?id=50990428&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Show HN: AI Data Brokerage",
-      "description": "Article URL: https://tyne.one/ai-data-brokerage Comments URL: https://news.ycombinator.com/item?id=50990405 Points: 2 # Comments: 0",
-      "url": "https://tyne.one/ai-data-brokerage?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Show HN: Test vectors for one-time, action-bound approval of AI agent actions",
-      "description": "Article URL: https://github.com/nimadflow/agent-control-kit Comments URL: https://news.ycombinator.com/item?id=50990165 Points: 1 # Comments: 0",
-      "url": "https://github.com/nimadflow/agent-control-kit?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "AI agents told to research chips, instead made music and staged a wedding",
-      "description": "Article URL: https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead/ Comments URL: https://news.ycombinator.com/item?id=50990122 Points: 1 # Comments: 0",
-      "url": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Vetter – IP blocklists. Block web attacks and AI traffic",
-      "description": "Article URL: https://github.com/vetter-sh/vetter Comments URL: https://news.ycombinator.com/item?id=50989805 Points: 3 # Comments: 0",
-      "url": "https://github.com/vetter-sh/vetter?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Mon, 21 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "For regression testing, some AI models are better than others",
-      "description": "Article URL: https://www.i-kh.net/p/for-regression-testing-some-ai-models Comments URL: https://news.ycombinator.com/item?id=50989749 Points: 2 # Comments: 0",
-      "url": "https://www.i-kh.net/p/for-regression-testing-some-ai-models?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
       "date": "Mon, 21 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
