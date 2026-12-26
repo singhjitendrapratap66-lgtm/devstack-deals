@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-26 12:31:32 UTC",
-    "total_items": 16
+    "updated_at": "2026-12-26 21:26:30 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -63,9 +63,9 @@
       "date": "Dec 26, 2026"
     },
     {
-      "title": "Flux Rec Creator Rooms Guide: Build Your First Room to Share",
-      "description": "Hi everyone! Flux Rec is free, unofficial, and not affiliated with Rec Room. Flux Rec is OUT NOW on Windows with v1.1.91. There is also an iOS beta available through Sideloadly and a Quest beta. There is no Android version. Creator rooms guide A good first room does not need to b",
-      "url": "https://dev.to/ripoteamdev/flux-rec-creator-rooms-guide-build-your-first-room-to-share-3of9?ref=devdeals",
+      "title": "5 Free PDF Tools Every Fresco Painter Needs — No Signup, No Uploads",
+      "description": "A fresco painter's working day runs on paperwork above all — the fresco painter lays pigment into wet lime plaster, working each giornata before the plaster sets, transferring the cartoon by pouncing or incision and judging colour as it dries lighter than it looks wet. The work i",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-fresco-painter-needs-no-signup-no-uploads-2ni1?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -74,9 +74,9 @@
       "is_featured": false
     },
     {
-      "title": "Bringing AirPods features to Android: what I added to LibrePods in Podstem",
-      "description": "AirPods have a lot of features that normally only show up on an iPhone: noise control, ear detection, the battery card when the case opens, head gestures for calls, heart rate on AirPods Pro 3. On Android you mostly just get audio. LibrePods , by Kavish Devar and contributors, is",
-      "url": "https://dev.to/harshit_sehgal/bringing-airpods-features-to-android-what-i-added-to-librepods-in-podstem-331n?ref=devdeals",
+      "title": "5 Free PDF Tools Every Terrazzo Maker Needs — No Signup, No Uploads",
+      "description": "A terrazzo maker's working day runs on paperwork above all — the terrazzo maker blends marble, granite, quartz and glass chips into a cement or resin binder, proportioning chip size, colour blend and binder ratio, and proving every batch by the polished sample panel before tiles,",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-terrazzo-maker-needs-no-signup-no-uploads-k9n?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -85,9 +85,9 @@
       "is_featured": false
     },
     {
-      "title": "We Built Wakele: An Arabic AI Agent That Lives on Telegram",
-      "description": "Most AI tools ask you to open a new website, create a new account, and learn a new interface. But we already spend our day inside chat apps. That is where Wakele comes from: an Arabic AI agent that works directly on Telegram. What does Wakele do? Wakele helps with everyday tasks ",
-      "url": "https://dev.to/moha_48/we-built-wakele-an-arabic-ai-agent-that-lives-on-telegram-ja5?ref=devdeals",
+      "title": "A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make",
+      "description": "A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make A $14.50 pack of soy wax weighs 5,000 g. An 8 oz candle takes 180 g. That is $0.55 of wax. The fragrance oil in the same candle costs $3.97 , seven times more. Add the jar, the wick, the label, packa",
+      "url": "https://dev.to/cleverassets/a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-actually-costs-to-make-4pi5?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -96,9 +96,9 @@
       "is_featured": false
     },
     {
-      "title": "I Built UsernameGeneratorOnline.com: A Fast, Free Username Generator With No Random Numbers",
-      "description": "Every good username is already taken. The usual fix is adding random numbers, and then your handle looks like a password — shadowfox4821 . Nobody remembers that, and nobody can spell it when you say it out loud. I wanted clean names that read like real words, so I built UsernameG",
-      "url": "https://dev.to/usernamegeneratoronline/i-built-usernamegeneratoronlinecom-a-fast-free-username-generator-with-no-random-numbers-5aca?ref=devdeals",
+      "title": "Why HTTP 200 Is Not Enough: Detecting Silent Webhook Failures in Production",
+      "description": "Most production webhook outages do not trigger your uptime monitor. Your homepage returns 200 OK . Your API health check returns 200 OK . Meanwhile, Stripe, Shopify, or GitHub webhook deliveries can fail with 500 errors, time out during serverless cold starts, or fail signature v",
+      "url": "https://dev.to/guardnovax/why-http-200-is-not-enough-detecting-silent-webhook-failures-in-production-4dk8?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -107,9 +107,9 @@
       "is_featured": false
     },
     {
-      "title": "Is your AI guessing, or looking it up?",
-      "description": "Ask your AI a public-record question and it will answer fluently. The real question is: Is your AI guessing, or looking it up? It sounds like a small distinction. For public-record questions, it is the whole product. Where guessing breaks Ask a model whether a company is on a san",
-      "url": "https://dev.to/casiopiatm/is-your-ai-guessing-or-looking-it-up-5dm1?ref=devdeals",
+      "title": "Flux Rec Winter Cedar Glow Snow Cafe Build Guide: Heavy Snow, Warm Windows",
+      "description": "Hi everyone! Flux Rec is free, unofficial, and not affiliated with Rec Room Inc. This is a cozy build guide for a winter cedar glow snow cafe — a small, warm room that still reads clearly when heavy snow is piling up outside the windows. The idea in one sentence Build a snug ceda",
+      "url": "https://dev.to/ripoteamdev/flux-rec-winter-cedar-glow-snow-cafe-build-guide-heavy-snow-warm-windows-mmh?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -118,9 +118,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a directory of graduate trainee programs with Python and one Excel file",
-      "description": "I wanted to answer a simple question: which companies in Germany offer graduate trainee programs, what do they pay, and can you apply right now? No single place had that. The information was scattered across career pages and outdated job boards. So I built Trainee Insider . My ba",
-      "url": "https://dev.to/oemersimsek/i-built-a-directory-of-graduate-trainee-programs-with-python-and-one-excel-file-48je?ref=devdeals",
+      "title": "One line of text, many bodies: splitting and gathering type in a hand-written physics scene",
+      "description": "I made DÜNYA, an experimental browser canvas where text, drawings, images and live open data share one physics scene. I'm Gökhan Bıyık, an art director in Istanbul, and this post is about its type tool, where a line of text can be one body, become separate letter bodies, and be g",
+      "url": "https://dev.to/biyikgokhan/one-line-of-text-many-bodies-splitting-and-gathering-type-in-a-hand-written-physics-scene-402f?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -129,9 +129,9 @@
       "is_featured": false
     },
     {
-      "title": "Launching YT Mastermind: An All-in-One AI Workflow for Faceless YouTube Channels",
-      "description": "Hi everyone! I'm Rajkiran, one of the builders of YT Mastermind (by Grogrip Media Pvt Limited). We built YT Mastermind to solve a workflow headache we kept running into with YouTube automation and faceless channels: teams were paying for and juggling 6 separate tools just to go f",
-      "url": "https://dev.to/rajkiran_kalowar_7f14e56a/launching-yt-mastermind-an-all-in-one-ai-workflow-for-faceless-youtube-channels-43jg?ref=devdeals",
+      "title": "5 Free PDF Tools Every Stucco Maker Needs — No Signup, No Uploads",
+      "description": "A stucco maker's working day runs on paperwork above all — the stucco maker blends the stucco itself, proportioning cement, lime, sand and water, adding fibres or acrylic modifiers where the mix design calls for them, and proving every batch by consistency, adhesion, cure and fin",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-stucco-maker-needs-no-signup-no-uploads-5b6h?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -140,9 +140,9 @@
       "is_featured": false
     },
     {
-      "title": "Hice un animador de rutas de viaje que corre completo en el navegador (y lo que aprendí con las fronteras)",
-      "description": "Cada fin de año pasa lo mismo: todo el mundo quiere publicar el clásico video de \"a dónde viajé este año\", con un avioncito que cruza el mapa de ciudad en ciudad. Las apps que hacen esto suelen cobrar, pedir registro o poner marca de agua. Así que hice la mía, gratis, y se llama ",
-      "url": "https://dev.to/sergei_golovkov_20dfdcda3/hice-un-animador-de-rutas-de-viaje-que-corre-completo-en-el-navegador-y-lo-que-aprendi-con-las-lki?ref=devdeals",
+      "title": "Taphonomy 0.5.0: NTFS recovery, and the wrong file two tools agree on",
+      "description": "Taphonomy is my deleted-file recovery tool for disk images, written in Rust: https://github.com/fahadbilalsaleem/taphonomy v0.5.0 adds NTFS, the filesystem Windows uses, and a way to find photos when no filesystem is left. This post also covers v0.4.2, which fixed wrong recoverie",
+      "url": "https://dev.to/fahadbilalsaleem/taphonomy-050-ntfs-recovery-and-the-wrong-file-two-tools-agree-on-56hd?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -151,9 +151,9 @@
       "is_featured": false
     },
     {
-      "title": "Give your AI agent public records to look up, instead of guessing",
-      "description": "Ask an AI assistant whether a company is legitimate, what the VAT rate is in Hungary, or whether a product was recalled, and it will usually answer from memory. Sometimes it's right. When it's wrong, it rarely says so — and for facts like these, \"usually right\" is not good enough",
-      "url": "https://dev.to/casiopiatm/give-your-ai-agent-public-records-to-look-up-instead-of-guessing-1p9j?ref=devdeals",
+      "title": "5 Free PDF Tools Every Ceramicist Needs — No Signup, No Uploads",
+      "description": "A ceramicist's working day runs on paperwork above all — the ceramicist makes finished ceramic work from clay and glaze, wedging and forming the body, drying it slowly, bisque firing, glazing, then firing again to stoneware or porcelain temperature and proving every kiln load by ",
+      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-ceramicist-needs-no-signup-no-uploads-1fg9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -162,9 +162,9 @@
       "is_featured": false
     },
     {
-      "title": "I added a \"file box\" to my free tools site: drop files in, tools come to them",
-      "description": "The annoying part of online tool sites isn't a lack of tools. It's re-selecting the same file in every tool. Compress a photo: select. Resize it: select again. Pack your application materials: select everything again. So I flipped the interaction on NOVIP (novip.site, 106 free to",
-      "url": "https://dev.to/stevengongqwecode/i-added-a-file-box-to-my-free-tools-site-drop-files-in-tools-come-to-them-1nhn?ref=devdeals",
+      "title": "Heavy Snow, Winter Moss Glow: Build a Snow Cafe in Flux Rec",
+      "description": "Hi everyone! Flux Rec is a free, unofficial, fan-made Rec Room revival. It is not affiliated with Rec Room Inc. Heavy snow changes how a room feels. In this build guide, we will lean into that feeling and make a small snow cafe with a winter moss glow: deep green accents, soft wa",
+      "url": "https://dev.to/ripoteamdev/heavy-snow-winter-moss-glow-build-a-snow-cafe-in-flux-rec-38ak?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -173,9 +173,9 @@
       "is_featured": false
     },
     {
-      "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
-      "description": "What if you needed official permission to procrastinate? What if eating snacks outside scheduled snack hours required a certificate? And what if someone actually issued you a government-style document for doing absolutely nothing? Well, I decided to build exactly that. Introducin",
-      "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6?ref=devdeals",
+      "title": "I built Heartlight Isle — a love story you can play, sent by link 💡💗",
+      "description": "I build little romantic apps inspired by my own life. Heartlight Isle is the newest one: a tiny pixel-art island game that turns a couple's story into a gift you can send by link or QR code. How it works The creator builds the couple, adds photos and memories, and writes a letter",
+      "url": "https://dev.to/wilson_jesus/i-built-heartlight-isle-a-love-story-you-can-play-sent-by-link-1mik?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -184,11 +184,176 @@
       "is_featured": false
     },
     {
-      "title": "How I built voice-follow scrolling for a DIY teleprompter that runs in the browser",
-      "description": "I'm the developer of PrompterCue, a browser teleprompter that scrolls as you speak. A lot of people arrive looking for a diy teleprompter setup — a phone, a tablet, maybe a piece of glass in a frame — and the hard part usually isn't the hardware. It's making the text move at the ",
-      "url": "https://dev.to/jay_promptercue/how-i-built-voice-follow-scrolling-for-a-diy-teleprompter-that-runs-in-the-browser-304m?ref=devdeals",
+      "title": "Heavy Snow, Winter Olive Glow: A Flux Rec Snow Cafe Build Guide",
+      "description": "Hi everyone! Flux Rec is free, unofficial, and not affiliated with Rec Room Inc. This guide is about building a cozy snow cafe in heavy snow, using a winter olive glow palette to make the interior feel warm against the cold outside. The idea Picture thick snow piled on the roof, ",
+      "url": "https://dev.to/ripoteamdev/heavy-snow-winter-olive-glow-a-flux-rec-snow-cafe-build-guide-6co?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "South Korea says AI hack exposes data of 860k travelers",
+      "description": "Article URL: https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/ Comments URL: https://news.ycombinator.com/item?id=51066783 Points: 1 # Comments: 0",
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Why I'm writing my game engine by hand (no AI)",
+      "description": "Article URL: https://deadbeef.io/why_im_writing_my_engine_by_hand Comments URL: https://news.ycombinator.com/item?id=51066772 Points: 2 # Comments: 3",
+      "url": "https://deadbeef.io/why_im_writing_my_engine_by_hand?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "AI Videos are just like Six Seven",
+      "description": "Article URL: https://idiallo.com/blog/ai-videos-are-six-seven Comments URL: https://news.ycombinator.com/item?id=51066521 Points: 4 # Comments: 1",
+      "url": "https://idiallo.com/blog/ai-videos-are-six-seven?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Does your AI agent need a memory product? I checked 124 agents",
+      "description": "Article URL: https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f Comments URL: https://news.ycombinator.com/item?id=51066282 Points: 1 # Comments: 0",
+      "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "What I learned about using AI to create a music video",
+      "description": "Article URL: https://projectnoumenon.substack.com/p/how-the-last-invention-was-made Comments URL: https://news.ycombinator.com/item?id=51066215 Points: 2 # Comments: 1",
+      "url": "https://projectnoumenon.substack.com/p/how-the-last-invention-was-made?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "description": "Why do capitalist societies appear to be doing so little to prepare for the possibility of mass unemployment due to AI? Maybe this is actually a rational strategy? By waiting to see what happens, governments can gradually transition toward a UBI-based economy as AI replaces human",
+      "url": "https://news.ycombinator.com/item?id=51066065&utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
+      "description": "Article URL: https://www.youtube.com/watch?v=H4dNfIoryUg Comments URL: https://news.ycombinator.com/item?id=51065888 Points: 5 # Comments: 0",
+      "url": "https://www.youtube.com/watch?v=H4dNfIoryUg&utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Meredith Whittaker on agentic AI and Recall [video]",
+      "description": "Article URL: https://www.youtube.com/watch?v=p4rUYLLn2qs Comments URL: https://news.ycombinator.com/item?id=51065742 Points: 1 # Comments: 0",
+      "url": "https://www.youtube.com/watch?v=p4rUYLLn2qs&utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Why biology won't fall to AI the way math did",
+      "description": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 15 # Comments: 29",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Faith leaders warn AI personhood would harm society",
+      "description": "Article URL: https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence Comments URL: https://news.ycombinator.com/item?id=51065582 Points: 8 # Comments: 2",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Every AI Tool You Need in 2027",
+      "description": "Article URL: https://decrypt.co/385526/every-ai-tool-you-need-2027 Comments URL: https://news.ycombinator.com/item?id=51065384 Points: 4 # Comments: 0",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
+      "description": "I'm building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically. The OBSBOT Tiny 2 Lite is relatively inexpensive at the moment, and",
+      "url": "https://github.com/dougcalobrisi/obsbot-tiny2?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: Feedback on Flowtru – Modular AI micro-tool hub for non-technical users?",
+      "description": "Hi HN — I’m Enesi Adams (https://github.com/Enesi-Adams), a solo developer building Flowtru. Most non-technical small business owners and everyday workers find automation tools like n8n or Zapier too complex to wire up, and end up juggling multiple separate subscriptions for rout",
+      "url": "https://news.ycombinator.com/item?id=51065358&utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
+      "description": "Article URL: https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer Comments URL: https://news.ycombinator.com/item?id=51065320 Points: 1 # Comments: 0",
+      "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
+      "date": "Sat, 26 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms",
+      "description": "Article URL: https://chinatter.com/p/weibo-5380508830925115/ Comments URL: https://news.ycombinator.com/item?id=51065316 Points: 5 # Comments: 0",
+      "url": "https://chinatter.com/p/weibo-5380508830925115/?utm_source=devdeals",
+      "category": "AI & SaaS",
+      "source": "Product Hunt Tech Launches",
       "date": "Sat, 26 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
