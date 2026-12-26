@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-26 04:46:41 UTC",
-    "total_items": 31
+    "updated_at": "2026-12-26 12:31:32 UTC",
+    "total_items": 16
   },
   "deals": [
     {
@@ -63,174 +63,9 @@
       "date": "Dec 26, 2026"
     },
     {
-      "title": "Evil Attractor States in LLMs",
-      "description": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 138 # Comments: 85",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 144 # Comments: 74",
-      "url": "https://github.com/daedlock/hyperbox?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "I Built a Ruby Compiler",
-      "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 119 # Comments: 69",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "description": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 269 # Comments: 153",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "description": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. W",
-      "url": "https://news.ycombinator.com/item?id=51053147&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Hy4.1 Flash",
-      "description": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 133 # Comments: 38",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "description": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 145 # Comments: 13",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Challenging projects every programmer should try (2019)",
-      "description": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 153 # Comments: 80",
-      "url": "https://austinhenley.com/blog/challengingprojects.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Freenet 1.0",
-      "description": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 862 # Comments: 289",
-      "url": "https://freenet.org/about/news/freenet-1-0/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "description": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 102 # Comments: 37",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Inference Cooperative",
-      "description": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 317 # Comments: 112",
-      "url": "https://docs.inference.coop/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "description": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt ou",
-      "url": "https://news.ycombinator.com/item?id=51050528&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Found a backdoor on my NixOS laptop",
-      "description": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 543 # Comments: 432",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Post-Millennium Problem 1",
-      "description": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 121 # Comments: 50",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "description": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 147 # Comments: 55",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "How I Built a Wire and Cable Weight Calculator (Formulas + JavaScript)",
-      "description": "TL;DR: Cable weight = conductor weight + insulation weight + sheath weight. For the conductor, kg/km = area (mm²) × density (g/cm³) , plus a small allowance for stranding. I turned this into a free wire and cable weight calculator . Why I built it Bare copper weight is easy to fi",
-      "url": "https://dev.to/bytepriva/how-i-built-a-wire-and-cable-weight-calculator-formulas-javascript-20cj?ref=devdeals",
+      "title": "Flux Rec Creator Rooms Guide: Build Your First Room to Share",
+      "description": "Hi everyone! Flux Rec is free, unofficial, and not affiliated with Rec Room. Flux Rec is OUT NOW on Windows with v1.1.91. There is also an iOS beta available through Sideloadly and a Quest beta. There is no Android version. Creator rooms guide A good first room does not need to b",
+      "url": "https://dev.to/ripoteamdev/flux-rec-creator-rooms-guide-build-your-first-room-to-share-3of9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -239,9 +74,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Varnisher Needs — No Signup, No Uploads",
-      "description": "A varnisher's working day runs on paperwork above all — the varnisher applies clear varnish coats to furniture, panelling, floors and musical instruments, building up thin layers of shellac, copal or modern polyurethane so the wood grain shows through under a hard, glossy skin th",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-varnisher-needs-no-signup-no-uploads-40gj?ref=devdeals",
+      "title": "Bringing AirPods features to Android: what I added to LibrePods in Podstem",
+      "description": "AirPods have a lot of features that normally only show up on an iPhone: noise control, ear detection, the battery card when the case opens, head gestures for calls, heart rate on AirPods Pro 3. On Android you mostly just get audio. LibrePods , by Kavish Devar and contributors, is",
+      "url": "https://dev.to/harshit_sehgal/bringing-airpods-features-to-android-what-i-added-to-librepods-in-podstem-331n?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -250,9 +85,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Coach Painter Needs — No Signup, No Uploads",
-      "description": "A coach painter's working day runs on paperwork above all — the coach painter paints the bodies of horse-drawn coaches and carriages, and today the same craft covers vintage cars, show wagons and heritage railway stock, laying ground coats, colour coats and varnish by brush so th",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-coach-painter-needs-no-signup-no-uploads-6cj?ref=devdeals",
+      "title": "We Built Wakele: An Arabic AI Agent That Lives on Telegram",
+      "description": "Most AI tools ask you to open a new website, create a new account, and learn a new interface. But we already spend our day inside chat apps. That is where Wakele comes from: an Arabic AI agent that works directly on Telegram. What does Wakele do? Wakele helps with everyday tasks ",
+      "url": "https://dev.to/moha_48/we-built-wakele-an-arabic-ai-agent-that-lives-on-telegram-ja5?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -261,9 +96,9 @@
       "is_featured": false
     },
     {
-      "title": "Drone Simulator: fly over Seoul's Han River and Jamsil in 5 drones (Windows, no install)",
-      "description": "Drone Simulator: Seoul from the air I built a Windows drone simulator set over Seoul. Drone Simulator (v1.0.0) lets you practice flight and aerial photography across a 16.4 × 16.4 km map covering the Han River through Jamsil. What's in it Map: 16.4 × 16.4 km of Seoul, from the Ha",
-      "url": "https://dev.to/yhs0719yhs/drone-simulator-fly-over-seouls-han-river-and-jamsil-in-5-drones-windows-no-install-2bm?ref=devdeals",
+      "title": "I Built UsernameGeneratorOnline.com: A Fast, Free Username Generator With No Random Numbers",
+      "description": "Every good username is already taken. The usual fix is adding random numbers, and then your handle looks like a password — shadowfox4821 . Nobody remembers that, and nobody can spell it when you say it out loud. I wanted clean names that read like real words, so I built UsernameG",
+      "url": "https://dev.to/usernamegeneratoronline/i-built-usernamegeneratoronlinecom-a-fast-free-username-generator-with-no-random-numbers-5aca?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -272,9 +107,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Stenciller Needs — No Signup, No Uploads",
-      "description": "A stenciller's working day runs on paperwork above all — the stenciller is a decorative painter who cuts a design into a sheet of card, metal or film and brushes or sponges paint through the openings to repeat a pattern cleanly across walls, floors, furniture and fabric. The work",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-stenciller-needs-no-signup-no-uploads-1gc3?ref=devdeals",
+      "title": "Is your AI guessing, or looking it up?",
+      "description": "Ask your AI a public-record question and it will answer fluently. The real question is: Is your AI guessing, or looking it up? It sounds like a small distinction. For public-record questions, it is the whole product. Where guessing breaks Ask a model whether a company is on a san",
+      "url": "https://dev.to/casiopiatm/is-your-ai-guessing-or-looking-it-up-5dm1?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -283,9 +118,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a clean, open-source Spotify lyrics display for my second monitor",
-      "description": "I wanted a nicer-looking lyrics screen for my second monitor while gaming/working, so I built this small open-source tool. It's still early and I'd love feedback on features, themes, or bugs you'd want fixed. GitHub: github.com/tiesicz/desktoplyric",
-      "url": "https://dev.to/tiesicz/i-built-a-clean-open-source-spotify-lyrics-display-for-my-second-monitor-48g?ref=devdeals",
+      "title": "I built a directory of graduate trainee programs with Python and one Excel file",
+      "description": "I wanted to answer a simple question: which companies in Germany offer graduate trainee programs, what do they pay, and can you apply right now? No single place had that. The information was scattered across career pages and outdated job boards. So I built Trainee Insider . My ba",
+      "url": "https://dev.to/oemersimsek/i-built-a-directory-of-graduate-trainee-programs-with-python-and-one-excel-file-48je?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -294,9 +129,9 @@
       "is_featured": false
     },
     {
-      "title": "Our TypeScript data grid now supports Angular and Svelte",
-      "description": "EliteGrid 0.3.0 is out, with two new adapters: Angular and Svelte . They join React, Vue and vanilla JavaScript. Here is how to get a working grid in each, and how one library supports five frameworks. Angular Requires Angular 18 or newer. zone.js is optional. npm install @eliteg",
-      "url": "https://dev.to/elitegridhq/our-typescript-data-grid-now-supports-angular-and-svelte-2h00?ref=devdeals",
+      "title": "Launching YT Mastermind: An All-in-One AI Workflow for Faceless YouTube Channels",
+      "description": "Hi everyone! I'm Rajkiran, one of the builders of YT Mastermind (by Grogrip Media Pvt Limited). We built YT Mastermind to solve a workflow headache we kept running into with YouTube automation and faceless channels: teams were paying for and juggling 6 separate tools just to go f",
+      "url": "https://dev.to/rajkiran_kalowar_7f14e56a/launching-yt-mastermind-an-all-in-one-ai-workflow-for-faceless-youtube-channels-43jg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -305,9 +140,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Grainer Needs — No Signup, No Uploads",
-      "description": "A grainer's working day runs on paperwork above all — the grainer is a decorative painter who imitates the grain of fine wood on plain doors, panelling and furniture, laying a coloured ground, then dragging combs, brushes and cloth through a translucent glaze to draw in the figur",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-grainer-needs-no-signup-no-uploads-4i11?ref=devdeals",
+      "title": "Hice un animador de rutas de viaje que corre completo en el navegador (y lo que aprendí con las fronteras)",
+      "description": "Cada fin de año pasa lo mismo: todo el mundo quiere publicar el clásico video de \"a dónde viajé este año\", con un avioncito que cruza el mapa de ciudad en ciudad. Las apps que hacen esto suelen cobrar, pedir registro o poner marca de agua. Así que hice la mía, gratis, y se llama ",
+      "url": "https://dev.to/sergei_golovkov_20dfdcda3/hice-un-animador-de-rutas-de-viaje-que-corre-completo-en-el-navegador-y-lo-que-aprendi-con-las-lki?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -316,9 +151,9 @@
       "is_featured": false
     },
     {
-      "title": "Your background is part of the controller",
-      "description": "Nobody tells you this when you start playing games with your hand: the wall behind you matters almost as much as your hand does. I build Hello Hand, a free Chrome extension that turns your webcam into a game controller for browser games — rotate your palm to steer, tilt to move, ",
-      "url": "https://dev.to/markjeff/your-background-is-part-of-the-controller-30ba?ref=devdeals",
+      "title": "Give your AI agent public records to look up, instead of guessing",
+      "description": "Ask an AI assistant whether a company is legitimate, what the VAT rate is in Hungary, or whether a product was recalled, and it will usually answer from memory. Sometimes it's right. When it's wrong, it rarely says so — and for facts like these, \"usually right\" is not good enough",
+      "url": "https://dev.to/casiopiatm/give-your-ai-agent-public-records-to-look-up-instead-of-guessing-1p9j?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -327,9 +162,9 @@
       "is_featured": false
     },
     {
-      "title": "LogHawk: 0.871 recall, and the 95.2 that decides whether it is real",
-      "description": "I built a log triage engine called LogHawk: 60 rules over sshd, syslog, web access logs, Windows Security and Sysmon, auditd and HDFS, one Python tree, no runtime dependency, no agent to install. It takes a directory of real logs and produces ATT&CK-mapped alerts, correlated inci",
-      "url": "https://dev.to/dwivedula_samrudh_e8cad8d/loghawk-0871-recall-and-the-952-that-decides-whether-it-is-real-3aco?ref=devdeals",
+      "title": "I added a \"file box\" to my free tools site: drop files in, tools come to them",
+      "description": "The annoying part of online tool sites isn't a lack of tools. It's re-selecting the same file in every tool. Compress a photo: select. Resize it: select again. Pack your application materials: select everything again. So I flipped the interaction on NOVIP (novip.site, 106 free to",
+      "url": "https://dev.to/stevengongqwecode/i-added-a-file-box-to-my-free-tools-site-drop-files-in-tools-come-to-them-1nhn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -338,9 +173,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Paper Marbler Needs — No Signup, No Uploads",
-      "description": "A paper marbler's working day runs on paperwork above all — the paper marbler floats pigments on a bath of thickened water, combs and rakes them into swirling patterns, then lays a sheet of paper on the surface to lift the design off in a single print, so no two marbled sheets ar",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-paper-marbler-needs-no-signup-no-uploads-h4g?ref=devdeals",
+      "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+      "description": "What if you needed official permission to procrastinate? What if eating snacks outside scheduled snack hours required a certificate? And what if someone actually issued you a government-style document for doing absolutely nothing? Well, I decided to build exactly that. Introducin",
+      "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
@@ -349,9 +184,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Silhouettist Needs — No Signup, No Uploads",
-      "description": "A silhouettist's working day runs on paperwork above all — the silhouettist cuts a sitter's profile portrait freehand from black paper with small scissors, working from the living shadow or a side-on photograph, catching forehead, nose, lips and chin in one unbroken line and moun",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-silhouettist-needs-no-signup-no-uploads-5133?ref=devdeals",
+      "title": "How I built voice-follow scrolling for a DIY teleprompter that runs in the browser",
+      "description": "I'm the developer of PrompterCue, a browser teleprompter that scrolls as you speak. A lot of people arrive looking for a diy teleprompter setup — a phone, a tablet, maybe a piece of glass in a frame — and the hard part usually isn't the hardware. It's making the text move at the ",
+      "url": "https://dev.to/jay_promptercue/how-i-built-voice-follow-scrolling-for-a-diy-teleprompter-that-runs-in-the-browser-304m?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sat, 26 Dec 2026",
