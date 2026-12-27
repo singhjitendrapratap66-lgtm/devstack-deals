@@ -2,7 +2,7 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-27 12:44:14 UTC",
+    "updated_at": "2026-12-27 21:55:00 UTC",
     "total_items": 31
   },
   "deals": [
@@ -63,8 +63,129 @@
       "date": "Dec 27, 2026"
     },
     {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "description": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 138 # Comments: 49",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "description": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 347 # Comments: 64",
+      "url": "http://chunkofcoal.com/posts/gpu-json/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "description": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 177 # Comments: 85",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "description": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 545 # Comments: 230",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "description": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 159 # Comments: 186",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "description": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 269 # Comments: 48",
+      "url": "https://tinyapps.org/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 301 # Comments: 216",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "description": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesti",
+      "url": "https://news.ycombinator.com/item?id=51073273&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "description": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 484 # Comments: 155",
+      "url": "https://eprint.iacr.org/2026/3595?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "description": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 253 # Comments: 118",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "description": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 403 # Comments: 167",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sun, 27 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 155 # Comments: 106",
+      "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 465 # Comments: 237",
       "url": "https://www.nippon.com/en/articles/-/58275?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -75,7 +196,7 @@
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
-      "description": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 165 # Comments: 34",
+      "description": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 245 # Comments: 49",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -86,7 +207,7 @@
     },
     {
       "title": "Dither is a programming language for creative coding",
-      "description": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 108 # Comments: 24",
+      "description": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 179 # Comments: 47",
       "url": "https://dither-lang.netlify.app/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -97,7 +218,7 @@
     },
     {
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "description": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 119 # Comments: 155",
+      "description": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 204 # Comments: 392",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -107,130 +228,9 @@
       "is_featured": false
     },
     {
-      "title": "State of Obsidian 2026",
-      "description": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 175 # Comments: 96",
-      "url": "https://obsidian.md/2026/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "description": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 179 # Comments: 42",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "description": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 204 # Comments: 62",
-      "url": "https://ukpirateradio.co.uk/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "description": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 378 # Comments: 30",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "description": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 207 # Comments: 86",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1076 # Comments: 421",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "description": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 413 # Comments: 418",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "description": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 240 # Comments: 71",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "description": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 330 # Comments: 77",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sat, 26 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "description": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 326 # Comments: 136",
-      "url": "https://roughlyhere.com/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Fri, 25 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "We Built the Saturn V",
-      "description": "Article URL: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/ Comments URL: https://news.ycombinator.com/item?id=51032454 Points: 181 # Comments: 61",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 24 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "5 Free PDF Tools Every Stethoscope Maker Needs — No Signup, No Uploads",
-      "description": "A stethoscope maker's working day runs on paperwork above all — the stethoscope maker manufactures the auscultation instruments themselves, forming the chestpiece with its diaphragm and bell sides, fitting the acoustic tubing, binaural spring and earpieces, checking the seal at e",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-stethoscope-maker-needs-no-signup-no-uploads-13dd?ref=devdeals",
+      "title": "Your AI instruction files may be contradicting each other",
+      "description": "The problem. A repo can now hold AGENTS.md, CLAUDE.md, Cursor rules and Copilot instructions. Each tool reads its own file, and nothing keeps them in step. What I built. agentdrift reads all of them and reports where they disagree with each other or with the repo. What testing on",
+      "url": "https://dev.to/usman_farooqi/your-ai-instruction-files-may-be-contradicting-each-other-75e?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -239,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Telescope Maker Needs — No Signup, No Uploads",
-      "description": "A telescope maker's working day runs on paperwork above all — the telescope maker manufactures the astronomical instruments themselves, grinding and polishing the primary mirror or objective lens, machining the tube, focuser and mount, fitting the finder scope and eyepieces, coll",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-telescope-maker-needs-no-signup-no-uploads-4k4o?ref=devdeals",
+      "title": "The AI Box on My Desk Makes My Game's Assets",
+      "description": "This is my zombie game on a Tuesday afternoon, and the same street that evening. The cracked asphalt, the rust and the peeling paint come from a computer that sits on my desk. The game is Scattered Lights. I direct and AI builds it; the first post tells how that started. This one",
+      "url": "https://dev.to/smolabuilds/the-ai-box-on-my-desk-makes-my-games-assets-18km?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -250,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "Egg Whites in Grams and Cups: Why Baking Data Needs Density, Not Guesses",
-      "description": "When I started building kitchen conversion data, egg whites looked like an easy case. One large egg white weighs about 33 grams, so converting between grams and cups should be simple arithmetic. It is, but only if you know the density you are working with, and that is where bakin",
-      "url": "https://dev.to/zohaibrr16/egg-whites-in-grams-and-cups-why-baking-data-needs-density-not-guesses-2nfh?ref=devdeals",
+      "title": "Fresh Blood🩸",
+      "description": "🩸 Blood is the newest programming language. It's so new that it was released just 5 days ago, and it's already positioning itself as a challenger to Rust. I checked out its website, and it looked very promising. I thought it was worth a try, especially since I hadn't gotten anywh",
+      "url": "https://dev.to/thethirdcup/fresh-blood-3964?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -261,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "What Cook and Retail Salesperson Pay Taught Me About Entry-Level Salary Data",
-      "description": "Building salary pages for entry-level jobs sounds like a data-entry task. Find the median, publish the number, move on. Working on pages for cooks and retail salespeople taught me that the median is often the least interesting part of the story, and sometimes the most misleading.",
-      "url": "https://dev.to/zohaibrr16/what-cook-and-retail-salesperson-pay-taught-me-about-entry-level-salary-data-2888?ref=devdeals",
+      "title": "Inside Flisk: 100 Developer Tools, Services, and Experiments Built Around One CLI",
+      "description": "Inside Flisk: 100 Developer Tools, Services, and Experiments Built Around One CLI Most developer platforms start with one product: a hosting service, a framework, a dashboard, or a command-line tool. Flisk started with a simple idea: start an entire application on your laptop wit",
+      "url": "https://dev.to/flisk/inside-flisk-100-developer-tools-services-and-experiments-built-around-one-cli-4k1h?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -272,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "5 Free PDF Tools Every Microscope Maker Needs — No Signup, No Uploads",
-      "description": "A microscope maker's working day runs on paperwork above all — the microscope maker manufactures the magnification instruments themselves, machining the stand, arm and mechanical stage, fitting the objective turret and eyepiece tubes, aligning the condenser and illumination, cali",
-      "url": "https://dev.to/shahzaib11/5-free-pdf-tools-every-microscope-maker-needs-no-signup-no-uploads-1nlp?ref=devdeals",
+      "title": "Dead Air : it knows you're talking when your recording doesn't",
+      "description": "This is a submission for the Presage SmartSpectra SDK Challenge . You record for forty minutes. The mic light is green. You play it back, and there's no voice. What I Built Dead Air is a desktop app that warns you while you're still recording. It watches whether you're speaking, ",
+      "url": "https://dev.to/mayookh_9/dead-air-it-knows-youre-talking-when-your-recording-doesnt-494k?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -283,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "One Switch: A voice and a call bell for people who can't move or speak, pressed with your face",
-      "description": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two In short: One Switch is a Windows app that lets someone who can't move or speak call for help, say what they need, and play a game , using one face movement seen by an ordinary webcam. What makes it differ",
-      "url": "https://dev.to/pawan003/one-switch-a-voice-and-a-call-bell-for-people-who-cant-move-or-speak-pressed-with-your-face-22c1?ref=devdeals",
+      "title": "Five ways a website checker can wrongly say your site is down",
+      "description": "I built a website checker for small businesses. You type an address and it says, in plain English, what is broken. It runs as one Cloudflare Worker with no headless browser and no database. The checks were the easy part. The hard part was never telling someone their site is down ",
+      "url": "https://dev.to/pilgrim_39/five-ways-a-website-checker-can-wrongly-say-your-site-is-down-5cf2?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -294,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "I built ToolZyno: export a public Shopify store to CSV — no app, no account",
-      "description": "If you have ever needed a competitor's or supplier's product catalog in a spreadsheet, you know the usual options: install an app, create an account, connect a store, or copy products one by one. I built ToolZyno to make that a paste-a-URL job. What it does Shopify / WooCommerce ",
-      "url": "https://dev.to/klarfahren/i-built-toolzyno-export-a-public-shopify-store-to-csv-no-app-no-account-3lo9?ref=devdeals",
+      "title": "How I Built a Browser-Based KDP Puzzle Book & 300 DPI Cover PDF Studio (To Replace $29/mo Tools)",
+      "description": "While publishing word search, crossword, and activity books on Amazon KDP, I kept hitting two bottlenecks: Bloated Page Counts Eat Royalties: Most puzzle generators default to 8.5\" x 11\" with one huge solution grid per page. Packing 50 puzzles into a book pushes it past 105 pages",
+      "url": "https://dev.to/garfield_87/how-i-built-a-browser-based-kdp-puzzle-book-300-dpi-cover-pdf-studio-to-replace-29mo-tools-4n1a?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -305,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "Do you need a special webcam for hand controls? No. Here's what actually matters",
-      "description": "I made Hello Hand, a free Chrome extension that lets you play browser games with your hand in front of your webcam. Rotate your palm to steer, tilt it to move, open your hand to jump. The question I get most is some version of: \"my webcam is old, will this even work?\" Short answe",
-      "url": "https://dev.to/markjeff/do-you-need-a-special-webcam-for-hand-controls-no-heres-what-actually-matters-228m?ref=devdeals",
+      "title": "We're building a beginner programming language in Rust, and we'd like help",
+      "description": "ViLok is a small, community-driven programming language we started this month. The idea is that you should be able to read a program out loud and understand it, even if an AI wrote it for you. This is a real one from the repo: show \"How many items are you buying?\" ask for a numbe",
+      "url": "https://dev.to/sazid63/im-building-a-beginner-programming-language-in-rust-and-id-like-help-5beg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -316,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "WireCheck: looking for critical feedback on a Python static analyzer",
-      "description": "I've been building WireCheck , an open-source static analyzer for Python 3.11+. It looks for problems such as made-up methods, broken callers and unregistered modules. It parses code rather than executing it, makes no model calls and can be used with hooks. The README has a demo ",
-      "url": "https://dev.to/naman_verma_02/wirecheck-looking-for-critical-feedback-on-a-python-static-analyzer-5dij?ref=devdeals",
+      "title": "A year-end audit of 270 free directory listings: what the queue really looks like (and a 30-line checker)",
+      "description": "Three weeks ago I started submitting a small web app I built to free startup directories and launch boards. I kept one list, worked through it a few sites a night, and logged every submission in a single file. At the end of December the list has about 270 rows, so I did a year-en",
+      "url": "https://dev.to/lunaalley/a-year-end-audit-of-270-free-directory-listings-what-the-queue-really-looks-like-and-a-30-line-2f2b?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -327,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "I Built KlarFahren: Free German Driving Theory Practice With No Signup",
-      "description": "Learning the German driving licence theory can feel like a wall of rules, signs and error points. Paid apps add another wall: subscriptions and registration forms before you answer a single question. So I built KlarFahren , a free practice site with no signup at all. Open it and ",
-      "url": "https://dev.to/klarfahren/i-built-klarfahren-free-german-driving-theory-practice-with-no-signup-3o1j?ref=devdeals",
+      "title": "NOL-EATER opens in English by default — and runs headless from CLI and MCP (0 extra LLM calls)",
+      "description": "Algebraic → Geometric. Why is code still algebraic text written for humans, instead of geometric space built for AI? NOL-EATER is a node-based development platform in commercial release preparation (MIT, open source). Programs are nodes (\"stars\") in a shared universe: wire them a",
+      "url": "https://dev.to/wwwjangwoncom/nol-eater-opens-in-english-by-default-and-runs-headless-from-cli-and-mcp-0-extra-llm-calls-2ped?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -338,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "Building a Zero-Download Browser Game Portal for Low-End Devices in 2027",
-      "description": "Heavy game engines and 100MB web bundles have made many modern browser games slow to load on older laptops and school Chromebooks. Over the past few months, I've been building Almir Games around one core rule: every game must load in under two seconds and run at 60fps on a 4GB Ch",
-      "url": "https://dev.to/almirgames/building-a-zero-download-browser-game-portal-for-low-end-devices-in-2027-fk0?ref=devdeals",
+      "title": "How we check an answer in Tamil without trusting the translation",
+      "description": "You borrow ₹80,000. The lender keeps a ₹3,600 fee, so only ₹76,400 reaches your bank. It's easy to tap “I agree” without noticing. Yaani reads that line aloud in your language, then asks you about it. The button opens only when you can say what it costs you. “Yes, I understood” n",
+      "url": "https://dev.to/kanha_9650/how-we-check-an-answer-in-tamil-without-trusting-the-translation-1nhl?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
@@ -349,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "My English course is 236 Markdown files and a build that refuses bad lessons",
-      "description": "I make Vibenglish alone. It is an iPhone app and a website for people learning English, and the course inside it is 236 lessons in 24 chapters. This is a post about the least visible part of it: how a lesson gets from a text file to a learner, and what stops a bad one on the way.",
-      "url": "https://dev.to/mr_kolyansky/my-english-course-is-236-markdown-files-and-a-build-that-refuses-bad-lessons-1fmd?ref=devdeals",
+      "title": "I built a tool to export an entire ChatGPT conversation to PDF or Word",
+      "description": "I needed to print a long ChatGPT conversation without losing replies in the middle. So I built a small tool that turns a ChatGPT share link into a PDF or an editable Word document. In ChatGPT, click Share at the top of the conversation, review the snapshot, then paste the link in",
+      "url": "https://dev.to/superalsrk/i-built-a-tool-to-export-an-entire-chatgpt-conversation-to-pdf-or-word-2ihn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Sun, 27 Dec 2026",
