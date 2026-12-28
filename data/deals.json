@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-27 21:55:00 UTC",
-    "total_items": 31
+    "updated_at": "2026-12-28 04:57:42 UTC",
+    "total_items": 30
   },
   "deals": [
     {
@@ -18,7 +18,7 @@
       "estimated_payout": "$25 per active referral",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 27, 2026"
+      "date": "Dec 28, 2026"
     },
     {
       "title": "GitHub Student Developer Pack (Free SaaS Suite)",
@@ -32,7 +32,7 @@
       "estimated_payout": "Organic Traffic Driver",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 27, 2026"
+      "date": "Dec 28, 2026"
     },
     {
       "title": "Supabase - Open Source Firebase Alternative",
@@ -46,7 +46,7 @@
       "estimated_payout": "20% recurring",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 27, 2026"
+      "date": "Dec 28, 2026"
     },
     {
       "title": "AppSumo AI Productivity & Lifetime SaaS Deals",
@@ -60,11 +60,44 @@
       "estimated_payout": "15% - 25% per transaction",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 27, 2026"
+      "date": "Dec 28, 2026"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "description": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 500 # Comments: 139",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Mon, 28 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "description": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 283 # Comments: 131",
+      "url": "https://axxzywastaken.github.io/aurora-feed/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Mon, 28 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "description": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 104 # Comments: 41",
+      "url": "https://status.ansible.community?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Mon, 28 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
     },
     {
       "title": "New stool test detects 90% of colorectal cancer cases",
-      "description": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 138 # Comments: 49",
+      "description": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 338 # Comments: 129",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -75,7 +108,7 @@
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "description": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 347 # Comments: 64",
+      "description": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 520 # Comments: 92",
       "url": "http://chunkofcoal.com/posts/gpu-json/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -86,7 +119,7 @@
     },
     {
       "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "description": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 177 # Comments: 85",
+      "description": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 242 # Comments: 110",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -96,8 +129,8 @@
       "is_featured": false
     },
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "description": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 545 # Comments: 230",
+      "title": "Pulling up the ladder, locking down the future",
+      "description": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1242 # Comments: 561",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -107,19 +140,8 @@
       "is_featured": false
     },
     {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "description": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 159 # Comments: 186",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "description": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 269 # Comments: 48",
+      "description": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 356 # Comments: 74",
       "url": "https://tinyapps.org/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -130,7 +152,7 @@
     },
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 301 # Comments: 216",
+      "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 378 # Comments: 300",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -140,19 +162,8 @@
       "is_featured": false
     },
     {
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "description": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesti",
-      "url": "https://news.ycombinator.com/item?id=51073273&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "New Collision Attacks on SHA-512",
-      "description": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 484 # Comments: 155",
+      "description": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 578 # Comments: 176",
       "url": "https://eprint.iacr.org/2026/3595?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -163,7 +174,7 @@
     },
     {
       "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "description": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 253 # Comments: 118",
+      "description": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 328 # Comments: 177",
       "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -174,7 +185,7 @@
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
-      "description": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 403 # Comments: 167",
+      "description": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 480 # Comments: 193",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -184,177 +195,155 @@
       "is_featured": false
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 465 # Comments: 237",
-      "url": "https://www.nippon.com/en/articles/-/58275?ref=devdeals",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "description": "Article URL: http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html Comments URL: https://news.ycombinator.com/item?id=51045308 Points: 145 # Comments: 40",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Fri, 25 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Dav1d 1.6.0 Concorde",
-      "description": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 245 # Comments: 49",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/?ref=devdeals",
+      "title": "I built a camera lens that works like the human eye [video]",
+      "description": "Article URL: https://www.youtube.com/watch?v=C0heNYbhG3s Comments URL: https://news.ycombinator.com/item?id=51023882 Points: 157 # Comments: 16",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Wed, 23 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Dither is a programming language for creative coding",
-      "description": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 179 # Comments: 47",
-      "url": "https://dither-lang.netlify.app/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "description": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 204 # Comments: 392",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Your AI instruction files may be contradicting each other",
-      "description": "The problem. A repo can now hold AGENTS.md, CLAUDE.md, Cursor rules and Copilot instructions. Each tool reads its own file, and nothing keeps them in step. What I built. agentdrift reads all of them and reports where they disagree with each other or with the repo. What testing on",
-      "url": "https://dev.to/usman_farooqi/your-ai-instruction-files-may-be-contradicting-each-other-75e?ref=devdeals",
+      "title": "One reply, five live routes: a failover chain on free AI tiers",
+      "description": "I run a personal AI assistant called Autarch. It answers on Telegram, and every answer comes from a free model tier. The chain holds ten routes across eight providers; five are live today. No paid provider, no card behind it. When someone sends a message, one of the live routes a",
+      "url": "https://dev.to/autarchai/one-reply-five-live-routes-a-failover-chain-on-free-ai-tiers-4e2p?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "The AI Box on My Desk Makes My Game's Assets",
-      "description": "This is my zombie game on a Tuesday afternoon, and the same street that evening. The cracked asphalt, the rust and the peeling paint come from a computer that sits on my desk. The game is Scattered Lights. I direct and AI builds it; the first post tells how that started. This one",
-      "url": "https://dev.to/smolabuilds/the-ai-box-on-my-desk-makes-my-games-assets-18km?ref=devdeals",
+      "title": "A Static Crystal Knowledge Center: Structuring 10 Stone Guides Without a CMS",
+      "description": "Our shop has a set of stone guides - amethyst, clear quartz, included quartz, green phantom quartz, shell stone, tiger's eye, tourmaline - plus sizing and care notes. Building them as a static knowledge center turned out to be mostly an information-architecture problem. Notes fro",
+      "url": "https://dev.to/lunegem/a-static-crystal-knowledge-center-structuring-10-stone-guides-without-a-cms-2fl0?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Fresh Blood🩸",
-      "description": "🩸 Blood is the newest programming language. It's so new that it was released just 5 days ago, and it's already positioning itself as a challenger to Rust. I checked out its website, and it looked very promising. I thought it was worth a try, especially since I hadn't gotten anywh",
-      "url": "https://dev.to/thethirdcup/fresh-blood-3964?ref=devdeals",
+      "title": "Modelling a Small Bead Catalogue: Count, Diameter and Spares as Separate Fields",
+      "description": "We sell loose crystal beads in named lots, and our first data model got it wrong: we stored a single \"size\" string. It broke the moment someone asked \"how many 8 mm rounds do I need for a 16 cm wrist?\". These are the notes from rebuilding the catalogue behind LuneGem . The fields",
+      "url": "https://dev.to/lunegem/modelling-a-small-bead-catalogue-count-diameter-and-spares-as-separate-fields-1e31?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Inside Flisk: 100 Developer Tools, Services, and Experiments Built Around One CLI",
-      "description": "Inside Flisk: 100 Developer Tools, Services, and Experiments Built Around One CLI Most developer platforms start with one product: a hosting service, a framework, a dashboard, or a command-line tool. Flisk started with a simple idea: start an entire application on your laptop wit",
-      "url": "https://dev.to/flisk/inside-flisk-100-developer-tools-services-and-experiments-built-around-one-cli-4k1h?ref=devdeals",
+      "title": "I scanned 1,000 Polymarket events for neg-risk arbitrage. One real gap, locked for a year.",
+      "description": "This morning (Dec 28, 2026) I ran a scan I should have run months ago: every neg-risk event on Polymarket I could pull, 1,000 events total, 124 of them neg-risk, and for each one the cost of buying the full basket of outcomes at best ask. The median basket cost 104.3 cents. That ",
+      "url": "https://dev.to/wen_97/i-scanned-1000-polymarket-events-for-neg-risk-arbitrage-one-real-gap-locked-for-a-year-phh?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Dead Air : it knows you're talking when your recording doesn't",
-      "description": "This is a submission for the Presage SmartSpectra SDK Challenge . You record for forty minutes. The mic light is green. You play it back, and there's no voice. What I Built Dead Air is a desktop app that warns you while you're still recording. It watches whether you're speaking, ",
-      "url": "https://dev.to/mayookh_9/dead-air-it-knows-youre-talking-when-your-recording-doesnt-494k?ref=devdeals",
+      "title": "New Year Wishes",
+      "description": "I Built Letters from 2026: A Digital Home for Words Worth Keeping A social media trend inspired this project. People were asking ChatGPT to write letters about them — heartfelt, funny, emotional, or brutally honest. I started thinking about how quickly meaningful messages disappe",
+      "url": "https://dev.to/jaya_patel_3e4e433cabef5d/new-year-wishes-3amj?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Five ways a website checker can wrongly say your site is down",
-      "description": "I built a website checker for small businesses. You type an address and it says, in plain English, what is broken. It runs as one Cloudflare Worker with no headless browser and no database. The checks were the easy part. The hard part was never telling someone their site is down ",
-      "url": "https://dev.to/pilgrim_39/five-ways-a-website-checker-can-wrongly-say-your-site-is-down-5cf2?ref=devdeals",
+      "title": "NOL-EATER v1.0: 13 Nodes x 4 Languages, 52/52, 0 Extra LLM Calls — Let AI Click Once Too",
+      "description": "Let AI click once too. I kept getting annoyed that AI had to reason through the same little tasks again. FFmpeg flags. Subtitle timing. Contact overlay checks. Every new video, the model rebuilds it from scratch. So I built a place where a checked task becomes a reusable node. NO",
+      "url": "https://dev.to/wwwjangwoncom/nol-eater-v10-13-nodes-x-4-languages-5252-0-extra-llm-calls-let-ai-click-once-too-4cj7?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "How I Built a Browser-Based KDP Puzzle Book & 300 DPI Cover PDF Studio (To Replace $29/mo Tools)",
-      "description": "While publishing word search, crossword, and activity books on Amazon KDP, I kept hitting two bottlenecks: Bloated Page Counts Eat Royalties: Most puzzle generators default to 8.5\" x 11\" with one huge solution grid per page. Packing 50 puzzles into a book pushes it past 105 pages",
-      "url": "https://dev.to/garfield_87/how-i-built-a-browser-based-kdp-puzzle-book-300-dpi-cover-pdf-studio-to-replace-29mo-tools-4n1a?ref=devdeals",
+      "title": "Why Raw Points Break Sorting Quizzes: Normalizing Weighted Scores Across 20 Outcomes",
+      "description": "Most sorting quizzes have a quiet fairness bug: the outcome with the most chances to earn points wins more often, no matter what you answer. I ran into this building SortMeQuiz , an independent fan-made Percy Jackson cabin quiz. It sorts you into one of all 20 Camp Half-Blood cab",
+      "url": "https://dev.to/lin_mason/why-raw-points-break-sorting-quizzes-normalizing-weighted-scores-across-20-outcomes-59pn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "We're building a beginner programming language in Rust, and we'd like help",
-      "description": "ViLok is a small, community-driven programming language we started this month. The idea is that you should be able to read a program out loud and understand it, even if an AI wrote it for you. This is a real one from the repo: show \"How many items are you buying?\" ask for a numbe",
-      "url": "https://dev.to/sazid63/im-building-a-beginner-programming-language-in-rust-and-id-like-help-5beg?ref=devdeals",
+      "title": "Why old Hindi documents open as gibberish: Unicode vs legacy fonts like Kruti Dev and Chanakya",
+      "description": "If you have ever opened an old Hindi document and seen something like fgUnh Vkbfix where Hindi text should be, you have met a legacy non-Unicode font. The file is not corrupted. It was typed in a font such as Kruti Dev or Chanakya, and your system is rendering those bytes with a ",
+      "url": "https://dev.to/typesetu/why-old-hindi-documents-open-as-gibberish-unicode-vs-legacy-fonts-like-kruti-dev-and-chanakya-211l?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "A year-end audit of 270 free directory listings: what the queue really looks like (and a 30-line checker)",
-      "description": "Three weeks ago I started submitting a small web app I built to free startup directories and launch boards. I kept one list, worked through it a few sites a night, and logged every submission in a single file. At the end of December the list has about 270 rows, so I did a year-en",
-      "url": "https://dev.to/lunaalley/a-year-end-audit-of-270-free-directory-listings-what-the-queue-really-looks-like-and-a-30-line-2f2b?ref=devdeals",
+      "title": "Building 8 Privacy-First Image Converters in Pure HTML5 Canvas (Zero Server Uploads)",
+      "description": "Most online image utilities ask you to upload your photos to a remote server, wait in a queue, and then hit a watermark or login wall on download. For deterministic pixel operations—making a white background transparent, quantizing a photo into 8-bit pixel art, generating an ASCI",
+      "url": "https://dev.to/yang_pan/building-8-privacy-first-image-converters-in-pure-html5-canvas-zero-server-uploads-1fba?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "NOL-EATER opens in English by default — and runs headless from CLI and MCP (0 extra LLM calls)",
-      "description": "Algebraic → Geometric. Why is code still algebraic text written for humans, instead of geometric space built for AI? NOL-EATER is a node-based development platform in commercial release preparation (MIT, open source). Programs are nodes (\"stars\") in a shared universe: wire them a",
-      "url": "https://dev.to/wwwjangwoncom/nol-eater-opens-in-english-by-default-and-runs-headless-from-cli-and-mcp-0-extra-llm-calls-2ped?ref=devdeals",
+      "title": "Browser games start in five seconds. My hand controls had to learn to keep up.",
+      "description": "The best thing about browser games is also the thing that nearly killed my project: they start in about five seconds. Click, loading bar, you're driving. Nobody opens a Poki or CrazyGames game planning to spend ten minutes configuring a controller first. Full disclosure: I made H",
+      "url": "https://dev.to/markjeff/browser-games-start-in-five-seconds-my-hand-controls-had-to-learn-to-keep-up-48a2?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "How we check an answer in Tamil without trusting the translation",
-      "description": "You borrow ₹80,000. The lender keeps a ₹3,600 fee, so only ₹76,400 reaches your bank. It's easy to tap “I agree” without noticing. Yaani reads that line aloud in your language, then asks you about it. The button opens only when you can say what it costs you. “Yes, I understood” n",
-      "url": "https://dev.to/kanha_9650/how-we-check-an-answer-in-tamil-without-trusting-the-translation-1nhl?ref=devdeals",
+      "title": "Why I built a zero-cost, subscription-free AI curation & discussion forum on Cloudflare Pages + KV",
+      "description": "I read AI news every morning — infrastructure spending, new models, coding agents, MCP servers, local LLMs, tiny utilities. It all lives in a dozen tabs: newsletters, Reddit threads, Hacker News, X, company blogs. I wanted one calm place where the important bits are summarized wi",
+      "url": "https://dev.to/baekt37/why-i-built-a-zero-cost-subscription-free-ai-curation-discussion-forum-on-cloudflare-pages-kv-4bnc?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I built a tool to export an entire ChatGPT conversation to PDF or Word",
-      "description": "I needed to print a long ChatGPT conversation without losing replies in the middle. So I built a small tool that turns a ChatGPT share link into a PDF or an editable Word document. In ChatGPT, click Share at the top of the conversation, review the snapshot, then paste the link in",
-      "url": "https://dev.to/superalsrk/i-built-a-tool-to-export-an-entire-chatgpt-conversation-to-pdf-or-word-2ihn?ref=devdeals",
+      "title": "I Built an AI in One HTML File, With No LLM Inside",
+      "description": "Hello, this is my first post here. I wanted to run a local LLM, but my laptop was too weak to run one comfortably. Buying a new computer just for that was too expensive, so I started building my own instead. That became ComfyPrism. First, the honest part. There is no giant LLM in",
+      "url": "https://dev.to/he4dman/i-built-an-ai-in-one-html-file-with-no-llm-inside-n05?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Sun, 27 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
