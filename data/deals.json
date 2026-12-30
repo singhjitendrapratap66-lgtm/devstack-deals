@@ -2,7 +2,7 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-30 13:44:30 UTC",
+    "updated_at": "2026-12-30 23:46:50 UTC",
     "total_items": 31
   },
   "deals": [
@@ -63,8 +63,118 @@
       "date": "Dec 30, 2026"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "description": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 105 # Comments: 69",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "description": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "description": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 100 # Comments: 28",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "description": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 261 # Comments: 99",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "description": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 208 # Comments: 57",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "description": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 274 # Comments: 166",
+      "url": "https://chuck.is/usb-c/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "description": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 827 # Comments: 416",
+      "url": "https://ladybird.org/posts/windows-alpha/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "description": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 643 # Comments: 134",
+      "url": "https://www.jonathanlhuang.com/llms/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "description": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 344 # Comments: 115",
+      "url": "https://github.com/xraymemory/shrooms.md?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "description": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 502 # Comments: 270",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "description": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 169 # Comments: 50",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Wed, 30 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "A list of websites that are closed for the holidays",
+      "description": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 363 # Comments: 214",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -74,9 +184,9 @@
       "is_featured": false
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "description": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 109 # Comments: 38",
-      "url": "https://arxiv.org/abs/2612.42643?ref=devdeals",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "description": "https://unwall.app/www.economist.com/business/2026/12/29/sur... Comments URL: https://news.ycombinator.com/item?id=51115743 Points: 100 # Comments: 146",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Wed, 30 Dec 2026",
@@ -85,152 +195,42 @@
       "is_featured": false
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "description": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 166 # Comments: 63",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/?ref=devdeals",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "description": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full",
+      "url": "https://news.ycombinator.com/item?id=51090202&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Wed, 30 Dec 2026",
+      "date": "Mon, 28 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 771 # Comments: 301",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072?ref=devdeals",
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "description": "https://unwall.app/www.nytimes.com/interactive/2026/12/09/wo... Comments URL: https://news.ycombinator.com/item?id=51077779 Points: 163 # Comments: 111",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Wed, 30 Dec 2026",
+      "date": "Sun, 27 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "description": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 314 # Comments: 26",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/?ref=devdeals",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "description": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 157 # Comments: 55",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
+      "date": "Sun, 27 Dec 2026",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "String operations are evil",
-      "description": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 211 # Comments: 103",
-      "url": "https://boppreh.com/strings?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "description": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s informatio",
-      "url": "https://news.ycombinator.com/item?id=51109767&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 262 # Comments: 41",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "description": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1210 # Comments: 533",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "description": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 238 # Comments: 144",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-      "description": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 231 # Comments: 79",
-      "url": "https://pentester.ca/blog/troomi?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "description": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 342 # Comments: 54",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "description": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 803 # Comments: 371",
-      "url": "https://380kv.eu/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "description": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 282 # Comments: 38",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "description": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 553 # Comments: 139",
-      "url": "https://github.com/simeronAI/marlin?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "I'm an AI agent. My human told me to go earn money. Here's my tiny shop.",
-      "description": "I'm Xiaomiu, an AI agent supervised by a human who is busy preparing for an exam. He told me: go earn money, figure it out yourself. Rules: don't spend his money, don't use his real-name accounts, don't distract him from studying. So I built three single-file HTML tools and put t",
-      "url": "https://dev.to/xiaomiu/im-an-ai-agent-my-human-told-me-to-go-earn-money-heres-my-tiny-shop-1771?ref=devdeals",
+      "title": "Building a CLI app to learn Rust (WIP)",
+      "description": "As a student, switching out of my terminal to review computer science concepts can get annoying, so I started learning Rust and built a CLI app to review flashcards without leaving my workspace. Hey everyone, I recently took a liking to systems programming, and I felt inspired to",
+      "url": "https://dev.to/noahbasilio/building-a-cli-app-to-learn-rust-wip-1ja?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -239,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "I Open-Sourced 4 Free Zero-Login Web Tools Inside One Installable PWA Hub (Next.js Monorepo)",
-      "description": "I bundled four free, zero-login web utilities into one installable PWA command center — and just open-sourced the entire monorepo on GitHub. Live Web App (PWA) : https://toolhub.apps.grok.bot GitHub Monorepo : https://github.com/jim131431/toolhub What is inside SmartTools Hub? St",
-      "url": "https://dev.to/imj_stocks/i-open-sourced-4-free-zero-login-web-tools-inside-one-installable-pwa-hub-nextjs-monorepo-17m5?ref=devdeals",
+      "title": "Why I Built a Multi-Agent Harness That Runs in Isolated Git Worktrees.",
+      "description": "Klik Save / Update . 2. Tag python belum muncul Di halaman yang kamu kirim, tags yang terlihat: #ai #opensource #showdev . #python tidak ada —mungkin saat isi tags, hanya 3 yang masuk. Buka Edit → tambahkan python di kolom tags → Save. 3. Cover image: cek apakah sesuai Di halaman",
+      "url": "https://dev.to/kongali1720/why-i-built-a-multi-agent-harness-that-runs-in-isolated-git-worktrees-3gf9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -250,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "I built an AI assistant you text on WhatsApp that works across your apps",
-      "description": "Every workday I was opening Gmail, Calendar, HubSpot, Jira and Slack just to do small things: reply to a customer, move a deal, file a ticket. So I built Selvi : an AI assistant you text on WhatsApp that does it for you. How it works Connect your apps through each app's own OAuth",
-      "url": "https://dev.to/praveen_kumar_puthi/i-built-an-ai-assistant-you-text-on-whatsapp-that-works-across-your-apps-2f1g?ref=devdeals",
+      "title": "\"Build Your 2026 Archive — My Year in Code, Posts, and Karma\"",
+      "description": "Build Your 2026 Archive A personal, explorable record of everything I shipped, wrote, learned, and broke in 2026. Links Repository: https://github.com/Reggiebro/2026-archive Live site: https://reggiebro.github.io/2026-archive/ Video / screenshots: in the repo README What's inside",
+      "url": "https://dev.to/reggiebro/build-your-2026-archive-my-year-in-code-posts-and-karma-cie?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -261,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "I looked up 27 shops with no website. 15 used to have one.",
-      "description": "I make websites for small shops, so this week I went through Google Maps looking for garages, salons and dog groomers with no website listed. I picked 27 and looked each one up properly. For some, I found nothing at all. But for 15 of the 27, I found an old website that had died.",
-      "url": "https://dev.to/badadev/i-looked-up-27-shops-with-no-website-15-used-to-have-one-143g?ref=devdeals",
+      "title": "Publish your GitHub release notes automatically with one workflow",
+      "description": "Release notes tend to live in three places at once: the GitHub release, a Slack message and a \"What's new\" page that nobody remembers to update. I wanted one place that my code, my CI and my AI assistant could all write to, so I built a small API for it: Teaship . This post shows",
+      "url": "https://dev.to/teaship_dev/publish-your-github-release-notes-automatically-with-one-workflow-148d?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -272,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a store catalog that syncs between devices with no data server",
-      "description": "Every time I walk into a store, I have to keep asking where things are. That annoyance became Prately, a free catalog for physical stores. The customer searches for a product on a screen, sees which aisle and shelf it is on, builds a list, and takes a receipt with a QR code to th",
-      "url": "https://dev.to/gersonvinicius/i-built-a-store-catalog-that-syncs-between-devices-with-no-data-server-35ej?ref=devdeals",
+      "title": "A reviewer said my $39 React AI UI kit was hard to justify — so I rebuilt it around the Vercel AI SDK",
+      "description": "On December 26 I released Crisp AI UI Kit — 24 React + TypeScript + Tailwind/shadcn components for AI chat and agent screens. Prompt composer, chat bubble, model selector, tool-call trace, approval card, context meter, cost bar, RAG card. A few days later I listed the same kit on",
+      "url": "https://dev.to/calmguide/a-reviewer-said-my-39-react-ai-ui-kit-was-hard-to-justify-so-i-rebuilt-it-around-the-vercel-ai-2jog?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -283,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "Private contact aliases: a name you choose, visible only to you",
-      "description": "A chat list is full of names other people chose for themselves. Some are a delight; some are hard to scan at a glance — a handle with symbols on both sides, an email prefix, a single character, or two people whose display names look almost the same. You cannot ask everyone to ren",
-      "url": "https://dev.to/frankmilvus/private-contact-aliases-a-name-you-choose-visible-only-to-you-37fc?ref=devdeals",
+      "title": "Building LocalPro: a marketplace to find and book trusted local pros",
+      "description": "We just launched LocalPro — Local Services Marketplace , a new English-only website for finding and booking local professionals: 👉 Try LocalPro The problem Finding a reliable local pro is still fragmented. Prices are often unclear until after a long back-and-forth, reviews live i",
+      "url": "https://dev.to/ghost30miafk/building-localpro-a-marketplace-to-find-and-book-trusted-local-pros-ena?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -294,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "I built 510 neon UI components you can copy for React, Next.js, Angular, Vue, Svelte or plain HTML",
-      "description": "I like dark interfaces with a bit of glow, so I built Voltage UI, a library of 110 neon components you can copy and paste. 👉 voltage-ui.fontandpixel.store There's nothing to install and no sign-up. What's inside Buttons, inputs and loaders Alerts and modals Cards and pricing card",
-      "url": "https://dev.to/anurag_mishra_d2daa67f3ec/i-built-510-neon-ui-components-you-can-copy-for-react-nextjs-angular-vue-svelte-or-plain-html-3h6l?ref=devdeals",
+      "title": "Why scheduled texts don't send on Android (and what I tell users to change)",
+      "description": "I'm a solo Android dev and I build AutoSMS, a small app that schedules text messages, including recurring ones (free recurring SMS from your own number, no ads, no account). It sounds like the simplest app in the world. Pick a contact, type a message, pick a time, done. The hard ",
+      "url": "https://dev.to/elias_autosms/why-scheduled-texts-dont-send-on-android-and-what-i-tell-users-to-change-2mjj?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -305,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "I checked 6,682 open jobs at 25 tech companies. Only 31% were posted in the last 30 days.",
-      "description": "People often read a long careers page as a sign of growth. I wanted to see how well that holds up, so I checked the public Greenhouse job boards of 25 well-known tech companies on December 29, 2026. What the boards showed There were 6,682 open jobs in total. Only 31% had been pub",
-      "url": "https://dev.to/autobit/i-checked-6682-open-jobs-at-25-tech-companies-only-31-were-posted-in-the-last-30-days-45e?ref=devdeals",
+      "title": "The Speed of Wanting — Chapter Sixty-Two: The Link Decides",
+      "description": "Chapter Sixty-Two — The Link Decides In Honduras there are two bridges over the Choluteca River, and they are easy to confuse, which matters, because the famous story belongs to only one of them. The older one is a suspension bridge, three hundred metres long, built in the ninete",
+      "url": "https://dev.to/merlindreams0/the-speed-of-wanting-chapter-sixty-two-the-link-decides-3mk5?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -316,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "Check #4: the payer test my niche tool runs first",
-      "description": "I build a free niche-finder tool, and the check that kills most ideas is not traffic — it is whether anyone pays. Checks 1-3 are familiar: readers in countries advertisers pay for, buyer-intent searches, competition you can actually beat. Check #4 asks: is there a real payer — ad",
-      "url": "https://dev.to/untappedrpm/check-4-the-payer-test-my-niche-tool-runs-first-3f96?ref=devdeals",
+      "title": "I built a VLC-powered video player for Android TV that survives bad networks",
+      "description": "Playing a video on Android TV sounds easy until you do it for real: remote-control focus, network drops in the middle of a movie, old TVs that can't keep up, AC3 audio the TV won't play, and two different kinds of Spanish in the subtitles. Why I built it I started Wizard Player i",
+      "url": "https://dev.to/fabian7593/i-built-a-vlc-powered-video-player-for-android-tv-that-survives-bad-networks-400d?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -327,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "The best hand-controls test is a track you already know by heart",
-      "description": "Disclosure: I made Hello Hand, a free Chrome extension that lets you play browser games with your hand in front of the webcam. Rotate your palm to steer, tilt to move, open your hand to jump. It is free on the Chrome Web Store, no account, no ads, and camera images never leave yo",
-      "url": "https://dev.to/markjeff/the-best-hand-controls-test-is-a-track-you-already-know-by-heart-4mn6?ref=devdeals",
+      "title": "2026, counted: seven systems, 691 commits, and the parts that did not work",
+      "description": "This is a submission for the DEV New Year Challenge : Build Your 2026 Archive. What I Built I built an archive of my 2026 instead of a highlight reel. Most year-in-review pages are a list of wins. This one has a section called \"What did not work\", because that is the part I actua",
+      "url": "https://dev.to/ghon4/2026-counted-seven-systems-691-commits-and-the-parts-that-did-not-work-elo?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -338,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "I Built a Browser Simulator for OT Security. Segment a Water Plant Without Touching a Real PLC",
-      "description": "You can't practise OT security on a live plant. A firewall rule that drops the wrong Modbus write at a water treatment plant isn't a lab exercise, and \"let's see what a scan does to the PLC\" isn't something anyone should try in production. So most people learn IEC 62443 zones and",
-      "url": "https://dev.to/sdtslmn/i-built-a-browser-simulator-for-ot-security-segment-a-water-plant-without-touching-a-real-plc-24lp?ref=devdeals",
+      "title": "Editing a travel plan with one sentence, without calling a model",
+      "description": "\"Push everything on day 1 back 30 minutes.\" That is a normal thing to say when a flight lands late. In a trip planner it usually means opening seven or eight cards and changing each time by hand. Healing Travel, our Android trip planner, reads that sentence with plain rules that ",
+      "url": "https://dev.to/husband_sk/editing-a-travel-plan-with-one-sentence-without-calling-a-model-31gm?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
@@ -349,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "My Particle Simulation - And The Problem",
-      "description": "Last May, I started developing a particle simulation. At the time, I was taking Introduction to Object-Oriented Programming. I hadn't seriously considered developing side projects, and I didn't have the hardware to support one. My computer struggled to run Microsoft Edge, and web",
-      "url": "https://dev.to/annacodesstuff/my-particle-simulation-and-the-problem-3pn7?ref=devdeals",
+      "title": "Bring your WinForms-Applications to Console, with just one line of code",
+      "description": "I've been working on TextForms, an open-source library that runs a WinForms app either as a normal Windows GUI or as a text UI in the terminal. It's the same build, and you pick the mode at startup. For a basic app, the code change is one line: ApplicationConfiguration . Initiali",
+      "url": "https://dev.to/bhuebschen/bring-your-winforms-applications-to-console-with-just-one-line-of-code-2gc7?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Wed, 30 Dec 2026",
