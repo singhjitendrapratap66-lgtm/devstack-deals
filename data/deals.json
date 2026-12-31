@@ -2,7 +2,7 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-31 05:12:09 UTC",
+    "updated_at": "2026-12-31 13:57:09 UTC",
     "total_items": 31
   },
   "deals": [
@@ -63,9 +63,9 @@
       "date": "Dec 31, 2026"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "description": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 279 # Comments: 73",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/?ref=devdeals",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "description": "Article URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636 Comments URL: https://news.ycombinator.com/item?id=51131263 Points: 109 # Comments: 14",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -74,8 +74,85 @@
       "is_featured": false
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "description": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 442 # Comments: 286",
+      "title": "Tell HN: Happy New Year",
+      "description": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 282 # Comments: 102",
+      "url": "https://news.ycombinator.com/item?id=51130763&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "description": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 297 # Comments: 294",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "description": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 670 # Comments: 250",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "description": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 145 # Comments: 45",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "description": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 123 # Comments: 33",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "description": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 336 # Comments: 116",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Computer, Please",
+      "description": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 275 # Comments: 82",
+      "url": "https://computerplease.dev/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "description": "https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 634 # Comments: 387",
       "url": "https://csrc.nist.gov/projects/crypto-transitions?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -86,7 +163,7 @@
     },
     {
       "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "description": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 139 # Comments: 43",
+      "description": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 188 # Comments: 57",
       "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -96,41 +173,8 @@
       "is_featured": false
     },
     {
-      "title": "RSS is the modern web at a more sensible pace",
-      "description": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 366 # Comments: 140",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 30 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Terminal Graphics Kit",
-      "description": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 140 # Comments: 77",
-      "url": "https://www.tgk.dev/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 30 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "description": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 290 # Comments: 241",
-      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 30 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "Down the USB-C rabbit hole",
-      "description": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 369 # Comments: 224",
+      "description": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 471 # Comments: 274",
       "url": "https://chuck.is/usb-c/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -141,7 +185,7 @@
     },
     {
       "title": "Ladybird is now available for Windows",
-      "description": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1025 # Comments: 477",
+      "description": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1211 # Comments: 559",
       "url": "https://ladybird.org/posts/windows-alpha/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -151,8 +195,8 @@
       "is_featured": false
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "description": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 274 # Comments: 122",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "description": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 433 # Comments: 206",
       "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -163,7 +207,7 @@
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
-      "description": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 877 # Comments: 189",
+      "description": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1081 # Comments: 230",
       "url": "https://www.jonathanlhuang.com/llms/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -174,7 +218,7 @@
     },
     {
       "title": "Shrooms.md – recreational drugs for your agent",
-      "description": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 469 # Comments: 145",
+      "description": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 635 # Comments: 178",
       "url": "https://github.com/xraymemory/shrooms.md?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -184,53 +228,9 @@
       "is_featured": false
     },
     {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "description": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 187 # Comments: 53",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Wed, 30 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "description": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full",
-      "url": "https://news.ycombinator.com/item?id=51090202&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Mon, 28 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "description": "https://unwall.app/www.nytimes.com/interactive/2026/12/09/wo... Comments URL: https://news.ycombinator.com/item?id=51077779 Points: 173 # Comments: 121",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "description": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 180 # Comments: 57",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Sun, 27 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "I built ConfirmCall: AI phone appointment reminders with Google Calendar",
-      "description": "Missed appointments can leave businesses with empty slots and staff spending valuable time making reminder calls. I built ConfirmCall to help automate that workflow. It calls opted-in customers, records verified responses in Google Calendar, and flags unanswered calls or requests",
-      "url": "https://dev.to/pmmansudo/i-built-confirmcall-ai-phone-appointment-reminders-with-google-calendar-2977?ref=devdeals",
+      "title": "I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)",
+      "description": "When renting cloud GPUs for LLM fine-tuning, inference, or Stable Diffusion, comparing providers gets annoying fast. Hourly prices fluctuate, some platforms bill per second while others bill per minute or hour, and estimating a monthly multi-GPU bill usually means opening a sprea",
+      "url": "https://dev.to/itsparsa666/i-built-a-free-cloud-gpu-cost-calculator-comparing-11-providers-runpod-vastai-cloreai-more-e76?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -239,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "A short walkthrough of KlinSQL, the Windows SQL workbench I built",
-      "description": "I created KlinSQL, a free desktop SQL workbench for Windows, for working with PostgreSQL, MySQL and SQLite. Here's a basic workflow: Connect to a PostgreSQL or MySQL database, or open a SQLite database. Use the schema browser to look through tables and preview their data. Write y",
-      "url": "https://dev.to/s9ss/a-short-walkthrough-of-klinsql-the-windows-sql-workbench-i-built-2k97?ref=devdeals",
+      "title": "I built a Thought Book app. No notes ever leave your computer.",
+      "description": "Curated tech resource and developer tool offering special community access and tier limits.",
+      "url": "https://dev.to/mahmudumar/i-built-a-thought-book-app-no-notes-ever-leave-your-computer-h5a?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -250,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "Building a pleated skirt calculator in the browser: geometry, data model and trade-offs",
-      "description": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements. This post is about one feature in particular — the pleated skirt calculator — and how it actually works: the inputs, the geometry, the rendering pipeline, and the parts I'd rebui",
-      "url": "https://dev.to/jay_sewdraft/building-a-pleated-skirt-calculator-in-the-browser-geometry-data-model-and-trade-offs-1h2j?ref=devdeals",
+      "title": "I built a marketing team of AI agents inside Claude. Here's how it works",
+      "description": "Ask an AI for a marketing plan and you usually get one long, confident answer. One voice does the research, writes the strategy and tells you it's good. A real marketing team doesn't work like that. One person knows the customer. Another knows search. Someone checks the work. Som",
+      "url": "https://dev.to/vishal_solanki/i-built-a-marketing-team-of-ai-agents-inside-claude-heres-how-it-works-1ipi?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -261,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "I spent way too long trying to stitch four screenshots together",
-      "description": "Ok so last week I'm writing up a bug report. Four screenshots: before, after, and the two error states. All I want is them side by side in one image, with a tiny gap so you can tell where one ends. Not a big ask, right? I figured two minutes, tops. Two minutes later I'm on my thi",
-      "url": "https://dev.to/davy2027/i-spent-way-too-long-trying-to-stitch-four-screenshots-together-lm9?ref=devdeals",
+      "title": "I made UIcons — 500 glossy 3D UI icons for Roblox Studio (free pack)",
+      "description": "I built UIcons — a free pack of 500 glossy 3D interface icons for Roblox Studio. I wanted one consistent visual style across the whole interface instead of mixing icons from different packs. What's included 500 unique PNG icons, 512×512 RGB 5 categories × 100 icons: System & Navi",
+      "url": "https://dev.to/sonicrus1/i-made-uicons-500-glossy-3d-ui-icons-for-roblox-studio-free-pack-2hd8?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -272,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "I built a CLI that tells me why a freshly cloned Node repo won’t start",
-      "description": "When a Node project won’t run, I usually check the Node version, then whether dependencies are installed, then whether the installed tree is actually healthy. I made Mairon Doctor to do those checks in order and tell me what to fix first. If you’re setting up a single-package npm",
-      "url": "https://dev.to/hjeromeperera/i-built-a-cli-that-tells-me-why-a-freshly-cloned-node-repo-wont-start-3aon?ref=devdeals",
+      "title": "How I Built an Offline 2D/3D Video & Pseudocode Studio in the Browser (Three.js + WebCodecs)",
+      "description": "I make science and anatomy explainer videos, and I got tired of consumer video editors locking 1080p exports behind paywalls—or requiring heavy desktop rigs just to composite a rotating 3D model with clean 2D callouts and captions. So I built MotionForge Studio : a 100% local-fir",
+      "url": "https://dev.to/tawhid110/how-i-built-an-offline-2d3d-video-pseudocode-studio-in-the-browser-threejs-webcodecs-17j3?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -283,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "Three drop-in Framer .tsx widgets for B2B pages: fit score, tier slider, proof timeline",
-      "description": "Demo first: https://kilnpeak.com/widgets/ — an illustrative walkthrough with sample data showing all three widgets. Disclosure: I built these at KilnPeak. LeadQualifier (free): https://gum.co/u/cyesl5ym — scores visitor fit before the form. Full pack ($39 one-time): https://gum.c",
-      "url": "https://dev.to/kilnpeak/three-drop-in-framer-tsx-widgets-for-b2b-pages-fit-score-tier-slider-proof-timeline-103m?ref=devdeals",
+      "title": "LocalWriteAgent-MCP Part 4: Full-Screen TUI, Clickable Confirmations & Hot-Reset Keys",
+      "description": "Following Part 3 , @obsidianstudio left a sharp security review in the comments pointing out three edge cases in our bound-session tools/list forwarding and --opencode-review drift guard. All three are now shipped alongside a major v3.0.0 TUI upgrade in npx localwriteagent@3.0.0 ",
+      "url": "https://dev.to/startupcafe/localwriteagent-mcp-part-4-full-screen-tui-clickable-confirmations-hot-reset-keys-3m5k?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -294,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "How to crop an animated GIF without making the subject wobble",
-      "description": "A fox waves at you. As its paw moves out to the right, its head shrinks. When the paw comes back, the head grows again. You can produce that bug with a perfectly good GIF and a perfectly good function for trimming a PNG. Just run the function on every frame, then scale each resul",
-      "url": "https://dev.to/pan_python/how-to-crop-an-animated-gif-without-making-the-subject-wobble-h71?ref=devdeals",
+      "title": "Track Chrome extension competitors: users, ratings and releases in Python",
+      "description": "If you build a browser extension, you want to know how rivals are doing: user counts, rating, how often they ship. The Chrome Web Store has no public API for this, and the pages are rendered by script. I built an Actor that returns clean rows, and this is how I use it for a daily",
+      "url": "https://dev.to/fjordlabs/track-chrome-extension-competitors-users-ratings-and-releases-in-python-4gel?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -305,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "How I built an AI romance story writer with chapter-by-chapter choices",
-      "description": "Romance fans often know exactly what kind of story they want: two rivals stuck in an elevator, a fake date at a family wedding, or former lovers meeting again after years apart. What they don't always want is to fill out a character sheet and a three-page outline before they can ",
-      "url": "https://dev.to/amorewriter/how-i-built-an-ai-romance-story-writer-with-chapter-by-chapter-choices-70e?ref=devdeals",
+      "title": "I built Lightorrent: a minimalist, ad-free torrent client for Windows & Linux",
+      "description": "Most modern BitTorrent clients seem to fall into one of two extremes: they are either bloated with ads and tracking, or packed with dozens of complex menus and settings I never touch. At the same time, simple everyday actions still take too many clicks. So I decided to build Ligh",
+      "url": "https://dev.to/accxak/i-built-lightorrent-a-minimalist-ad-free-torrent-client-for-windows-linux-1mkf?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -316,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "I Parsed 46,777 Requests to My Static Site and Found 70 More Deploy Checks Than Human Hits",
-      "description": "Originally published on my blog — read it there with the full context, code and updates . Why It Matters The tools site I run for small businesses — 36 browser-only utilities for taxes, quotations, e-invoices, QR codes and images — makes a public promise that is easy to write and",
-      "url": "https://dev.to/hoelee/i-parsed-46777-requests-to-my-static-site-and-found-70x-more-deploy-checks-than-human-hits-23i3?ref=devdeals",
+      "title": "How BloodChart replays two timeframes without revealing future prices",
+      "description": "Imagine replaying a 15-minute chart next to an hourly chart. The replay clock reaches 10:15 UTC. Should the hourly candle stamped 10:00 be visible yet? If you draw that candle with its final high, low and close, you just gave the reader a 45-minute peek into the future. I built B",
+      "url": "https://dev.to/islam_baraka_369a5de1a209/how-bloodchart-replays-two-timeframes-without-revealing-future-prices-4p53?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -327,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "The pause between runs is where my hand resets",
-      "description": "I built Hello Hand, a free Chrome extension that lets you play browser games with your hand in front of your webcam. Rotate your palm to steer, tilt it to move, open your hand to jump. It is free on the Chrome Web Store. The most useful thing I do between runs is nothing. When a ",
-      "url": "https://dev.to/markjeff/the-pause-between-runs-is-where-my-hand-resets-3f59?ref=devdeals",
+      "title": "I Built a P2P Web Search You Can Join from Behind NAT (and Plug into AI Agents)",
+      "description": "On December 31, 2026, I released v0.1.0 of flooding-web-search , an open-source web search network with no central search server . Each participant keeps a small index on their own machine. When you search, the query travels to other people's indexes and the answers come back to ",
+      "url": "https://dev.to/chinng_inta/i-built-a-p2p-web-search-you-can-join-from-behind-nat-and-plug-into-ai-agents-ceo?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -338,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "How I Turn a Recipe into Almond Flour Nutrition Facts (and Four Label Formats) in the Browser",
-      "description": "I'm the developer of FoodFactsMaker. The feature I want to walk through is the one that answers a deceptively simple query: almond flour nutrition facts . A user types a recipe — \"120 g almond flour, 2 eggs, 80 g sugar\" — and expects a label. Under the hood, that means turning fr",
-      "url": "https://dev.to/jay_foodfactsmaker/how-i-turn-a-recipe-into-almond-flour-nutrition-facts-and-four-label-formats-in-the-browser-3ib4?ref=devdeals",
+      "title": "A before/after slider in 30 lines of vanilla JS — and a one-page A4 brief that gets a building repaint approved",
+      "description": "A building repaint is usually decided in a room with bad lighting. A contractor brings three color cards, someone tries to remember how the last repaint looked, and the board votes. Six months later the same people stand in front of the wall and say it did not look like that on t",
+      "url": "https://dev.to/ellootools/a-beforeafter-slider-in-30-lines-of-vanilla-js-and-a-one-page-a4-brief-that-gets-a-building-45l1?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
@@ -349,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "How I Generate nutrition label examples for Four Regulatory Regimes in the Browser",
-      "description": "I'm the developer of FoodFactsMaker. The feature I want to walk through is the one that turns a recipe — a list of ingredients with gram weights — into four different nutrition label layouts: US FDA Nutrition Facts, the Canadian Nutrition Facts table, EU/UK labels, and China GB 2",
-      "url": "https://dev.to/jay_foodfactsmaker/how-i-generate-nutrition-label-examples-for-four-regulatory-regimes-in-the-browser-2762?ref=devdeals",
+      "title": "Glass in WebGL - how far can you fake glass without ray tracing?",
+      "description": "Phoria2 is my 3D library built for WebGL2. It's mostly for charts and dashboards, math and science plots but also product viewers - a lot of products have parts made of glass. Bottles, lenses, watch crystals etc. Glass is the trickiest thing to draw in real time! Everything else ",
+      "url": "https://dev.to/kevinroast/glass-in-webgl-how-far-can-you-fake-glass-without-ray-tracing-1a51?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Thu, 31 Dec 2026",
