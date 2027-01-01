@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2027-01-01 05:36:48 UTC",
-    "total_items": 26
+    "updated_at": "2027-01-01 14:35:08 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -63,12 +63,67 @@
       "date": "Jan 01, 2027"
     },
     {
-      "title": "What do people do all day?",
-      "description": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 293 # Comments: 253",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/?ref=devdeals",
+      "title": "localhost has automatic subdomains",
+      "description": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 125 # Comments: 31",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "description": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and down",
+      "url": "https://news.ycombinator.com/item?id=51145835&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "description": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 169 # Comments: 48",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "description": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 686 # Comments: 155",
+      "url": "https://github.com/openai/codex/issues/71902?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "description": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 319 # Comments: 96",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "description": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 169 # Comments: 75",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
@@ -86,19 +141,8 @@
     },
     {
       "title": "Open Problems in History",
-      "description": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 123 # Comments: 40",
+      "description": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 194 # Comments: 52",
       "url": "https://historyproblems.com/about?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 157 # Comments: 117",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -118,9 +162,9 @@
       "is_featured": false
     },
     {
-      "title": "Fil-C Forks",
-      "description": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 119 # Comments: 4",
-      "url": "https://fil-c.org/forks?ref=devdeals",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "description": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 138 # Comments: 21",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -130,7 +174,7 @@
     },
     {
       "title": "Grok 5",
-      "description": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 836 # Comments: 603",
+      "description": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1095 # Comments: 755",
       "url": "https://spacexsi.com/news/grok-5?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -140,9 +184,9 @@
       "is_featured": false
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "description": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 706 # Comments: 176",
-      "url": "https://river.ai/river-1-base?ref=devdeals",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "description": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 129 # Comments: 181",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -151,9 +195,9 @@
       "is_featured": false
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "description": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud p",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence?ref=devdeals",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "description": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 762 # Comments: 168",
+      "url": "https://thelastshelf.org/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -162,9 +206,9 @@
       "is_featured": false
     },
     {
-      "title": "Home Assistant, beyond the light switch",
-      "description": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 146 # Comments: 81",
-      "url": "https://dr-knz.net/ha/?ref=devdeals",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "description": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 203 # Comments: 275",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -173,9 +217,20 @@
       "is_featured": false
     },
     {
-      "title": "I play worse when I try to look cool",
-      "description": "The first time I showed someone my palm steering a browser game, I immediately started driving like a movie trailer. Big sweeping turns. Dramatic tilts. I crashed into the first wall and then, for good measure, the second one too. When nobody is watching, my hand is boring. Small",
-      "url": "https://dev.to/markjeff/i-play-worse-when-i-try-to-look-cool-15k?ref=devdeals",
+      "title": "Bliss lies on the other side of boredom",
+      "description": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 188 # Comments: 37",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "I put 25+ Mac utilities behind one command palette",
+      "description": "I kept installing small Mac apps for one job each. Clipboard history here, OCR there, a window snapper, a QR maker. So I built Utilix, a menu bar app that puts 25+ everyday utilities behind one command palette (Cmd+Space) and a menu bar dropdown. What is in it: clipboard history ",
+      "url": "https://dev.to/bunnysayzzz/i-put-25-mac-utilities-behind-one-command-palette-4ofg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -184,9 +239,9 @@
       "is_featured": false
     },
     {
-      "title": "How I Built a Fast Classifieds Portal with Built-in Spam Moderation",
-      "description": "Building a classifieds portal is easy. Keeping it fast, clean, and free from spam is the hard part. In this post, I'll share the architecture and moderation approach I used for QoList, a general buy/sell marketplace. The Problem Most local classifieds platforms suffer from three ",
-      "url": "https://dev.to/glamour_ikon/how-i-built-a-fast-classifieds-portal-with-built-in-spam-moderation-1da6?ref=devdeals",
+      "title": "My host-calendar app is stuck at 10+ downloads — an ASO lesson I learned the hard way",
+      "description": "I built a tiny free app for people who run several short-stay listings (Airbnb, Booking.com, etc.): one monthly calendar that shows every property's reservations, check-ins, check-outs and cleaning days on a single screen, instead of juggling each platform's calendar. Honest numb",
+      "url": "https://dev.to/yeondumujeu/my-host-calendar-app-is-stuck-at-10-downloads-an-aso-lesson-i-learned-the-hard-way-28eh?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -195,9 +250,9 @@
       "is_featured": false
     },
     {
-      "title": "I Built a 100% Local Chrome Extension That Auto-Redacts API Keys Before AI Chat Handoff",
-      "description": "Try it free on the Chrome Web Store: RelayKeep v1.0.2 Every time I hit a usage limit on Claude or ChatGPT mid-debugging, I ended up manually copy-pasting long threads — and constantly worrying about accidentally leaking an .env API key, DB password, or email into another model. S",
-      "url": "https://dev.to/albinodev/i-built-a-100-local-chrome-extension-that-auto-redacts-api-keys-before-ai-chat-handoff-2gnj?ref=devdeals",
+      "title": "Filtering fake steps with the Android step sensor",
+      "description": "I build AeroStep, a step counter made with Flutter. This post was drafted with the help of an AI assistant from our source code and checked against it. Shake a phone for ten seconds and many step counters will reward you for a walk you never took. The hardware step sensor is good",
+      "url": "https://dev.to/sunil_kumar_ab386c41cb9a3/filtering-fake-steps-with-the-android-step-sensor-4p10?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -206,9 +261,9 @@
       "is_featured": false
     },
     {
-      "title": "How to find open EU public tenders by deadline",
-      "description": "Public bodies across the EU publish tenders on TED, the official procurement journal. I built a small tool that searches TED by keyword and country and shows how many days are left to apply. How to use it: Write a keyword in the country's language. Choose Spain, France, Germany, ",
-      "url": "https://dev.to/eutenderradar/how-to-find-open-eu-public-tenders-by-deadline-563l?ref=devdeals",
+      "title": "I built an actor & model portfolio template with Astro 7 — here is what casting actually needs",
+      "description": "Most actor portfolios are built like a personal blog: an about paragraph, a gallery, a contact form, and a resume hidden somewhere in the menu. Casting directors do not read them like a blog. They open a link between auditions, look for a face, a name, a reel and a few credits, a",
+      "url": "https://dev.to/egiesem99/i-built-an-actor-model-portfolio-template-with-astro-7-here-is-what-casting-actually-needs-5092?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -217,9 +272,9 @@
       "is_featured": false
     },
     {
-      "title": "Show DEV: An Open-Source Text-to-SQL Agent in C# That Measures Every Version",
-      "description": "We wanted an agent that answers plain-English questions about a SQL Server database, but we did not want a demo that only works on the happy path. So the AI Database Agent was built in small versions, and every version was measured before moving on. What it does You ask a questio",
-      "url": "https://dev.to/aiengfoundry/show-dev-an-open-source-text-to-sql-agent-in-c-that-measures-every-version-1205?ref=devdeals",
+      "title": "I gave AI agents their own computers and asked for a dogfight",
+      "description": "We wanted to see what happens when AI agents share a big job, so we asked them for a dogfight between two F-35s. Each agent got its own computer with ScrutifAI: a Linux desktop with Blender, Python and a browser. We could watch every screen and write to any agent while it worked.",
+      "url": "https://dev.to/scrutifai/i-gave-ai-agents-their-own-computers-and-asked-for-a-dogfight-152a?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -228,9 +283,9 @@
       "is_featured": false
     },
     {
-      "title": "I ditched shared hosting for 2 small VPSs running 4 sites and 62 local-AI motion comics",
-      "description": "I got tired of cPanel shared hosting limits and ProFTPD dropping half my episode uploads, so I cancelled the shared accounts and migrated my 4-site network (FlaskArchitect, StaacorNews, Frankenstein Stack, and Starlight Stack / Arcadian Chronicles — 62 motion-comic episodes total",
-      "url": "https://dev.to/jupyterjones/i-ditched-shared-hosting-for-2-small-vpss-running-4-sites-and-62-local-ai-motion-comics-366h?ref=devdeals",
+      "title": "Building in public as existsrarely: three projects I am learning from",
+      "description": "Hello DEV, I am Affan Umar and I build in public as existsrarely. I am sharing this because I want to meet more people who are building with AI and learning in the open. These are the projects I am currently working on and learning from. Student Agent Skills A collection of agent",
+      "url": "https://dev.to/existsrarely/building-in-public-as-existsrarely-three-projects-i-am-learning-from-127l?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -239,9 +294,9 @@
       "is_featured": false
     },
     {
-      "title": "How FoodFactsMaker computes soy sauce nutrition facts across four label formats",
-      "description": "I'm the developer of FoodFactsMaker. A recipe is just a list of ingredients and grams, but turning it into a soy sauce nutrition facts panel is where the interesting problems live: soy sauce is mostly water and salt, it is used in tiny amounts, and each market rounds and formats ",
-      "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-computes-soy-sauce-nutrition-facts-across-four-label-formats-1395?ref=devdeals",
+      "title": "I Built a Zero-Dependency Vanilla JS Fee Calculator for LATAM Remote Devs (PayPal vs USDC vs SWIFT)",
+      "description": "If you work remotely from Latin America (Colombia, Venezuela, Argentina, Mexico) and bill clients in USD, you already know the worst surprise on payday: you invoice $1,000 , and after platform fees plus withdrawal spreads, you end up with $942 or less. Most freelancers only calcu",
+      "url": "https://dev.to/overline_studio/i-built-a-zero-dependency-vanilla-js-fee-calculator-for-latam-remote-devs-paypal-vs-usdc-vs-swift-51jm?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -250,9 +305,9 @@
       "is_featured": false
     },
     {
-      "title": "How FoodFactsMaker computes maple syrup nutrition facts (and every other label) in the browser",
-      "description": "I'm the developer of FoodFactsMaker. The product takes a recipe — ingredients with gram weights — and renders print-ready nutrition labels for the US (FDA Nutrition Facts), Canada, the EU/UK, and China GB 28050, plus an ingredient list and an allergen statement. Everything runs i",
-      "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-computes-maple-syrup-nutrition-facts-and-every-other-label-in-the-browser-4lp4?ref=devdeals",
+      "title": "How I Calibrate 280 UK Environment Agency & 138 US NOAA Tide Gauges in Laravel",
+      "description": "When I started building Fish Logged , I just wanted a fast tide page that loaded cleanly on patchy 4G at the beach without three video ads blocking the screen. That side project grew into a live coastal data platform serving 280 UK ports and 138 US NOAA CO-OPS stations with HTML ",
+      "url": "https://dev.to/charles_lennon/how-i-calibrate-280-uk-environment-agency-138-us-noaa-tide-gauges-in-laravel-4db4?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -261,9 +316,9 @@
       "is_featured": false
     },
     {
-      "title": "How SewDraft drafts a bodice block pattern from your measurements in the browser",
-      "description": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns to your own measurements — circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited with no sign-up; downloads are paid. ",
-      "url": "https://dev.to/jay_sewdraft/how-sewdraft-drafts-a-bodice-block-pattern-from-your-measurements-in-the-browser-30ma?ref=devdeals",
+      "title": "Canvas particles that land on your HTML: petals that settle on cards and stay there when you scroll",
+      "description": "Falling particles on a canvas are easy. Particles that come to rest on top of a real element, a card or a header, are more interesting, because the canvas knows nothing about your HTML. Here is the approach I use for cherry petals that settle on cards. Cherry Blossom packages it.",
+      "url": "https://dev.to/frantisek_gejdos_052e39f7/canvas-particles-that-land-on-your-html-petals-that-settle-on-cards-and-stay-there-when-you-scroll-4l3d?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -272,9 +327,9 @@
       "is_featured": false
     },
     {
-      "title": "Introducing Zev: search millions of products in one place",
-      "description": "Hi DEV community — sharing a project launch. Zev — Shop the world, simply. Millions of products to search, in one place. Explore tech, home, beauty, fitness and more, and open any product for options and delivery information. Try it here: https://zev.wwxx.uk/ Feedback from shoppe",
-      "url": "https://dev.to/wicat_ai/introducing-zev-search-millions-of-products-in-one-place-204b?ref=devdeals",
+      "title": "How Pixeleaf navigates 100,000 slides with just three in the DOM",
+      "description": "Say I have five photos of a backpack on a product page. I already have the layout I want, and clicking a thumbnail changes the main photo. All I'd like to add is pinch zoom so you can get a closer look at the stitching. How much of a gallery do I need to install to do that? I sti",
+      "url": "https://dev.to/johnnyxlemonade/how-pixeleaf-navigates-100000-slides-with-just-three-in-the-dom-2mc2?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -283,9 +338,9 @@
       "is_featured": false
     },
     {
-      "title": "MTD for Income Tax Starts This April — So I Built the Prep Work Into a Muse Kit",
-      "description": "I sell small tools for Muse users from Japan. When I research what solo businesses in each country are struggling with, one deadline kept standing out: the UK's. From 6 April 2026, Making Tax Digital for Income Tax is the law for sole traders and landlords with qualifying income ",
-      "url": "https://dev.to/daisuke197533/mtd-for-income-tax-starts-this-april-so-i-built-the-prep-work-into-a-muse-kit-42al?ref=devdeals",
+      "title": "Which sites make the Hacker News front page? 30 days of data in pandas",
+      "description": "Which domains get to the top of Hacker News, and when do the big ones get posted? I pulled every story with 100+ points from the last 30 days (a good stand-in for \"made the front page\") into pandas. It took one run and cost about 26 cents. Get the stories I use my Hacker News Scr",
+      "url": "https://dev.to/fjordlabs/which-sites-make-the-hacker-news-front-page-30-days-of-data-in-pandas-3jn9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
@@ -294,9 +349,9 @@
       "is_featured": false
     },
     {
-      "title": "How I Built a Pub Quiz Team Name Generator That Doesn't Ruin the Night",
-      "description": "I'm the developer of PubQuizLab. One of the most-requested features on the site is a way to generate pub quiz team names that are funny, safe, and fit the crowd. This post is about how that feature works under the hood, the data model, the generation pipeline, the trade-offs, and",
-      "url": "https://dev.to/jay_pubquizlab/how-i-built-a-pub-quiz-team-name-generator-that-doesnt-ruin-the-night-59pn?ref=devdeals",
+      "title": "Pollybase — Connect, Manage, and Scale Your Databases",
+      "description": "Hi DEV Community! 👋 I'm excited to finally introduce something I've been working on — Pollybase , a database orchestration platform designed to simplify how developers manage, connect, and scale their databases. Why I built Pollybase With the rise of AI-powered development tools ",
+      "url": "https://dev.to/pollybase/pollybase-connect-manage-and-scale-your-databases-mpp?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
       "date": "Fri, 01 Jan 2027",
