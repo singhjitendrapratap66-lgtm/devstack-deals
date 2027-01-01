@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2026-12-31 23:12:07 UTC",
-    "total_items": 31
+    "updated_at": "2027-01-01 05:36:48 UTC",
+    "total_items": 26
   },
   "deals": [
     {
@@ -18,7 +18,7 @@
       "estimated_payout": "$25 per active referral",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 31, 2026"
+      "date": "Jan 01, 2027"
     },
     {
       "title": "GitHub Student Developer Pack (Free SaaS Suite)",
@@ -32,7 +32,7 @@
       "estimated_payout": "Organic Traffic Driver",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 31, 2026"
+      "date": "Jan 01, 2027"
     },
     {
       "title": "Supabase - Open Source Firebase Alternative",
@@ -46,7 +46,7 @@
       "estimated_payout": "20% recurring",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 31, 2026"
+      "date": "Jan 01, 2027"
     },
     {
       "title": "AppSumo AI Productivity & Lifetime SaaS Deals",
@@ -60,12 +60,67 @@
       "estimated_payout": "15% - 25% per transaction",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Dec 31, 2026"
+      "date": "Jan 01, 2027"
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "description": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 187 # Comments: 84",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212?ref=devdeals",
+      "title": "What do people do all day?",
+      "description": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 293 # Comments: 253",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and s",
+      "url": "https://news.ycombinator.com/item?id=51139671&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Open Problems in History",
+      "description": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 123 # Comments: 40",
+      "url": "https://historyproblems.com/about?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 157 # Comments: 117",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "description": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improve",
+      "url": "https://news.ycombinator.com/item?id=51139409&ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Thu, 31 Dec 2026",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Fil-C Forks",
+      "description": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 119 # Comments: 4",
+      "url": "https://fil-c.org/forks?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -75,7 +130,7 @@
     },
     {
       "title": "Grok 5",
-      "description": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 455 # Comments: 329",
+      "description": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 836 # Comments: 603",
       "url": "https://spacexsi.com/news/grok-5?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -86,7 +141,7 @@
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "description": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 394 # Comments: 84",
+      "description": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 706 # Comments: 176",
       "url": "https://river.ai/river-1-base?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -96,30 +151,8 @@
       "is_featured": false
     },
     {
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "description": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 120 # Comments: 60",
-      "url": "https://packages.ubuntu.com/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "description": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 135 # Comments: 37",
-      "url": "https://nimony.org/version_6_0_0.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
       "title": "Claude Sift Beacon Evidence",
-      "description": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 P",
+      "description": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud p",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -129,9 +162,9 @@
       "is_featured": false
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "description": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1235 # Comments: 436",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass?ref=devdeals",
+      "title": "Home Assistant, beyond the light switch",
+      "description": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 146 # Comments: 81",
+      "url": "https://dr-knz.net/ha/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Thu, 31 Dec 2026",
@@ -140,221 +173,133 @@
       "is_featured": false
     },
     {
-      "title": "Niri 26.12 Released",
-      "description": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 163 # Comments: 74",
-      "url": "https://lwn.net/Articles/1117144/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "description": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 386 # Comments: 242",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "description": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 234 # Comments: 141",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "description": "Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 149 # Comments: 100",
-      "url": "https://ghuntley.com/quine/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Goodbye EC-256",
-      "description": "Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 105 # Comments: 61",
-      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Performance Prompts",
-      "description": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 287 # Comments: 50",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Tell HN: Happy New Year",
-      "description": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 662 # Comments: 238",
-      "url": "https://news.ycombinator.com/item?id=51130763&ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "description": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 255 # Comments: 79",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Thu, 31 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Hi everyone — your first Flux Rec login of 2027 checklist",
-      "description": "Hi everyone — Happy New Year 2027! Before your first Flux Rec login of the year, run through this quick checklist: [ ] Choose how you will play: Windows, iOS, Quest beta, or screen mode. [ ] If you are on Windows, make sure you are ready for v1.2.3 — it is OUT NOW. [ ] Sign in an",
-      "url": "https://dev.to/ripoteamdev/hi-everyone-your-first-flux-rec-login-of-2027-checklist-p0i?ref=devdeals",
+      "title": "I play worse when I try to look cool",
+      "description": "The first time I showed someone my palm steering a browser game, I immediately started driving like a movie trailer. Big sweeping turns. Dramatic tilts. I crashed into the first wall and then, for good measure, the second one too. When nobody is watching, my hand is boring. Small",
+      "url": "https://dev.to/markjeff/i-play-worse-when-i-try-to-look-cool-15k?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "The Speed of Wanting — Chapter Sixty-Three: The Meaning Is Not in the Marks",
-      "description": "A French violinist once decided that the fairest language would be one nobody was born to. Jean-François Sudre was a composer and music teacher, trained at the Paris Conservatoire, and for more than three decades of the nineteenth century he built a language out of almost nothing",
-      "url": "https://dev.to/merlindreams0/the-speed-of-wanting-chapter-sixty-three-the-meaning-is-not-in-the-marks-17mf?ref=devdeals",
+      "title": "How I Built a Fast Classifieds Portal with Built-in Spam Moderation",
+      "description": "Building a classifieds portal is easy. Keeping it fast, clean, and free from spam is the hard part. In this post, I'll share the architecture and moderation approach I used for QoList, a general buy/sell marketplace. The Problem Most local classifieds platforms suffer from three ",
+      "url": "https://dev.to/glamour_ikon/how-i-built-a-fast-classifieds-portal-with-built-in-spam-moderation-1da6?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Happy 2027 is here",
-      "description": "Hi everyone — Happy 2027 is here! 🎉 A new year is the perfect time to jump back in, meet friends, and make something fun together in Flux Rec. Flux Rec is a free, unofficial, fan-made social VR experience. It is not affiliated with Rec Room Inc. Windows v1.2.3 is OUT NOW. Flux Re",
-      "url": "https://dev.to/ripoteamdev/happy-2027-is-here-1e24?ref=devdeals",
+      "title": "I Built a 100% Local Chrome Extension That Auto-Redacts API Keys Before AI Chat Handoff",
+      "description": "Try it free on the Chrome Web Store: RelayKeep v1.0.2 Every time I hit a usage limit on Claude or ChatGPT mid-debugging, I ended up manually copy-pasting long threads — and constantly worrying about accidentally leaking an .env API key, DB password, or email into another model. S",
+      "url": "https://dev.to/albinodev/i-built-a-100-local-chrome-extension-that-auto-redacts-api-keys-before-ai-chat-handoff-2gnj?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I built a mail client that groups similar emails",
-      "description": "Most of my email is written by machines. Build passed, order sent, someone commented on something. It's the same message over and over with a different number in it, and I was still archiving these one at a time. Sheaf finds the part that doesn't change and shows all those emails",
-      "url": "https://dev.to/inanoniloquent/i-built-a-mail-client-that-groups-similar-emails-4ch2?ref=devdeals",
+      "title": "How to find open EU public tenders by deadline",
+      "description": "Public bodies across the EU publish tenders on TED, the official procurement journal. I built a small tool that searches TED by keyword and country and shows how many days are left to apply. How to use it: Write a keyword in the country's language. Choose Spain, France, Germany, ",
+      "url": "https://dev.to/eutenderradar/how-to-find-open-eu-public-tenders-by-deadline-563l?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "My palm is better at recovering than at being perfect",
-      "description": "Full disclosure first: I built Hello Hand, so this is a maker note, not a review. I used to restart a browser race the second my car touched the grass. One wheel off the track, run ruined, back to the start. That was keyboard thinking. On keys a mistake feels like a typo, and you",
-      "url": "https://dev.to/markjeff/my-palm-is-better-at-recovering-than-at-being-perfect-1ce0?ref=devdeals",
+      "title": "Show DEV: An Open-Source Text-to-SQL Agent in C# That Measures Every Version",
+      "description": "We wanted an agent that answers plain-English questions about a SQL Server database, but we did not want a demo that only works on the happy path. So the AI Database Agent was built in small versions, and every version was measured before moving on. What it does You ask a questio",
+      "url": "https://dev.to/aiengfoundry/show-dev-an-open-source-text-to-sql-agent-in-c-that-measures-every-version-1205?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Hi everyone — five minutes to 2027: your Flux Rec checklist",
-      "description": "Hi everyone — we are in the final minutes before 2027, so here is a quick checklist to start the new year in Flux Rec: [ ] Pick how you want to play: VR or screen mode. [ ] Invite a friend to join you for the countdown. [ ] Choose a room, gather your crew, and get ready to celebr",
-      "url": "https://dev.to/ripoteamdev/hi-everyone-five-minutes-to-2027-your-flux-rec-checklist-18de?ref=devdeals",
+      "title": "I ditched shared hosting for 2 small VPSs running 4 sites and 62 local-AI motion comics",
+      "description": "I got tired of cPanel shared hosting limits and ProFTPD dropping half my episode uploads, so I cancelled the shared accounts and migrated my 4-site network (FlaskArchitect, StaacorNews, Frankenstein Stack, and Starlight Stack / Arcadian Chronicles — 62 motion-comic episodes total",
+      "url": "https://dev.to/jupyterjones/i-ditched-shared-hosting-for-2-small-vpss-running-4-sites-and-62-local-ai-motion-comics-366h?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Before you trust an unfamiliar website, check these five things",
-      "description": "When you receive a link from an unfamiliar shop or a message claiming to be your bank, the page itself is often designed to look reassuring. These five checks give you better evidence than the design does. 1. Read the actual domain Look at the domain immediately before the first ",
-      "url": "https://dev.to/legitsitechecker/before-you-trust-an-unfamiliar-website-check-these-five-things-4o94?ref=devdeals",
+      "title": "How FoodFactsMaker computes soy sauce nutrition facts across four label formats",
+      "description": "I'm the developer of FoodFactsMaker. A recipe is just a list of ingredients and grams, but turning it into a soy sauce nutrition facts panel is where the interesting problems live: soy sauce is mostly water and salt, it is used in tiny amounts, and each market rounds and formats ",
+      "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-computes-soy-sauce-nutrition-facts-across-four-label-formats-1395?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I built an app to control my laptop from my phone. The phone won't say which key I pressed.",
-      "description": "Tap the letter h on a phone keyboard, and this is what a web page can get told about it: key = \"Unidentified\", keyCode = 229 Tap i and you get the same answer. Backspace, same again. That's a problem if you're building what I was building: a web page that shows my laptop's screen",
-      "url": "https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb?ref=devdeals",
+      "title": "How FoodFactsMaker computes maple syrup nutrition facts (and every other label) in the browser",
+      "description": "I'm the developer of FoodFactsMaker. The product takes a recipe — ingredients with gram weights — and renders print-ready nutrition labels for the US (FDA Nutrition Facts), Canada, the EU/UK, and China GB 28050, plus an ingredient list and an allergen statement. Everything runs i",
+      "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-computes-maple-syrup-nutrition-facts-and-every-other-label-in-the-browser-4lp4?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Hi everyone — Happy New Year 2027! What's your one-word wish for Flux Rec?",
-      "description": "Hi everyone, and Happy New Year 2027! 🎉 To start the year, we would love to hear from you: what is your one-word wish for Flux Rec in 2027? Drop your single word in the comments — it could be a hope for the community, a feature you dream about, or simply the feeling you want this",
-      "url": "https://dev.to/ripoteamdev/hi-everyone-happy-new-year-2027-whats-your-one-word-wish-for-flux-rec-45po?ref=devdeals",
+      "title": "How SewDraft drafts a bodice block pattern from your measurements in the browser",
+      "description": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns to your own measurements — circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited with no sign-up; downloads are paid. ",
+      "url": "https://dev.to/jay_sewdraft/how-sewdraft-drafts-a-bodice-block-pattern-from-your-measurements-in-the-browser-30ma?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Hi everyone — the last minutes of 2026: countdown in your dorm with FLUX FM",
-      "description": "Hi everyone, We are in the last minutes of 2026, so here is a simple way to mark the moment in Flux Rec: gather in your dorm, put FLUX FM on, and count down together as the year turns. Invite a friend, pick a corner of the dorm to decorate for the occasion, and let the radio carr",
-      "url": "https://dev.to/ripoteamdev/hi-everyone-the-last-minutes-of-2026-countdown-in-your-dorm-with-flux-fm-g2f?ref=devdeals",
+      "title": "Introducing Zev: search millions of products in one place",
+      "description": "Hi DEV community — sharing a project launch. Zev — Shop the world, simply. Millions of products to search, in one place. Explore tech, home, beauty, fitness and more, and open any product for options and delivery information. Try it here: https://zev.wwxx.uk/ Feedback from shoppe",
+      "url": "https://dev.to/wicat_ai/introducing-zev-search-millions-of-products-in-one-place-204b?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Counting 42,000 bricks in the browser: five lessons from a house planner",
-      "description": "A small two-storey house in Lahore takes about 950 bags of cement, 42,000 bricks and 9 tonnes of steel. I know because my browser counted them. I build Naqshabad , a house planner. You type the size of your plot; it draws the floor plan, shows the house in 3D and lists every mate",
-      "url": "https://dev.to/asadkhanzarin/counting-42000-bricks-in-the-browser-five-lessons-from-a-house-planner-1k9k?ref=devdeals",
+      "title": "MTD for Income Tax Starts This April — So I Built the Prep Work Into a Muse Kit",
+      "description": "I sell small tools for Muse users from Japan. When I research what solo businesses in each country are struggling with, one deadline kept standing out: the UK's. From 6 April 2026, Making Tax Digital for Income Tax is the law for sole traders and landlords with qualifying income ",
+      "url": "https://dev.to/daisuke197533/mtd-for-income-tax-starts-this-april-so-i-built-the-prep-work-into-a-muse-kit-42al?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Controller Navigation and Console Mode in Flux Rec v1.2.3",
-      "description": "Hi everyone, Today I want to talk about a part of Flux Rec that is easy to overlook until it feels wrong: controller navigation, especially in Console mode. Flux Rec is a free, unofficial, fan-made social VR project. It is not affiliated with Rec Room Inc. The Windows version of ",
-      "url": "https://dev.to/ripoteamdev/controller-navigation-and-console-mode-in-flux-rec-v123-28cf?ref=devdeals",
+      "title": "How I Built a Pub Quiz Team Name Generator That Doesn't Ruin the Night",
+      "description": "I'm the developer of PubQuizLab. One of the most-requested features on the site is a way to generate pub quiz team names that are funny, safe, and fit the crowd. This post is about how that feature works under the hood, the data model, the generation pipeline, the trade-offs, and",
+      "url": "https://dev.to/jay_pubquizlab/how-i-built-a-pub-quiz-team-name-generator-that-doesnt-ruin-the-night-59pn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Thu, 31 Dec 2026",
+      "date": "Fri, 01 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
