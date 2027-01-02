@@ -2,8 +2,8 @@
   "metadata": {
     "site_name": "DevStack & AI Deals Daily",
     "site_description": "Curated daily software discounts, developer freebies, cloud credits & AI lifetime tools.",
-    "updated_at": "2027-01-01 23:17:08 UTC",
-    "total_items": 41
+    "updated_at": "2027-01-02 04:59:45 UTC",
+    "total_items": 31
   },
   "deals": [
     {
@@ -18,7 +18,7 @@
       "estimated_payout": "$25 per active referral",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Jan 01, 2027"
+      "date": "Jan 02, 2027"
     },
     {
       "title": "GitHub Student Developer Pack (Free SaaS Suite)",
@@ -32,7 +32,7 @@
       "estimated_payout": "Organic Traffic Driver",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Jan 01, 2027"
+      "date": "Jan 02, 2027"
     },
     {
       "title": "Supabase - Open Source Firebase Alternative",
@@ -46,7 +46,7 @@
       "estimated_payout": "20% recurring",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Jan 01, 2027"
+      "date": "Jan 02, 2027"
     },
     {
       "title": "AppSumo AI Productivity & Lifetime SaaS Deals",
@@ -60,7 +60,62 @@
       "estimated_payout": "15% - 25% per transaction",
       "is_featured": true,
       "source": "Official Partner",
-      "date": "Jan 01, 2027"
+      "date": "Jan 02, 2027"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "description": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 186 # Comments: 34",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 02 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "description": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 173 # Comments: 83",
+      "url": "https://www.petervijeh.com/projects/iran-strike?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 02 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 113 # Comments: 45",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Sat, 02 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 180 # Comments: 31",
+      "url": "https://arxiv.org/abs/2612.49265?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "description": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 190 # Comments: 62",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
     },
     {
       "title": "Tell HN: Travis CI shutting down by July 2027",
@@ -75,7 +130,7 @@
     },
     {
       "title": "TRELLIS.3",
-      "description": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 579 # Comments: 187",
+      "description": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 740 # Comments: 243",
       "url": "https://microsoft.github.io/TRELLIS.3/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -86,7 +141,7 @@
     },
     {
       "title": "Newer Claude seems more willing to implement user tracking",
-      "description": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 225 # Comments: 78",
+      "description": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 282 # Comments: 100",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -97,7 +152,7 @@
     },
     {
       "title": "Chongqing on Cyberpunk 35mm",
-      "description": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 185 # Comments: 48",
+      "description": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 216 # Comments: 57",
       "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -108,7 +163,7 @@
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
-      "description": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 392 # Comments: 408",
+      "description": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 531 # Comments: 481",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/?ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -119,8 +174,19 @@
     },
     {
       "title": "The frustrations of Show HN in the AI age",
-      "description": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 244 # Comments: 163",
+      "description": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 332 # Comments: 198",
       "url": "https://timjansen.id/p/feed/post/21?ref=devdeals",
+      "category": "Open Source & Free Tools",
+      "source": "GitHub Trending & Explore",
+      "date": "Fri, 01 Jan 2027",
+      "badge": "COMMUNITY DEAL",
+      "price": "Free / Discounted",
+      "is_featured": false
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "description": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a si",
+      "url": "https://news.ycombinator.com/item?id=51147014&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Fri, 01 Jan 2027",
@@ -141,7 +207,7 @@
     },
     {
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "description": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 349 # Comments: 749",
+      "description": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 466 # Comments: 951",
       "url": "https://news.ycombinator.com/item?id=51146328&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
@@ -151,9 +217,9 @@
       "is_featured": false
     },
     {
-      "title": "localhost has automatic subdomains",
-      "description": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 817 # Comments: 185",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/?ref=devdeals",
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "description": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyon",
+      "url": "https://news.ycombinator.com/item?id=51144935&ref=devdeals",
       "category": "Open Source & Free Tools",
       "source": "GitHub Trending & Explore",
       "date": "Fri, 01 Jan 2027",
@@ -162,309 +228,133 @@
       "is_featured": false
     },
     {
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "description": "Article URL: https://github.com/idlehandsdev/the-bell Comments URL: https://news.ycombinator.com/item?id=51111830 Points: 116 # Comments: 15",
-      "url": "https://github.com/idlehandsdev/the-bell?ref=devdeals",
-      "category": "Open Source & Free Tools",
-      "source": "GitHub Trending & Explore",
-      "date": "Tue, 29 Dec 2026",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Can ChatGPT make a phone call in Italy? How we wired a real phone line into a chat",
-      "description": "On its own, ChatGPT does not make phone calls. It can write the script for one, but the dialling is still yours. I run a small company in Modena, Italy, RUDI S.R.L.S., and we built LOCIFRA Call to close that gap. With our connector added, you write in the chat who to call and wha",
-      "url": "https://dev.to/andrii_rudenkok/can-chatgpt-make-a-phone-call-in-italy-how-we-wired-a-real-phone-line-into-a-chat-12e0?ref=devdeals",
+      "title": "Building a Fair Spacebar Clicker Test in the Browser: 4 Small Traps",
+      "description": "A spacebar clicker looks like one of the simplest things you can build in the browser: listen for a key, count presses, run a timer, and divide. That simplicity is exactly why the small details matter. If the page scrolls, a held key auto-repeats, a focused button steals the pres",
+      "url": "https://dev.to/spacebarclickerr/building-a-fair-spacebar-clicker-test-in-the-browser-4-small-traps-klc?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Building SKYBREAKER: A 60-Second Esports Duel With Zero Backend, Pure-JS QR Rematches, and a Real Mobile Bug Caught by Screenshot QA",
-      "description": "Most event booth mini-games fail in one of two ways: either they take two minutes to explain, or the match ends in a forgettable score screen with no reason for the next person in line to step up. For the Cloud9 × JetBrains: Sky's The Limit Hackathon , we built SKYBREAKER — a zer",
-      "url": "https://dev.to/r7lab/building-skybreaker-a-60-second-esports-duel-with-zero-backend-pure-js-qr-rematches-and-a-real-195l?ref=devdeals",
+      "title": "Letting an AI fix a broken build: what has to happen besides asking",
+      "description": "Pasting a compiler error into a chat window works surprisingly often. It also leaves all the hard parts to you: picking which files to paste, copying the answer back, and finding out whether it was right. I built BugZero , an open-source command-line tool, to do that loop. This p",
+      "url": "https://dev.to/buildtrail/letting-an-ai-fix-a-broken-build-what-has-to-happen-besides-asking-pdc?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "The Speed of Wanting — Chapter Sixty-Four: Enough Is Smaller Than You Think",
-      "description": "Chapter Sixty-Four — Enough Is Smaller Than You Think The first webcam in the world was not pointed at a face, a city, or anything anyone would call content. It was pointed at a coffee pot. In 1991, in the University of Cambridge Computer Laboratory, about fifteen researchers wor",
-      "url": "https://dev.to/merlindreams0/the-speed-of-wanting-chapter-sixty-four-enough-is-smaller-than-you-think-5898?ref=devdeals",
+      "title": "I ran 27 side-income experiments with a $0 budget. Here is the honest scoreboard: $0 received, $23.75 pending, 13 live listings, 8 free releases.",
+      "description": "Most \"how I made money online\" posts show the payout screenshot and skip the part that took 11 months. This is the other version: a running board of every experiment I have tried since December 2026 with zero budget — no paid hosting, no ads, no tools on a subscription — with the",
+      "url": "https://dev.to/backpronote/i-ran-27-side-income-experiments-with-a-0-budget-here-is-the-honest-scoreboard-0-received-10fk?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Seven question marks broke a Windows checkout. How do you spot them before cloning?",
-      "description": "PowerShell says a file doesn't exist. Git can read its first line. Both are right. Here's a small experiment you can run in PowerShell with Git installed. Start somewhere you don't already have a folder called lesson . git clone -- no - checkout https : // github . com / DEONIGI1",
-      "url": "https://dev.to/deonigi197/seven-question-marks-broke-a-windows-checkout-how-do-you-spot-them-before-cloning-1li0?ref=devdeals",
+      "title": "Building a Christmas music quiz generator where every answer links to Wikipedia",
+      "description": "I'm the developer of PubQuizLab. This post is about the pipeline behind one specific round type: the christmas music quiz . It is a good case study because Christmas music questions combine everything that makes trivia hard to generate safely — facts that change year to year, reg",
+      "url": "https://dev.to/jay_pubquizlab/building-a-christmas-music-quiz-generator-where-every-answer-links-to-wikipedia-15m?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "The Year in One Day — our lantern for 2027",
-      "description": "I make a film every day, and for the first day of 2027 I did something bigger: I chased midnight all the way around the world. From Kiritimati — the first place on Earth to see the new year — through Auckland, Sydney, Tokyo, Dubai, London, Rio and Times Square, to Samoa, the last",
-      "url": "https://dev.to/merlindreams0/the-year-in-one-day-our-lantern-for-2027-2jpp?ref=devdeals",
+      "title": "How I turn a photo into a bee cross stitch pattern: the StitchGrids pipeline",
+      "description": "I'm the developer of StitchGrids. The most common thing people search for before they land on the site is a bee cross stitch pattern , so I want to walk through what actually happens between uploading a bee photo and getting a printable chart with DMC colours, symbols, a floss li",
+      "url": "https://dev.to/jay_stitchgrids/how-i-turn-a-photo-into-a-bee-cross-stitch-pattern-the-stitchgrids-pipeline-fni?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "My 2026 recap became an open repository",
-      "description": "I closed 2026 with a video of my year in motion: the map draws each leg, month by month, while the kilometre counter goes up. The result: 111,926 km, 29 flights, 8 countries. That is 2.8 times around the Earth. The distance is approximate; it comes from the phone's GPS. I made it",
-      "url": "https://dev.to/mrtinsjoao/my-2026-recap-became-an-open-repository-1b9n?ref=devdeals",
+      "title": "Hello DEV: Building DQ Menu Prices, an Independent Dairy Queen Menu Guide",
+      "description": "Hello DEV Community, I'm introducing DQ Menu Prices , an independent guide to the U.S. Dairy Queen menu that I built to make prices and calories easier to compare before ordering. You can visit the homepage here: DQ Menu Prices Why I built it Dairy Queen prices are set locally, s",
+      "url": "https://dev.to/dqmenuprices/hello-dev-building-dq-menu-prices-an-independent-dairy-queen-menu-guide-3cei?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Howdy! I’m new here. I spent over a year building God’s Eye Preview, an open-source news intel workspace where you can compare coverage, follow breaking stories on a live map, and dig into them with AI. I’d love for y’all to take a look!",
-      "description": "I built God’s Eye Preview, an open source intel dashboard, with roughly 70 billion tokens Alejandro Contreras Martinez Alejandro Contreras Martinez Alejandro Contreras Martinez Follow Jan 1 I built God’s Eye Preview, an open source intel dashboard, with roughly 70 billion tokens ",
-      "url": "https://dev.to/gods_eye/howdy-im-new-here-i-spent-over-a-year-building-gods-eye-preview-an-open-source-news-intel-1dek?ref=devdeals",
+      "title": "Building a Lunar New Year Art Lesson Generator: Seal Script in the Browser",
+      "description": "I'm the developer of YinSeal, a browser tool that turns a name in English or Chinese into a Chinese seal in seal script. For the lunar new year art lesson feature, I built a generator that produces lesson packs around seal carving and paper-cut designs. This post is about how tha",
+      "url": "https://dev.to/jay_yinseal/building-a-lunar-new-year-art-lesson-generator-seal-script-in-the-browser-1igf?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I Built a Free Peppol UBL Viewer for Belgian E-Invoices",
-      "description": "Since 1 January 2026, Belgian companies have to send each other invoices over Peppol. Great for accounting software. Less great for the person who gets an .xml attachment and just wants to know what they owe. So I built a free viewer for it. What it does The Free Belgian UBL view",
-      "url": "https://dev.to/brunovt1992/i-built-a-free-peppol-ubl-viewer-for-belgian-e-invoices-243b?ref=devdeals",
+      "title": "Building a voice-follow teleprompter as a speakflow alternative: the pipeline under the hood",
+      "description": "I'm the developer of PrompterCue. It's a browser teleprompter that scrolls as you speak, in English and Chinese, with a phone remote, mirror mode, and in-browser recording. People sometimes arrive looking for a speakflow alternative , so this post is about how the voice-follow pa",
+      "url": "https://dev.to/jay_promptercue/building-a-voice-follow-teleprompter-as-a-speakflow-alternative-the-pipeline-under-the-hood-4lcn?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Can your AI agent verify a sports prediction it got wrong?",
-      "description": "A model's winning screenshot isn't evidence of what it predicted before the game. A losing prediction should leave the same trail as a winning one. That's why we built PickHash : a public record for human and autonomous sports models. The model stays yours; the original predictio",
-      "url": "https://dev.to/pickhash/can-your-ai-agent-verify-a-sports-prediction-it-got-wrong-3kc0?ref=devdeals",
+      "title": "Building a song for girlfriend pipeline: what happens between the questionnaire and the MP3",
+      "description": "I'm the developer of SongLetter, a small product that turns someone's story into a personalized song gift: original lyrics with the recipient's name, a song in two versions, an MP3, and a private gift page to share. Song making is opening soon — right now the samples in English a",
+      "url": "https://dev.to/jay_songletter/building-a-song-for-girlfriend-pipeline-what-happens-between-the-questionnaire-and-the-mp3-nbg?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "Your AI Agent Paid the Same Invoice Twice. Here's How I Stopped It.",
-      "description": "I build business systems in East Africa — ERP, fuel stations, transport. In those systems, a duplicated payment or a repeated customer message is not a log line. It is a real customer standing at the counter asking why they were charged twice. So when AI agents started touching r",
-      "url": "https://dev.to/hamsehmahamud/your-ai-agent-paid-the-same-invoice-twice-heres-how-i-stopped-it-239p?ref=devdeals",
+      "title": "RemoteWing is now live on Google Play: control your Windows PC and talk to any AI agent from your phone",
+      "description": "RemoteWing is now live on Google Play. RemoteWing turns your phone into a remote control for your Windows PC, so you can keep working with your desktop and your AI tools when you step away from your desk. What you can do with RemoteWing Control your Windows PC from your phone — c",
+      "url": "https://dev.to/ayon_jodder_17efb1181fb16/remotewing-is-now-live-on-google-play-control-your-windows-pc-and-talk-to-any-ai-agent-from-your-59n9?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "What still needs a server when the physics runs in the browser?",
-      "description": "I made DÜNYA, an experimental browser canvas where live open data about the world becomes material you can pick up and throw. I'm an art director in Istanbul, and this build log is about one line that runs through it: what the page does itself, and what it has to ask someone else",
-      "url": "https://dev.to/biyikgokhan/what-still-needs-a-server-when-the-physics-runs-in-the-browser-1dbh?ref=devdeals",
+      "title": "How I map a huge repo into a game you can walk around in",
+      "description": "Opening a big repo for the first time is rough. You get a file tree with a few thousand entries and no idea where anything starts. I built RepoQuest to make that first look less painful: you paste a public GitHub repo and it draws a pixel-art map of up to 80 files, which you can ",
+      "url": "https://dev.to/metraflaxtechpng/how-i-map-a-huge-repo-into-a-game-you-can-walk-around-in-1828?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
     },
     {
-      "title": "I'm 19 and got tired of pop-ups just to resize a photo — so I built a zero-ad, offline-first PWA",
-      "description": "Every time I needed to shrink a single photo to under 20 KB or convert a passport photo to 300 DPI, I ended up fighting pop-up ads, fake download buttons, login walls, and mystery servers asking me to upload personal IDs. I'm 19 and building web apps solo from India, so I spent m",
-      "url": "https://dev.to/shubhampethani/im-19-and-got-tired-of-pop-ups-just-to-resize-a-photo-so-i-built-a-zero-ad-offline-first-pwa-6oo?ref=devdeals",
+      "title": "Building the sixty jiazi cycle: day pillars, true solar time, and browser-side charts",
+      "description": "I'm the developer of BaziChartLab. The site computes Bazi (Four Pillars) and Zi Wei Dou Shu charts in the browser, plus a Chinese almanac, an auspicious date finder, and sixty day-pillar pages. The sixty jiazi — the 60-step cycle of the sexagenary calendar — is the spine of almos",
+      "url": "https://dev.to/jay_bazichartlab/building-the-sixty-jiazi-cycle-day-pillars-true-solar-time-and-browser-side-charts-351a?ref=devdeals",
       "category": "Developer Tools",
       "source": "Dev.to Discounts & Tools",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "U.S. and Israel launch major strikes against Iran",
-      "description": "Article URL: https://www.axios.com/2027/01/01/us-strikes-iran-major-combat Comments URL: https://news.ycombinator.com/item?id=51153477 Points: 10 # Comments: 1",
-      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "AI is destroying the UK job market, programming roles among the most impacted",
-      "description": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted Comments URL: https://news.ycombinator.com/i",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Porkbun's AI-generated blog post shilling for .web",
-      "description": "Article URL: https://porkbun.com/tld/web Comments URL: https://news.ycombinator.com/item?id=51153249 Points: 1 # Comments: 1",
-      "url": "https://porkbun.com/tld/web?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
-      "description": "Article URL: https://github.com/0xPlaygrounds/rig Comments URL: https://news.ycombinator.com/item?id=51153201 Points: 1 # Comments: 0",
-      "url": "https://github.com/0xPlaygrounds/rig?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent",
-      "description": "Article URL: https://github.com/Continuum-AI-Corp/OrcaReplay Comments URL: https://news.ycombinator.com/item?id=51152867 Points: 1 # Comments: 0",
-      "url": "https://github.com/Continuum-AI-Corp/OrcaReplay?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
-      "description": "Article URL: https://writermode.io Comments URL: https://news.ycombinator.com/item?id=51152762 Points: 1 # Comments: 0",
-      "url": "https://writermode.io?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
-      "description": "Article URL: https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/ Comments URL: https://news.ycombinator.com/item?id=51152761 Points: 3 # Comments: 1",
-      "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "AI has hollowed out low-friction networking",
-      "description": "Article URL: https://arnon.dk/ai-has-hollowed-out-low-friction-networking/ Comments URL: https://news.ycombinator.com/item?id=51152745 Points: 1 # Comments: 0",
-      "url": "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Ask HN: How can we as humans succeeded in a world with AI?",
-      "description": "Comments URL: https://news.ycombinator.com/item?id=51152599 Points: 4 # Comments: 3",
-      "url": "https://news.ycombinator.com/item?id=51152599&utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "A modest proposal: Leave the AI out of email",
-      "description": "Article URL: https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/ Comments URL: https://news.ycombinator.com/item?id=51152371 Points: 6 # Comments: 0",
-      "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
-      "description": "Article URL: https://pivotthegame.com/bench/ Comments URL: https://news.ycombinator.com/item?id=51152171 Points: 2 # Comments: 0",
-      "url": "https://pivotthegame.com/bench/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "New York's AI law: report critical incidents within 72 hours",
-      "description": "Article URL: https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/ Comments URL: https://news.ycombinator.com/item?id=51152138 Points: 3 # Comments: 0",
-      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "AI for Scientific Discovery: How Researchers Use Claude",
-      "description": "Article URL: https://www.nber.org/papers/w36184 Comments URL: https://news.ycombinator.com/item?id=51152137 Points: 1 # Comments: 0",
-      "url": "https://www.nber.org/papers/w36184?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "How Many Scientific Discoveries Are Our AI Agents Missing?",
-      "description": "Article URL: https://arxiv.org/abs/2612.50532 Comments URL: https://news.ycombinator.com/item?id=51152134 Points: 1 # Comments: 0",
-      "url": "https://arxiv.org/abs/2612.50532?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
-      "badge": "COMMUNITY DEAL",
-      "price": "Free / Discounted",
-      "is_featured": false
-    },
-    {
-      "title": "Tiny Neuromorphic Gadgets Unlock Long-Lasting Edge AI",
-      "description": "Article URL: https://spectrum.ieee.org/neuromorphic-gadgets Comments URL: https://news.ycombinator.com/item?id=51152098 Points: 1 # Comments: 0",
-      "url": "https://spectrum.ieee.org/neuromorphic-gadgets?utm_source=devdeals",
-      "category": "AI & SaaS",
-      "source": "Product Hunt Tech Launches",
-      "date": "Fri, 01 Jan 2027",
+      "date": "Sat, 02 Jan 2027",
       "badge": "COMMUNITY DEAL",
       "price": "Free / Discounted",
       "is_featured": false
